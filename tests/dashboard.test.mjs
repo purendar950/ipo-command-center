@@ -206,13 +206,17 @@ test('parseGrowwHtml, valuation signal, decision verdict, and Monte Carlo backte
 
   const dec = computeDecisionVerdict({
     bucket: 'open',
+    board: 'Mainboard',
+    priceMax: 100,
     gmp: 40,
     gmpPct: 40,
     lotSize: 100,
-    listingScore: { score: 85 },
+    subscription: { total: 45, qib: 50 },
     allotment: { retail: { probability: 0.05 } },
   });
   assert.equal(dec.label, 'LOTTERY');
+  assert.equal(dec.shortLabel, 'Apply · lottery');
+  assert.ok(dec.score >= 62);
   assert.equal(dec.scenarios.bull.profit, 6000);
 
   const bt = runBacktest([

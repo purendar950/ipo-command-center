@@ -35,6 +35,7 @@
   <nav class="main-nav">
     <div class="wrap nav-inner" role="tablist" aria-label="Dashboard sections">
       <button class="nav-btn active" data-view="board">Command Board</button>
+      <button class="nav-btn" data-view="calls">Live Calls <span class="badge-pill" id="calls-count">0</span></button>
       <button class="nav-btn" data-view="performance">After Listing &amp; GMP Audit</button>
       <button class="nav-btn" data-view="compare">Compare <span class="badge-pill" id="compare-count">0</span></button>
       <button class="nav-btn" data-view="portfolio">My Applications &amp; Watchlist</button>
@@ -117,6 +118,40 @@
         </div>
         <div class="calc-results" id="calc-results"></div>
         <div class="calc-results" id="calc-scenarios" style="margin-top:10px"></div>
+      </section>
+    </section>
+
+    <!-- VIEW 1B: LIVE CALLS (RANKED FROM APPLY TO SKIP) -->
+    <section id="view-calls" class="view" hidden>
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Live Calls · Ranked from Apply to Skip</h2>
+            <p class="sub">Each IPO is scored on six factors: live GMP, historical comparables, institutional demand, peer valuation, fundamentals &amp; offer structure. Click any row for full analysis.</p>
+          </div>
+          <div class="filters">
+            <div class="seg small" id="calls-board-filter" role="group" aria-label="Calls board">
+              <button type="button" data-cboard="all" aria-pressed="true">All</button>
+              <button type="button" data-cboard="Mainboard" aria-pressed="false">Mainboard</button>
+              <button type="button" data-cboard="SME" aria-pressed="false">SME</button>
+            </div>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Call</th>
+                <th>IPO</th>
+                <th class="r">GMP</th>
+                <th class="r">Allotment Odds</th>
+                <th class="r">Expected / Bid</th>
+                <th class="r">Base / Bear Case</th>
+              </tr>
+            </thead>
+            <tbody id="calls-tbody"></tbody>
+          </table>
+        </div>
       </section>
     </section>
 
@@ -279,9 +314,20 @@
                 <h2>Pipeline &amp; Source Health</h2>
                 <p class="sub">Status of merged upstream feeds</p>
               </div>
-              <button id="sync-sources-btn" class="btn small">Re-sync 4 Local Repos</button>
+              <button id="sync-sources-btn" class="btn small">Re-sync Local Repos</button>
             </div>
             <div id="source-health"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Tapetide NSE/BSE MCP &amp; Installed Engines</h2>
+                <p class="sub">Local 10-repo workspace + 72 NSE/BSE stock &amp; IPO MCP tools</p>
+              </div>
+            </div>
+            <p class="muted" style="margin:0 0 8px;font-size:12.5px">For AI-assisted screening across 8,000 NSE/BSE stocks, FII/DII flows &amp; filings via <code>tapetide-nse-bse-mcp</code>:</p>
+            <pre class="mono" style="background:var(--surface-2);border:1px solid var(--border);padding:10px;border-radius:8px;overflow-x:auto;font-size:11.5px">claude mcp add tapetide -e TAPETIDE_TOKEN=your_token -- node ~/ipo-sources/tapetide-nse-bse-mcp/dist/index.js</pre>
           </section>
         </div>
       </div>

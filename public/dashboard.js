@@ -46,6 +46,7 @@ const state = {
   view: 'board',
   bucket: 'open',
   board: 'all',
+  callsBoard: 'all',
   q: '',
   sort: { col: 'default', dir: -1 },
   perfQ: '',
@@ -147,10 +148,89 @@ function switchView(view) {
     s.hidden = !active;
     s.classList.toggle('active', active);
   });
+  if (view === 'calls') renderLiveCalls();
   if (view === 'performance') renderPerformance();
   if (view === 'compare') renderCompare();
   if (view === 'portfolio') renderPortfolio();
   if (view === 'news') renderNewsAndMarket();
+}
+
+function callBadgeHtml(i) {
+  const d = i.decision;
+  if (!d) return '<span class="chip muted">—</span>';
+  const subLine = d.score != null
+    ? `<br><small class="muted num">Score ${d.score}${d.grade ? ` · Grade ${d.grade}/5` : ''}</small>`
+    : '';
+  return `<span class="chip ${d.tone}">${esc(d.shortLabel || d.label)}</span>${subLine}`;
+}
+
+function renderLiveCalls() {
+  const CALL_RANK = { APPLY: 0, LOTTERY: 1, CONSIDER: 2, SKIP: 3, WAIT: 4, CLOSED: 5 };
+  const all = (state.data?.ipos || []).filter((i) => i.bucket !== 'listed');
+  $('calls-count').textContent = all.filter((i) => i.bucket === 'open' || i.bucket === 'upcoming').length;
+
+  const rows = all
+    .filter((i) => state.callsBoard === 'all' || i.board === state.callsBoard)
+    .sort((a, b) => {
+      const ba = a.bucket === 'closed' ? 1 : 0;
+      const bb = b.bucket === 'closed' ? 1 : 0;
+      if (ba !== bb) return ba - bb;
+      const ra = CALL_RANK[a.decision?.label] ?? 9;
+      const rb = CALL_RANK[b.decision?.label] ?? 9;
+      if (ra !== rb) return ra - rb;
+      return (b.decision?.score ?? -1) - (a.decision?.score ?? -1);
+    });
+
+  const openOrUp = rows.filter((i) => i.bucket !== 'closed');
+  const closed = rows.filter((i) => i.bucket === 'closed');
+
+  const rowHtml = (i) => {
+    const d = i.decision || {};
+    const rOdds = i.allotment?.retail;
+    const oddsText = rOdds
+      ? (rOdds.probability >= 0.99 ? 'Near certain' : oneIn(rOdds.times))
+      : '—';
+    const oddsSub = rOdds ? (i.allotment?.rough ? 'total so far' : rOdds.label.toLowerCase()) : 'sub awaited';
+    const expHtml = d.expectedPerBid != null
+      ? `<b class="num ${tone(d.expectedPerBid)}-t">${signedRupee(d.expectedPerBid)}</b><br><small class="muted num">on ${rupee(d.invested)}</small>`
+      : `<span class="muted">—</span>${d.invested ? `<br><small class="muted num">on ${rupee(d.invested)}</small>` : ''}`;
+    const caseHtml = d.basePct != null
+      ? `<b class="num ${tone(d.basePct)}-t">${pct(d.basePct)}</b><br><small class="muted num">bear ${pct(d.bearPct)}</small>`
+      : '<span class="muted">—</span>';
+
+    const priceBand = i.priceMin && i.priceMax && i.priceMin !== i.priceMax ? `${rupee(i.priceMin)}–${i.priceMax}` : rupee(i.issuePrice ?? i.priceMax);
+    const whenTxt = i.bucket === 'closed'
+      ? `Lists ${shortDate(i.listingDate)}`
+      : i.closingToday
+        ? '<b class="warn-t">Closes today</b>'
+        : i.closeDate
+          ? `Closes ${shortDate(i.closeDate)}`
+          : `Opens ${shortDate(i.openDate)}`;
+
+    return `<tr data-key="${esc(i.key)}">
+      <td>${callBadgeHtml(i)}</td>
+      <td>
+        <div class="co-cell">
+          ${logoHtml(i)}
+          <div>
+            <div class="co-name">${esc(i.name)} <span class="tag ${i.board === 'SME' ? 'sme' : ''}">${esc(i.board)}</span></div>
+            <div class="co-meta">${priceBand} · ${whenTxt}</div>
+          </div>
+        </div>
+      </td>
+      <td class="r">${i.gmp != null ? `<span class="chip ${tone(i.gmp)}">${rupee(i.gmp)} · ${pct(i.gmpPct)}</span>` : '<span class="muted">—</span>'}</td>
+      <td class="r"><b class="num">${esc(oddsText)}</b><br><small class="muted">${esc(oddsSub)}</small></td>
+      <td class="r">${expHtml}</td>
+      <td class="r">${caseHtml}</td>
+    </tr>`;
+  };
+
+  let html = openOrUp.map(rowHtml).join('');
+  if (closed.length) {
+    html += `<tr><td colspan="6" style="background:var(--surface-2);font-size:12px;color:var(--muted);font-weight:600">Bidding closed, listing soon</td></tr>`;
+    html += closed.map(rowHtml).join('');
+  }
+  $('calls-tbody').innerHTML = html || '<tr><td colspan="6" class="empty">No active IPOs matching filter.</td></tr>';
 }
 
 // ---------------------------------------------------------------------------
@@ -248,6 +328,7 @@ function sortRows(rows) {
   const { col, dir } = state.sort;
   if (col === 'default') return rows;
   const val = (i) => {
+    if (col === 'call') return i.decision?.score ?? -1;
     if (col === 'name') return i.name.toLowerCase();
     if (col === 'price') return i.issuePrice ?? i.priceMax ?? -1;
     if (col === 'gmp') return i.gmpPct ?? -999;
@@ -270,6 +351,7 @@ function renderTable() {
   const rows = sortRows(state.bucket === 'all' ? base : base.filter((i) => i.bucket === state.bucket));
 
   const cols = [
+    ['call', 'Call', ''],
     ['name', 'Company', ''],
     ['dates', 'Dates', ''],
     ['price', 'Price / Min.', 'r'],
@@ -307,10 +389,8 @@ function renderTable() {
 
     const ls = i.listingScore;
     const lt = i.longTermScore;
-    const dec = i.decision;
     const lsHtml = ls?.score != null ? `<span class="chip ${ls.verdict.tone}">${ls.score} · ${ls.verdict.label}</span>` : `<span class="chip muted">${ls?.verdict?.label || '—'}</span>`;
     const ltHtml = lt?.score != null ? `<span class="chip ${lt.verdict.tone}">${lt.score} · ${lt.verdict.label}</span>` : `<span class="chip muted">${lt?.verdict?.label || '—'}</span>`;
-    const decHtml = dec ? `<br><small class="muted">${esc(dec.label)}</small>` : '';
 
     const meta = [i.symbol, i.sector, i.valuationSignal?.label].filter(Boolean).join(' · ') || `${i.sources?.length || 1} src`;
     const dateLine = i.bucket === 'listed'
@@ -318,6 +398,7 @@ function renderTable() {
       : dateRange(i.openDate, i.closeDate);
 
     return `<tr data-key="${esc(i.key)}">
+      <td>${callBadgeHtml(i)}</td>
       <td>
         <div class="co-cell">
           ${logoHtml(i)}
@@ -332,7 +413,7 @@ function renderTable() {
       <td class="r">${gmpBadge}</td>
       <td class="r">${profitHtml}</td>
       <td class="r">${subHtml}</td>
-      <td class="r">${lsHtml}${decHtml}</td>
+      <td class="r">${lsHtml}</td>
       <td class="r">${ltHtml}</td>
       <td class="r">
         <button class="star-btn ${isWatch ? 'on' : ''}" data-watch="${esc(i.key)}" title="Toggle watchlist" aria-label="Watchlist">${isWatch ? '★' : '☆'}</button>
@@ -756,6 +837,13 @@ async function openDrawer(key) {
       ` : '<p class="muted">Category subscription not reported yet.</p>'}
     </div>
 
+    ${ipo.decision?.reasons?.length ? `
+      <div class="detail-section">
+        <h3>Decision Desk Call: ${esc(ipo.decision.shortLabel || ipo.decision.label)} ${ipo.decision.score != null ? `(${ipo.decision.score}/100 · Grade ${ipo.decision.grade}/5 · ${ipo.decision.confidence}% data)` : ''}</h3>
+        <ul class="reasons">${ipo.decision.reasons.map((r) => `<li><span class="pts ${r.impact === '+' ? 'up-t' : r.impact === '-' ? 'down-t' : 'muted'}">${esc(r.impact)}</span><span>${esc(r.text)}</span></li>`).join('')}</ul>
+      </div>
+    ` : ''}
+
     <div class="grid2">
       <div class="detail-section">
         <h3>Listing Score ${ls?.score != null ? `(${ls.score}/100 · ${ls.verdict.label})` : ''}</h3>
@@ -926,6 +1014,7 @@ function renderAll() {
   renderKpis();
   renderBucketTabs();
   renderTable();
+  renderLiveCalls();
   renderBoardCharts();
   populateCalculators();
   $('compare-count').textContent = state.compare.length;
@@ -997,6 +1086,17 @@ function init() {
   $('perf-tbody').addEventListener('click', (e) => {
     const row = e.target.closest('tr[data-key]');
     if (row) openDrawer(row.dataset.key);
+  });
+  $('calls-tbody').addEventListener('click', (e) => {
+    const row = e.target.closest('tr[data-key]');
+    if (row) openDrawer(row.dataset.key);
+  });
+  $('calls-board-filter').addEventListener('click', (e) => {
+    const btn = e.target.closest('button[data-cboard]');
+    if (!btn) return;
+    state.callsBoard = btn.dataset.cboard;
+    $('calls-board-filter').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    renderLiveCalls();
   });
   $('perf-search').addEventListener('input', (e) => { state.perfQ = e.target.value; renderPerformance(); });
   $('perf-sort').addEventListener('change', (e) => { state.perfSort = e.target.value; renderPerformance(); });
