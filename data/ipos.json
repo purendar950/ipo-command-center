@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T08:24:32.636Z",
-  "count": 404,
+  "updatedAt": "2026-12-28T20:49:33.980Z",
+  "count": 412,
   "accuracy": {
     "count": 42,
     "hits": 27,
@@ -451,18 +451,18 @@
       "issueSizeCr": 21.07,
       "issueType": "Fresh Issue",
       "minInvestment": 259200,
-      "gmp": 42,
-      "gmpPct": 51.85,
+      "gmp": 45,
+      "gmpPct": 55.56,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.021Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
       "gmpLow": null,
       "gmpHigh": 50,
       "subscription": {
         "qib": 0,
         "nii": 7.09,
         "retail": 7.51,
-        "total": 18.15
+        "total": 37.55
       },
       "isListed": false,
       "listingPrice": null,
@@ -499,12 +499,13 @@
         "investorgain",
         "nse",
         "groww",
-        "chittorgarh"
+        "chittorgarh",
+        "ipowatch"
       ],
       "bucket": "open",
-      "estListing": 123,
-      "profitPerLotGmp": 67200,
-      "minProfitGmp": 134400,
+      "estListing": 126,
+      "profitPerLotGmp": 72000,
+      "minProfitGmp": 144000,
       "profitAtListing": null,
       "profitNow": null,
       "minLots": 2,
@@ -568,11 +569,11 @@
         "reasons": [
           {
             "impact": 35,
-            "text": "GMP +51.9% of issue price: very strong demand."
+            "text": "GMP +55.6% of issue price: very strong demand."
           },
           {
             "impact": 8,
-            "text": "Subscribed 18.15×: solid demand."
+            "text": "Subscribed 37.55×: solid demand."
           },
           {
             "impact": -10,
@@ -639,17 +640,17 @@
         "label": "LOTTERY",
         "shortLabel": "Apply · lottery",
         "tone": "warn",
-        "score": 71,
+        "score": 72,
         "grade": 4,
         "confidence": 100,
-        "expectedPerBid": 16783,
+        "expectedPerBid": 18037,
         "invested": 259200,
-        "basePct": 49.85,
-        "bearPct": 10.93,
+        "basePct": 53.56,
+        "bearPct": 12.78,
         "reasons": [
           {
             "impact": "+",
-            "text": "GMP +51.85% implies strong listing demand."
+            "text": "GMP +55.56% implies strong listing demand."
           },
           {
             "impact": "-",
@@ -663,18 +664,18 @@
         "scenarios": {
           "bear": {
             "label": "Bear (-50%)",
-            "gmp": 21,
-            "profit": 33600
+            "gmp": 22.5,
+            "profit": 36000
           },
           "base": {
             "label": "Base (Live)",
-            "gmp": 42,
-            "profit": 67200
+            "gmp": 45,
+            "profit": 72000
           },
           "bull": {
             "label": "Bull (+50%)",
-            "gmp": 63,
-            "profit": 100800
+            "gmp": 67.5,
+            "profit": 108000
           }
         }
       }
@@ -700,21 +701,21 @@
       "issueSizeCr": 150.43,
       "issueType": "Offer for Sale + Fresh Issue",
       "minInvestment": 14820,
-      "gmp": 5,
-      "gmpPct": 8.77,
+      "gmp": 4,
+      "gmpPct": 7.02,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.030Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
       "gmpLow": null,
       "gmpHigh": 5,
       "subscription": {
         "qib": 7.82,
         "nii": 4.07,
+        "shni": 0.58,
+        "bhni": 5.81,
         "retail": 0.15,
         "employee": 0.41,
-        "total": 1.44,
-        "shni": 0.58,
-        "bhni": 5.81
+        "total": 2.82
       },
       "isListed": false,
       "listingPrice": null,
@@ -751,12 +752,13 @@
         "investorgain",
         "nse",
         "groww",
-        "chittorgarh"
+        "chittorgarh",
+        "ipowatch"
       ],
       "bucket": "open",
-      "estListing": 62,
-      "profitPerLotGmp": 1300,
-      "minProfitGmp": 1300,
+      "estListing": 61,
+      "profitPerLotGmp": 1040,
+      "minProfitGmp": 1040,
       "profitAtListing": null,
       "profitNow": null,
       "minLots": 1,
@@ -830,15 +832,19 @@
         }
       },
       "listingScore": {
-        "score": 55,
+        "score": 50,
         "verdict": {
-          "label": "Fair",
-          "tone": "warn"
+          "label": "Weak",
+          "tone": "bad"
         },
         "reasons": [
           {
+            "impact": -5,
+            "text": "GMP +7%: weak buffer against market dip."
+          },
+          {
             "impact": 5,
-            "text": "GMP +8.8%: moderate gain expectation."
+            "text": "GMP rising: ₹3 → ₹4.5."
           }
         ]
       },
@@ -893,17 +899,17 @@
         "label": "CONSIDER",
         "shortLabel": "Consider",
         "tone": "warn",
-        "score": 49,
+        "score": 48,
         "grade": 3,
         "confidence": 100,
-        "expectedPerBid": 1146,
+        "expectedPerBid": 889,
         "invested": 14820,
-        "basePct": 8.27,
-        "bearPct": -3.61,
+        "basePct": 6.52,
+        "bearPct": -4.49,
         "reasons": [
           {
             "impact": "-",
-            "text": "Thin GMP (+8.77%) after listing costs & slippage."
+            "text": "Thin GMP (+7.02%) after listing costs & slippage."
           },
           {
             "impact": "·",
@@ -913,18 +919,18 @@
         "scenarios": {
           "bear": {
             "label": "Bear (-50%)",
-            "gmp": 2.5,
-            "profit": 650
+            "gmp": 2,
+            "profit": 520
           },
           "base": {
             "label": "Base (Live)",
-            "gmp": 5,
-            "profit": 1300
+            "gmp": 4,
+            "profit": 1040
           },
           "bull": {
             "label": "Bull (+50%)",
-            "gmp": 7.5,
-            "profit": 1950
+            "gmp": 6,
+            "profit": 1560
           }
         }
       }
@@ -950,20 +956,20 @@
       "issueSizeCr": 435,
       "issueType": "Offer for Sale + Fresh Issue",
       "minInvestment": 14946,
-      "gmp": 7,
-      "gmpPct": 6.6,
+      "gmp": 3,
+      "gmpPct": 2.83,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.022Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
       "gmpLow": null,
       "gmpHigh": 8,
       "subscription": {
         "qib": 0,
         "nii": 0.19,
-        "retail": 0.33,
-        "total": 0.25,
         "shni": 0.19,
-        "bhni": 0.18
+        "bhni": 0.18,
+        "retail": 0.33,
+        "total": 0.42
       },
       "isListed": false,
       "listingPrice": null,
@@ -1000,12 +1006,13 @@
         "investorgain",
         "nse",
         "groww",
-        "chittorgarh"
+        "chittorgarh",
+        "ipowatch"
       ],
       "bucket": "open",
-      "estListing": 113,
-      "profitPerLotGmp": 987,
-      "minProfitGmp": 987,
+      "estListing": 109,
+      "profitPerLotGmp": 423,
+      "minProfitGmp": 423,
       "profitAtListing": null,
       "profitNow": null,
       "minLots": 1,
@@ -1070,15 +1077,15 @@
         }
       },
       "listingScore": {
-        "score": 45,
+        "score": 35,
         "verdict": {
           "label": "Weak",
           "tone": "bad"
         },
         "reasons": [
           {
-            "impact": -5,
-            "text": "GMP +6.6%: weak buffer against market dip."
+            "impact": -15,
+            "text": "GMP +2.8%: almost flat; risk of weak listing."
           }
         ]
       },
@@ -1130,20 +1137,20 @@
       "hasDetail": true,
       "hasAiResearch": true,
       "decision": {
-        "label": "CONSIDER",
-        "shortLabel": "Consider",
-        "tone": "warn",
-        "score": 46,
+        "label": "SKIP",
+        "shortLabel": "Skip",
+        "tone": "down",
+        "score": 43,
         "grade": 3,
         "confidence": 100,
-        "expectedPerBid": 834,
+        "expectedPerBid": 274,
         "invested": 14946,
-        "basePct": 6.1,
-        "bearPct": -4.7,
+        "basePct": 2.33,
+        "bearPct": -6.58,
         "reasons": [
           {
             "impact": "-",
-            "text": "Thin GMP (+6.6%) after listing costs & slippage."
+            "text": "Thin GMP (+2.83%) after listing costs & slippage."
           },
           {
             "impact": "·",
@@ -1157,18 +1164,18 @@
         "scenarios": {
           "bear": {
             "label": "Bear (-50%)",
-            "gmp": 3.5,
-            "profit": 494
+            "gmp": 1.5,
+            "profit": 212
           },
           "base": {
             "label": "Base (Live)",
-            "gmp": 7,
-            "profit": 987
+            "gmp": 3,
+            "profit": 423
           },
           "bull": {
             "label": "Bull (+50%)",
-            "gmp": 10.5,
-            "profit": 1481
+            "gmp": 4.5,
+            "profit": 635
           }
         }
       }
@@ -1194,20 +1201,20 @@
       "issueSizeCr": 429.07,
       "issueType": "Offer for Sale",
       "minInvestment": 14840,
-      "gmp": 9,
-      "gmpPct": 3.4,
+      "gmp": 6,
+      "gmpPct": 2.26,
       "gmpCrossCheck": 7,
       "gmpCrossSource": "ipowatch",
-      "gmpUpdatedAt": "2026-12-28T08:24:32.030Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
       "gmpLow": null,
       "gmpHigh": 18,
       "subscription": {
         "qib": 0.36,
         "nii": 2.64,
-        "retail": 0.24,
-        "total": 0.93,
         "shni": 0.5,
-        "bhni": 3.72
+        "bhni": 3.72,
+        "retail": 0.24,
+        "total": 1.63
       },
       "isListed": false,
       "listingPrice": null,
@@ -1248,9 +1255,9 @@
         "chittorgarh"
       ],
       "bucket": "open",
-      "estListing": 274,
-      "profitPerLotGmp": 504,
-      "minProfitGmp": 504,
+      "estListing": 271,
+      "profitPerLotGmp": 336,
+      "minProfitGmp": 336,
       "profitAtListing": null,
       "profitNow": null,
       "minLots": 1,
@@ -1315,19 +1322,15 @@
         }
       },
       "listingScore": {
-        "score": 50,
+        "score": 35,
         "verdict": {
           "label": "Weak",
           "tone": "bad"
         },
         "reasons": [
           {
-            "impact": -5,
-            "text": "GMP +3.4%: weak buffer against market dip."
-          },
-          {
-            "impact": 5,
-            "text": "GMP rising: ₹7 → ₹12."
+            "impact": -15,
+            "text": "GMP +2.3%: almost flat; risk of weak listing."
           }
         ]
       },
@@ -1383,20 +1386,20 @@
       "hasDetail": true,
       "hasAiResearch": true,
       "decision": {
-        "label": "CONSIDER",
-        "shortLabel": "Consider",
-        "tone": "warn",
-        "score": 46,
+        "label": "SKIP",
+        "shortLabel": "Skip",
+        "tone": "down",
+        "score": 44,
         "grade": 3,
         "confidence": 100,
-        "expectedPerBid": 356,
+        "expectedPerBid": 188,
         "invested": 14840,
-        "basePct": 2.9,
-        "bearPct": -6.3,
+        "basePct": 1.76,
+        "bearPct": -6.87,
         "reasons": [
           {
             "impact": "-",
-            "text": "Thin GMP (+3.4%) after listing costs & slippage."
+            "text": "Thin GMP (+2.26%) after listing costs & slippage."
           },
           {
             "impact": "·",
@@ -1414,18 +1417,18 @@
         "scenarios": {
           "bear": {
             "label": "Bear (-50%)",
-            "gmp": 4.5,
-            "profit": 252
+            "gmp": 3,
+            "profit": 168
           },
           "base": {
             "label": "Base (Live)",
-            "gmp": 9,
-            "profit": 504
+            "gmp": 6,
+            "profit": 336
           },
           "bull": {
             "label": "Bull (+50%)",
-            "gmp": 13.5,
-            "profit": 756
+            "gmp": 9,
+            "profit": 504
           }
         }
       }
@@ -1483,7 +1486,8 @@
       "statusHint": "Open",
       "sources": [
         "palash-radar",
-        "heda-tracker"
+        "heda-tracker",
+        "ipowatch"
       ],
       "bucket": "open",
       "estListing": null,
@@ -1640,7 +1644,8 @@
       "brokerReviews": null,
       "statusHint": "upcoming",
       "sources": [
-        "heda-tracker"
+        "heda-tracker",
+        "ipowatch"
       ],
       "bucket": "upcoming",
       "estListing": null,
@@ -1751,7 +1756,8 @@
       "brokerReviews": null,
       "statusHint": "upcoming",
       "sources": [
-        "heda-tracker"
+        "heda-tracker",
+        "ipowatch"
       ],
       "bucket": "upcoming",
       "estListing": null,
@@ -1862,7 +1868,8 @@
       "brokerReviews": null,
       "statusHint": "upcoming",
       "sources": [
-        "heda-tracker"
+        "heda-tracker",
+        "ipowatch"
       ],
       "bucket": "upcoming",
       "estListing": null,
@@ -1973,7 +1980,8 @@
       "brokerReviews": null,
       "statusHint": "upcoming",
       "sources": [
-        "heda-tracker"
+        "heda-tracker",
+        "ipowatch"
       ],
       "bucket": "upcoming",
       "estListing": null,
@@ -4699,6 +4707,117 @@
       }
     },
     {
+      "key": "aragenlifesciences",
+      "slug": "aragen-life-sciences",
+      "name": "Aragen Life Sciences",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": null,
+      "sector": null,
+      "industry": null,
+      "openDate": null,
+      "closeDate": null,
+      "allotmentDate": null,
+      "refundDate": null,
+      "listingDate": null,
+      "priceMin": null,
+      "priceMax": null,
+      "issuePrice": null,
+      "lotSize": null,
+      "issueSizeCr": null,
+      "issueType": null,
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": null,
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": null,
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "ipowatch"
+      ],
+      "bucket": "upcoming",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Wait",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No GMP quoted yet. Check closer to opening."
+          }
+        ]
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "WAIT",
+        "shortLabel": "Wait",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": -8,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
       "key": "ndrinvittrustinvit",
       "slug": "ndr-invit-trust-invit",
       "name": "NDR InvIT Trust InvIT",
@@ -5096,11 +5215,11 @@
       "issueSizeCr": 400,
       "issueType": "Fresh Issue",
       "minInvestment": 14910,
-      "gmp": 9.5,
-      "gmpPct": 6.69,
+      "gmp": 8,
+      "gmpPct": 5.63,
       "gmpCrossCheck": 0,
       "gmpCrossSource": "ipowatch",
-      "gmpUpdatedAt": "2026-12-28T08:24:32.030Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
       "gmpLow": null,
       "gmpHigh": 15,
       "subscription": {
@@ -5151,9 +5270,9 @@
         "chittorgarh"
       ],
       "bucket": "closed",
-      "estListing": 151.5,
-      "profitPerLotGmp": 998,
-      "minProfitGmp": 998,
+      "estListing": 150,
+      "profitPerLotGmp": 840,
+      "minProfitGmp": 840,
       "profitAtListing": null,
       "profitNow": null,
       "minLots": 1,
@@ -5226,11 +5345,11 @@
         "reasons": [
           {
             "impact": -5,
-            "text": "GMP +6.7%: weak buffer against market dip."
+            "text": "GMP +5.6%: weak buffer against market dip."
           },
           {
             "impact": -5,
-            "text": "GMP sources diverge (₹9.5 vs ₹0)."
+            "text": "GMP sources diverge (₹8 vs ₹0)."
           },
           {
             "impact": 8,
@@ -5297,17 +5416,17 @@
         "label": "CLOSED",
         "shortLabel": "Closed",
         "tone": "muted",
-        "score": 63,
+        "score": 62,
         "grade": 4,
         "confidence": 100,
-        "expectedPerBid": 42,
+        "expectedPerBid": 34,
         "invested": 14910,
-        "basePct": 6.19,
-        "bearPct": -4.65,
+        "basePct": 5.13,
+        "bearPct": -5.18,
         "reasons": [
           {
             "impact": "-",
-            "text": "Thin GMP (+6.69%) after listing costs & slippage."
+            "text": "Thin GMP (+5.63%) after listing costs & slippage."
           },
           {
             "impact": "·",
@@ -5325,18 +5444,18 @@
         "scenarios": {
           "bear": {
             "label": "Bear (-50%)",
-            "gmp": 4.75,
-            "profit": 499
+            "gmp": 4,
+            "profit": 420
           },
           "base": {
             "label": "Base (Live)",
-            "gmp": 9.5,
-            "profit": 998
+            "gmp": 8,
+            "profit": 840
           },
           "bull": {
             "label": "Bull (+50%)",
-            "gmp": 14.25,
-            "profit": 1496
+            "gmp": 12,
+            "profit": 1260
           }
         }
       }
@@ -5408,7 +5527,8 @@
         "aman-pulse",
         "investorgain",
         "groww",
-        "chittorgarh"
+        "chittorgarh",
+        "ipowatch"
       ],
       "bucket": "closed",
       "estListing": 84,
@@ -5608,7 +5728,7 @@
       "gmpPct": 1.47,
       "gmpCrossCheck": 0,
       "gmpCrossSource": "ipowatch",
-      "gmpUpdatedAt": "2026-12-28T08:24:32.030Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
       "gmpLow": null,
       "gmpHigh": 7,
       "subscription": {
@@ -5854,11 +5974,11 @@
       "issueSizeCr": 3409.5,
       "issueType": "Offer for Sale + Fresh Issue",
       "minInvestment": 14994,
-      "gmp": 0,
-      "gmpPct": 0,
+      "gmp": 0.5,
+      "gmpPct": 0.51,
       "gmpCrossCheck": 27,
       "gmpCrossSource": "ipowatch",
-      "gmpUpdatedAt": "2026-12-28T08:24:32.031Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
       "gmpLow": null,
       "gmpHigh": 27,
       "subscription": {
@@ -5909,9 +6029,9 @@
         "chittorgarh"
       ],
       "bucket": "closed",
-      "estListing": 98,
-      "profitPerLotGmp": 0,
-      "minProfitGmp": 0,
+      "estListing": 98.5,
+      "profitPerLotGmp": 77,
+      "minProfitGmp": 77,
       "profitAtListing": null,
       "profitNow": null,
       "minLots": 1,
@@ -5992,16 +6112,16 @@
         },
         "reasons": [
           {
-            "impact": -30,
-            "text": "GMP 0%: grey market expects flat or negative listing."
+            "impact": -15,
+            "text": "GMP +0.5%: almost flat; risk of weak listing."
           },
           {
             "impact": -15,
-            "text": "GMP cooled from ₹27 peak to ₹0 over the last 7 days."
+            "text": "GMP cooled from ₹27 peak to ₹0.5 over the last 7 days."
           },
           {
             "impact": -5,
-            "text": "GMP sources diverge (₹0 vs ₹27)."
+            "text": "GMP sources diverge (₹0.5 vs ₹27)."
           },
           {
             "impact": -15,
@@ -6068,17 +6188,17 @@
         "label": "CLOSED",
         "shortLabel": "Closed",
         "tone": "muted",
-        "score": 32,
+        "score": 33,
         "grade": 2,
         "confidence": 100,
-        "expectedPerBid": -49,
+        "expectedPerBid": -24,
         "invested": 14994,
-        "basePct": -0.5,
-        "bearPct": -8,
+        "basePct": 0.01,
+        "bearPct": -7.74,
         "reasons": [
           {
             "impact": "-",
-            "text": "No positive grey-market premium quoted."
+            "text": "Thin GMP (+0.51%) after listing costs & slippage."
           },
           {
             "impact": "·",
@@ -6088,18 +6208,18 @@
         "scenarios": {
           "bear": {
             "label": "Bear (-50%)",
-            "gmp": 0,
-            "profit": 0
+            "gmp": 0.25,
+            "profit": 38
           },
           "base": {
             "label": "Base (Live)",
-            "gmp": 0,
-            "profit": 0
+            "gmp": 0.5,
+            "profit": 77
           },
           "bull": {
             "label": "Bull (+50%)",
-            "gmp": 0,
-            "profit": 0
+            "gmp": 0.75,
+            "profit": 115
           }
         }
       }
@@ -6360,253 +6480,6 @@
             "label": "Bull (+50%)",
             "gmp": 0,
             "profit": 0
-          }
-        }
-      }
-    },
-    {
-      "key": "ecofuelsystems",
-      "slug": "ecofuel-systems-india",
-      "name": "Ecofuel Systems India",
-      "symbol": "ECOFUEL",
-      "board": "SME",
-      "exchange": "NSE SME",
-      "sector": "Automobile and Auto Components",
-      "industry": "Auto Components & Equipments",
-      "openDate": "2026-12-21",
-      "closeDate": "2026-12-23",
-      "allotmentDate": "2026-12-24",
-      "refundDate": "2026-12-25",
-      "listingDate": "2026-12-29",
-      "priceMin": 108,
-      "priceMax": 108,
-      "issuePrice": 108,
-      "lotSize": 1200,
-      "issueSizeCr": 64.83,
-      "issueType": "Fresh Issue",
-      "minInvestment": 259200,
-      "gmp": 3,
-      "gmpPct": 2.78,
-      "gmpCrossCheck": 0,
-      "gmpCrossSource": "ipowatch",
-      "gmpUpdatedAt": "2026-12-28T08:24:32.031Z",
-      "gmpLow": null,
-      "gmpHigh": 23,
-      "subscription": {
-        "qib": 4.35,
-        "nii": 2.99,
-        "shni": 3.2,
-        "bhni": 2.88,
-        "retail": 4.46,
-        "total": 3.95
-      },
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": "Skyline Financial Services Private Limited",
-      "allotmentUrl": null,
-      "website": "https://ecofuel.com",
-      "logoUrl": "https://www.ipoguru.in/storage/logos/ecofuel-systems-india-sme-ipo.webp",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ECOFUEL.zip",
-      "igUrl": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
-      "iwUrl": "https://ipowatch.in/ecofuel-systems-india-ipo-details/",
-      "cgUrl": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
-      "guruUrl": "https://www.ipoguru.in/ipo/ecofuel-systems-india-sme-ipo",
-      "growwUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
-      "leadManagers": "Arihant Capital",
-      "rating": 1,
-      "brokerReviews": {
-        "subscribe": 0,
-        "mayApply": 0,
-        "neutral": 0,
-        "avoid": 0
-      },
-      "statusHint": "allotted",
-      "sources": [
-        "vikas-tracker",
-        "palash-radar",
-        "heda-tracker",
-        "jigar-app",
-        "djsoni-desk",
-        "aman-pulse",
-        "investorgain",
-        "nse",
-        "ipowatch",
-        "groww",
-        "chittorgarh"
-      ],
-      "bucket": "closed",
-      "estListing": 111,
-      "profitPerLotGmp": 3600,
-      "minProfitGmp": 7200,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 2,
-      "minShares": 2400,
-      "allotment": {
-        "rows": [
-          {
-            "key": "retail",
-            "label": "Individual (Retail)",
-            "range": "Min. application (2 lots)",
-            "times": 4.46,
-            "probability": 0.2242152466367713,
-            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-            "kind": "draw"
-          },
-          {
-            "key": "shni",
-            "label": "sHNI",
-            "range": "₹2 L – ₹10 L",
-            "times": 3.2,
-            "probability": 0.3125,
-            "how": "Separate lottery draw among sHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "bhni",
-            "label": "bHNI",
-            "range": "Above ₹10 L",
-            "times": 2.88,
-            "probability": 0.3472222222222222,
-            "how": "Separate lottery draw among bHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "qib",
-            "label": "QIB",
-            "range": "Institutions",
-            "times": 4.35,
-            "probability": 0.2298850574712644,
-            "how": "Proportional allotment (no lottery draw).",
-            "kind": "prop"
-          }
-        ],
-        "rough": false,
-        "retail": {
-          "key": "retail",
-          "label": "Individual (Retail)",
-          "range": "Min. application (2 lots)",
-          "times": 4.46,
-          "probability": 0.2242152466367713,
-          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-          "kind": "draw"
-        },
-        "hni": {
-          "key": "shni",
-          "label": "sHNI",
-          "range": "₹2 L – ₹10 L",
-          "times": 3.2,
-          "probability": 0.3125,
-          "how": "Separate lottery draw among sHNI applicants.",
-          "kind": "draw"
-        }
-      },
-      "listingScore": {
-        "score": 10,
-        "verdict": {
-          "label": "Weak",
-          "tone": "bad"
-        },
-        "reasons": [
-          {
-            "impact": -15,
-            "text": "GMP +2.8%: almost flat; risk of weak listing."
-          },
-          {
-            "impact": -15,
-            "text": "GMP cooled from ₹23 peak to ₹3 over the last 7 days."
-          },
-          {
-            "impact": -10,
-            "text": "SME issue: thinner liquidity, volatile GMP, larger minimum outlay."
-          },
-          {
-            "impact": 0,
-            "text": "Bidding closed; score is for reference only."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": 55,
-        "verdict": {
-          "label": "Fair",
-          "tone": "warn"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
-          },
-          {
-            "impact": 10,
-            "text": "Profitable: PAT ₹12.36 Cr in 31 MAR 2026."
-          },
-          {
-            "impact": 10,
-            "text": "Profit after tax grew every reported full year."
-          },
-          {
-            "impact": 5,
-            "text": "Revenue CAGR +12.1% over 2 yrs."
-          },
-          {
-            "impact": 0,
-            "text": "P/E 15.58× (no listed peers for comparison)."
-          },
-          {
-            "impact": 5,
-            "text": "100% fresh issue: all capital goes into the business."
-          },
-          {
-            "impact": -15,
-            "text": "SME board: higher business concentration and post-listing liquidity risk."
-          }
-        ]
-      },
-      "valuationSignal": null,
-      "closingToday": false,
-      "hasDetail": true,
-      "hasAiResearch": true,
-      "decision": {
-        "label": "CLOSED",
-        "shortLabel": "Closed",
-        "tone": "muted",
-        "score": 37,
-        "grade": 2,
-        "confidence": 100,
-        "expectedPerBid": 344,
-        "invested": 259200,
-        "basePct": 0.78,
-        "bearPct": -13.61,
-        "reasons": [
-          {
-            "impact": "-",
-            "text": "Thin GMP (+2.78%) after listing costs & slippage."
-          },
-          {
-            "impact": "-",
-            "text": "18% of 11 comparable SME IPOs listed positive (avg -3.5%)."
-          }
-        ],
-        "scenarios": {
-          "bear": {
-            "label": "Bear (-50%)",
-            "gmp": 1.5,
-            "profit": 1800
-          },
-          "base": {
-            "label": "Base (Live)",
-            "gmp": 3,
-            "profit": 3600
-          },
-          "bull": {
-            "label": "Bull (+50%)",
-            "gmp": 4.5,
-            "profit": 5400
           }
         }
       }
@@ -7006,6 +6879,211 @@
       }
     },
     {
+      "key": "ecofuelsystems",
+      "slug": "ecofuel-systems-india",
+      "name": "Ecofuel Systems India",
+      "symbol": "ECOFUEL",
+      "board": "SME",
+      "exchange": "NSE SME",
+      "sector": "Automobile and Auto Components",
+      "industry": "Auto Components & Equipments",
+      "openDate": "2026-12-21",
+      "closeDate": "2026-12-23",
+      "allotmentDate": "2026-12-24",
+      "refundDate": "2026-12-25",
+      "listingDate": "2026-12-29",
+      "priceMin": 108,
+      "priceMax": 108,
+      "issuePrice": 108,
+      "lotSize": 1200,
+      "issueSizeCr": 64.83,
+      "issueType": "Fresh Issue",
+      "minInvestment": 259200,
+      "gmp": 3,
+      "gmpPct": 2.78,
+      "gmpCrossCheck": 0,
+      "gmpCrossSource": "ipowatch",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
+      "gmpLow": null,
+      "gmpHigh": 23,
+      "subscription": {
+        "qib": 4.35,
+        "nii": 2.99,
+        "shni": 3.2,
+        "bhni": 2.88,
+        "retail": 4.46,
+        "total": 3.95
+      },
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": "Skyline Financial Services Private Limited",
+      "allotmentUrl": null,
+      "website": "https://ecofuel.com",
+      "logoUrl": "https://www.ipoguru.in/storage/logos/ecofuel-systems-india-sme-ipo.webp",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_ECOFUEL.zip",
+      "igUrl": "https://www.investorgain.com/gmp/ecofuel-systems-india-ipo/1634/",
+      "iwUrl": "https://ipowatch.in/ecofuel-systems-india-ipo-details/",
+      "cgUrl": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
+      "guruUrl": "https://www.ipoguru.in/ipo/ecofuel-systems-india-sme-ipo",
+      "growwUrl": "https://groww.in/ipo/ecofuel-systems-india-ipo",
+      "leadManagers": "Arihant Capital",
+      "rating": 1,
+      "brokerReviews": {
+        "subscribe": 0,
+        "mayApply": 0,
+        "neutral": 0,
+        "avoid": 0
+      },
+      "statusHint": "allotted",
+      "sources": [
+        "vikas-tracker",
+        "palash-radar",
+        "heda-tracker",
+        "jigar-app",
+        "djsoni-desk",
+        "aman-pulse",
+        "investorgain",
+        "nse",
+        "ipowatch",
+        "groww",
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": 111,
+      "profitPerLotGmp": 3600,
+      "minProfitGmp": 7200,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 2,
+      "minShares": 2400,
+      "allotment": {
+        "rows": [
+          {
+            "key": "retail",
+            "label": "Individual (Retail)",
+            "range": "Min. application (2 lots)",
+            "times": 4.46,
+            "probability": 0.2242152466367713,
+            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+            "kind": "draw"
+          },
+          {
+            "key": "shni",
+            "label": "sHNI",
+            "range": "₹2 L – ₹10 L",
+            "times": 3.2,
+            "probability": 0.3125,
+            "how": "Separate lottery draw among sHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "bhni",
+            "label": "bHNI",
+            "range": "Above ₹10 L",
+            "times": 2.88,
+            "probability": 0.3472222222222222,
+            "how": "Separate lottery draw among bHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "qib",
+            "label": "QIB",
+            "range": "Institutions",
+            "times": 4.35,
+            "probability": 0.2298850574712644,
+            "how": "Proportional allotment (no lottery draw).",
+            "kind": "prop"
+          }
+        ],
+        "rough": false,
+        "retail": {
+          "key": "retail",
+          "label": "Individual (Retail)",
+          "range": "Min. application (2 lots)",
+          "times": 4.46,
+          "probability": 0.2242152466367713,
+          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+          "kind": "draw"
+        },
+        "hni": {
+          "key": "shni",
+          "label": "sHNI",
+          "range": "₹2 L – ₹10 L",
+          "times": 3.2,
+          "probability": 0.3125,
+          "how": "Separate lottery draw among sHNI applicants.",
+          "kind": "draw"
+        }
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": 55,
+        "verdict": {
+          "label": "Fair",
+          "tone": "warn"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
+          },
+          {
+            "impact": 10,
+            "text": "Profitable: PAT ₹12.36 Cr in 31 MAR 2026."
+          },
+          {
+            "impact": 10,
+            "text": "Profit after tax grew every reported full year."
+          },
+          {
+            "impact": 5,
+            "text": "Revenue CAGR +12.1% over 2 yrs."
+          },
+          {
+            "impact": 0,
+            "text": "P/E 15.58× (no listed peers for comparison)."
+          },
+          {
+            "impact": 5,
+            "text": "100% fresh issue: all capital goes into the business."
+          },
+          {
+            "impact": -15,
+            "text": "SME board: higher business concentration and post-listing liquidity risk."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": true,
+      "hasAiResearch": true,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": 259200,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
       "key": "anjalilabtech",
       "slug": "anjali-labtech",
       "name": "Anjali Labtech",
@@ -7030,7 +7108,7 @@
       "gmpPct": 46.38,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.031Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 307,
       "subscription": {
@@ -7241,7 +7319,7 @@
       "gmpPct": 0,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.031Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 2.5,
       "subscription": {
@@ -7454,7 +7532,7 @@
       "gmpPct": 3.42,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.031Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 30,
       "subscription": {
@@ -7658,7 +7736,7 @@
       "gmpPct": 30.35,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.031Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 129,
       "subscription": {
@@ -8053,7 +8131,7 @@
       "gmpPct": 0,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.032Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 1,
       "subscription": {
@@ -8246,7 +8324,7 @@
       "gmpPct": 4.25,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.032Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 7,
       "subscription": {
@@ -8439,7 +8517,7 @@
       "gmpPct": 1.36,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.032Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 9,
       "subscription": {
@@ -8637,7 +8715,7 @@
       "gmpPct": 2.08,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.032Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 10,
       "subscription": {
@@ -8818,7 +8896,7 @@
       "gmpPct": 5.19,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.032Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 8,
       "subscription": {
@@ -9007,7 +9085,7 @@
       "gmpPct": 1.69,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 2,
       "subscription": {
@@ -9203,7 +9281,7 @@
       "gmpPct": 1.03,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 25,
       "subscription": {
@@ -9594,7 +9672,7 @@
       "gmpPct": 0.56,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 34,
       "subscription": {
@@ -9782,7 +9860,7 @@
       "gmpPct": 0.77,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 0.1,
       "subscription": {
@@ -9910,7 +9988,7 @@
       "gmpPct": 38.98,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 65,
       "subscription": {
@@ -10411,7 +10489,7 @@
       "gmpPct": 27.01,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 114,
       "subscription": {
@@ -10606,7 +10684,7 @@
       "gmpPct": 1.68,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 8,
       "subscription": {
@@ -10801,7 +10879,7 @@
       "gmpPct": 1.23,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.031Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 11,
       "subscription": {
@@ -11005,7 +11083,7 @@
       "gmpPct": 0.47,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.033Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 2,
       "subscription": {
@@ -11198,7 +11276,7 @@
       "gmpPct": 0,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.034Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 4,
       "subscription": {
@@ -11392,7 +11470,7 @@
       "gmpPct": 0,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.034Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 7,
       "subscription": {
@@ -11884,7 +11962,7 @@
       "gmpPct": 10.83,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.034Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 30,
       "subscription": {
@@ -12059,7 +12137,7 @@
       "gmpPct": 2.7,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.034Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 20,
       "subscription": {
@@ -12435,7 +12513,7 @@
       "gmpPct": 4.29,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.035Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 3,
       "subscription": {
@@ -12629,7 +12707,7 @@
       "gmpPct": 0.33,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.035Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 19,
       "subscription": {
@@ -12802,7 +12880,7 @@
       "gmpPct": 1.23,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.035Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 15,
       "subscription": {
@@ -12994,7 +13072,7 @@
       "gmpPct": 0,
       "gmpCrossCheck": null,
       "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T08:24:32.035Z",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.960Z",
       "gmpLow": null,
       "gmpHigh": 5,
       "subscription": {
@@ -25218,6 +25296,112 @@
       }
     },
     {
+      "key": "moneyviewmoneyview",
+      "slug": "moneyview-ltd-moneyview",
+      "name": "Moneyview Ltd. (Moneyview)",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": null,
+      "industry": null,
+      "openDate": "2026-09-24",
+      "closeDate": "2026-09-28",
+      "allotmentDate": "2026-09-29",
+      "refundDate": "2026-09-30",
+      "listingDate": "2026-10-01",
+      "priceMin": 34,
+      "priceMax": 34,
+      "issuePrice": 34,
+      "lotSize": null,
+      "issueSizeCr": 1091.68,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/moneyview-ipo/2936/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "Axis Capital",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
       "key": "coreintegraconsultingservices",
       "slug": "coreintegra-consulting-services-limited",
       "name": "Coreintegra Consulting Services Limited",
@@ -30672,6 +30856,112 @@
       }
     },
     {
+      "key": "manipalpaymentandidentitysolutions",
+      "slug": "manipal-payment-identity-solutions-ltd",
+      "name": "Manipal Payment & Identity Solutions Ltd.",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": null,
+      "industry": null,
+      "openDate": "2026-09-09",
+      "closeDate": "2026-09-11",
+      "allotmentDate": "2026-09-14",
+      "refundDate": "2026-09-15",
+      "listingDate": "2026-09-17",
+      "priceMin": 339,
+      "priceMax": 339,
+      "issuePrice": 339,
+      "lotSize": null,
+      "issueSizeCr": 805,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/manipal-payment-and-identity-solutions-ipo/2524/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "Motilal Oswal Investment",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
       "key": "glasswallsystems",
       "slug": "glass-wall-systems-india-ipo",
       "name": "Glass Wall Systems (India) IPO",
@@ -35891,6 +36181,112 @@
       }
     },
     {
+      "key": "shiprocketshiprocket",
+      "slug": "shiprocket-ltd-shiprocket",
+      "name": "Shiprocket Ltd. (Shiprocket)",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": null,
+      "industry": null,
+      "openDate": "2026-08-12",
+      "closeDate": "2026-08-14",
+      "allotmentDate": "2026-08-17",
+      "refundDate": "2026-08-18",
+      "listingDate": "2026-08-19",
+      "priceMin": 97,
+      "priceMax": 97,
+      "issuePrice": 97,
+      "lotSize": null,
+      "issueSizeCr": 1617.48,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/shiprocket-ipo/2450/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "Axis Capital",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
       "key": "milkymistdairyfood",
       "slug": "milky-mist-dairy-food-ipo",
       "name": "Milky Mist Dairy Food IPO",
@@ -38226,6 +38622,112 @@
       "key": "cubehighwaystrustinvit",
       "slug": "cube-highways-trust-invit",
       "name": "Cube Highways Trust InvIT",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": null,
+      "industry": null,
+      "openDate": "2026-07-22",
+      "closeDate": "2026-07-24",
+      "allotmentDate": "2026-07-27",
+      "refundDate": "2026-07-28",
+      "listingDate": "2026-08-03",
+      "priceMin": 152,
+      "priceMax": 152,
+      "issuePrice": 152,
+      "lotSize": null,
+      "issueSizeCr": 5000,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/cube-highways-trust-invit/3192/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "Kotak Mahindra Capital",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
+      "key": "cubehighwaystrust",
+      "slug": "cube-highways-trust",
+      "name": "Cube Highways Trust",
       "symbol": null,
       "board": "Mainboard",
       "exchange": "BSE, NSE",
@@ -45219,6 +45721,112 @@
       }
     },
     {
+      "key": "bagmaneprimeofficereit",
+      "slug": "bagmane-prime-office-reit",
+      "name": "Bagmane Prime Office REIT",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": null,
+      "industry": null,
+      "openDate": "2026-05-05",
+      "closeDate": "2026-05-07",
+      "allotmentDate": "2026-05-08",
+      "refundDate": "2026-05-11",
+      "listingDate": "2026-05-15",
+      "priceMin": 100,
+      "priceMax": 100,
+      "issuePrice": 100,
+      "lotSize": null,
+      "issueSizeCr": 3405,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/bagmane-reit/3090/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "JM Financial",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
       "key": "recodestudios",
       "slug": "recode-studios-ipo",
       "name": "Recode Studios IPO",
@@ -45752,6 +46360,112 @@
       "key": "citiustransnetinvit",
       "slug": "citius-transnet-invit-ipo",
       "name": "Citius Transnet InvIT IPO",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": null,
+      "industry": null,
+      "openDate": "2026-04-17",
+      "closeDate": "2026-04-21",
+      "allotmentDate": "2026-04-22",
+      "refundDate": "2026-04-23",
+      "listingDate": "2026-04-29",
+      "priceMin": 100,
+      "priceMax": 100,
+      "issuePrice": 100,
+      "lotSize": null,
+      "issueSizeCr": 1105,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/citius-transnet-invit-ipo/2862/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "Axis Capital",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
+      "key": "citiustransnetinvestmenttrust",
+      "slug": "citius-transnet-investment-trust",
+      "name": "Citius Transnet Investment Trust",
       "symbol": null,
       "board": "Mainboard",
       "exchange": "BSE, NSE",
@@ -51412,6 +52126,112 @@
       "guruUrl": null,
       "growwUrl": null,
       "leadManagers": "Indorient Financial",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": null,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
+      "key": "shadowfaxtechnologiesshadowfax",
+      "slug": "shadowfax-technologies-ltd-shadowfax",
+      "name": "Shadowfax Technologies Ltd. (Shadowfax)",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": null,
+      "industry": null,
+      "openDate": "2026-01-20",
+      "closeDate": "2026-01-22",
+      "allotmentDate": "2026-01-23",
+      "refundDate": "2026-01-26",
+      "listingDate": "2026-01-28",
+      "priceMin": 124,
+      "priceMax": 124,
+      "issuePrice": 124,
+      "lotSize": null,
+      "issueSizeCr": 1907.27,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/shadowfax-technologies-ipo/2526/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "ICICI Securities",
       "rating": null,
       "brokerReviews": null,
       "statusHint": null,

@@ -1,36 +1,35 @@
 {
-  "checkedAt": "2026-12-28T08:23:53.795Z",
+  "checkedAt": "2026-12-28T20:48:54.712Z",
   "mode": "live",
   "sources": {
     "investorgain": {
       "ok": true,
       "count": 40,
-      "updatedAt": "2026-12-28T08:23:53.795Z"
+      "updatedAt": "2026-12-28T20:48:54.712Z"
     },
     "ipowatch": {
       "ok": true,
-      "count": 7,
-      "updatedAt": "2026-12-28T08:23:53.795Z"
+      "count": 15,
+      "updatedAt": "2026-12-28T20:48:54.712Z"
     },
     "nse": {
-      "ok": true,
-      "count": 27,
-      "updatedAt": "2026-12-28T08:23:53.795Z"
+      "ok": false,
+      "error": "read ETIMEDOUT"
     },
     "groww": {
       "ok": true,
       "count": 58,
-      "updatedAt": "2026-12-28T08:23:53.795Z"
+      "updatedAt": "2026-12-28T20:48:54.712Z"
     },
     "chittorgarh": {
       "ok": true,
       "count": 363,
-      "updatedAt": "2026-12-28T08:23:53.795Z"
+      "updatedAt": "2026-12-28T20:48:54.712Z"
     },
     "news": {
       "ok": true,
       "count": 60,
-      "updatedAt": "2026-12-28T08:24:34.775Z"
+      "updatedAt": "2026-12-28T20:49:36.531Z"
     }
   }
 }

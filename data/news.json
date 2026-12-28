@@ -1,23 +1,30 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-28T08:24:34.775Z",
+  "updatedAt": "2026-12-28T20:49:36.531Z",
   "items": [
     {
       "id": "1",
+      "title": "IPO Listing Today: Anjali LabTech shares up 55% from issue price band - should investors book profits or hold?",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/ipo-listing-today-anjali-labtech-shares-up-55-from-issue-price-band-should-investors-book-profits-or-hold-11798452532321.html",
+      "publishedAt": "2026-12-28T11:02:11.000Z"
+    },
+    {
+      "id": "2",
       "title": "Atomberg Technologies shares rise 42% from IPO price; up 4% today despite tepid market | What's next for shareholders?",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/atomberg-technologies-shares-rise-42-from-ipo-price-up-4-today-despite-tepid-market-whats-next-for-shareholders-11798434371001.html",
       "publishedAt": "2026-12-28T05:57:36.000Z"
     },
     {
-      "id": "2",
+      "id": "3",
       "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
       "publishedAt": "2026-12-28T05:47:35.000Z"
     },
     {
-      "id": "3",
+      "id": "4",
       "title": "IPO mobilisation hits ₹1.97 trn in 2026, ₹3.56 trn in pipeline for 2027",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/ipo/ipo-mobilisation-hits-1-97-trn-in-2026-3-56-trn-in-pipeline-for-2027-126122800245_1.html",
@@ -38,28 +45,28 @@
       "publishedAt": "2026-12-28T04:46:02.000Z"
     },
     {
-      "id": "6",
+      "id": "7",
       "title": "Anjali Labtech makes stellar debut, lists at 50% premium over IPO price",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/anjali-labtech-makes-stellar-debut-lists-at-50-premium-over-ipo-price-126122800172_1.html",
       "publishedAt": "2026-12-28T04:30:44.000Z"
     },
     {
-      "id": "7",
+      "id": "8",
       "title": "Transline Technologies IPO: Why analysts find it a compelling long-term bet",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/transline-technologies-ipo-why-analysts-find-it-a-compelling-long-term-bet-126122800149_1.html",
       "publishedAt": "2026-12-28T04:14:15.000Z"
     },
     {
-      "id": "8",
+      "id": "9",
       "title": "Oswal Cables IPO: Brokerages mixed on ₹435-cr issue; check key details",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/oswal-cables-ipo-brokerages-mixed-on-435-cr-issue-check-key-details-126122800146_1.html",
       "publishedAt": "2026-12-28T04:04:43.000Z"
     },
     {
-      "id": "9",
+      "id": "10",
       "title": "Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/shriram-food-industry-ipo-why-sbi-securities-recommends-avoiding-the-issue-126122800139_1.html",
@@ -94,14 +101,14 @@
       "publishedAt": "2026-12-26T05:02:58.000Z"
     },
     {
-      "id": "14",
+      "id": "15",
       "title": "Straive files papers for ₹3,000 cr IPO; Vertis Infra Trust seeks nod",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/ipo/straive-files-papers-for-3-000-cr-ipo-vertis-infra-trust-seeks-nod-126122500821_1.html",
       "publishedAt": "2026-12-25T16:53:12.000Z"
     },
     {
-      "id": "15",
+      "id": "16",
       "title": "Carlyle-backed Quest Global files draft papers for ₹10.7K crore listing",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html",
@@ -143,7 +150,7 @@
       "publishedAt": "2026-12-24T17:52:05.000Z"
     },
     {
-      "id": "21",
+      "id": "22",
       "title": "Carlsberg India shares debut at 19.8% premium, close 18.5% higher",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html",
@@ -414,13 +421,6 @@
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html",
       "publishedAt": "2026-12-21T14:03:05.000Z"
-    },
-    {
-      "id": "51",
-      "title": "6 IPOs to open for subscription this week to collectively raise Rs 4,089 crore. Check the list",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms",
-      "publishedAt": "2026-12-21T12:17:48.000Z"
     }
   ]
 }
