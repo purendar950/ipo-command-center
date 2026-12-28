@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IPO Command Center · Live Indian IPOs, Dual GMP, Scores &amp; Allotment Odds</title>
+  <meta name="description" content="Unified Indian IPO Dashboard combining NSE, InvestorGain, IPOWatch, IPO Guru, AI research, dual-GMP cross-checks, allotment probabilities, rule-based scores, post-listing performance, and IPO news." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23f5b73b'/><path d='M7 22l6-7 5 4 7-10' stroke='%230b0d10' stroke-width='3' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <div class="brand">
+        <span class="brand-mark">₹</span>
+        <div>
+          <div class="brand-name">IPO Command Center</div>
+          <div class="brand-sub">NSE · InvestorGain · IPOWatch · IPO Guru · AI Research</div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <span class="status-pill" id="status-pill"><i class="dot"></i><span id="status-text">Loading…</span></span>
+        <button id="theme-btn" class="btn icon" title="Toggle Dark/Light theme" aria-label="Toggle theme">☀</button>
+        <button id="refresh-btn" class="btn primary" title="Fetch live GMP, NSE subscription, listing prices &amp; news">
+          <span class="spin" aria-hidden="true"></span><span>Live Refresh</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="main-nav">
+    <div class="wrap nav-inner" role="tablist" aria-label="Dashboard sections">
+      <button class="nav-btn active" data-view="board">Command Board</button>
+      <button class="nav-btn" data-view="performance">After Listing &amp; GMP Audit</button>
+      <button class="nav-btn" data-view="compare">Compare <span class="badge-pill" id="compare-count">0</span></button>
+      <button class="nav-btn" data-view="portfolio">My Applications &amp; Watchlist</button>
+      <button class="nav-btn" data-view="news">News &amp; Market Pulse</button>
+    </div>
+  </nav>
+
+  <main class="wrap page">
+    <div id="toast" class="toast" hidden></div>
+
+    <!-- VIEW 1: COMMAND BOARD -->
+    <section id="view-board" class="view active">
+      <div class="kpis" id="kpi-strip"></div>
+
+      <section class="panel" id="board-panel">
+        <div class="toolbar">
+          <div class="seg" id="bucket-tabs" role="tablist" aria-label="IPO status"></div>
+          <div class="filters">
+            <div class="seg small" id="board-filter" role="group" aria-label="Board">
+              <button type="button" data-board="all" aria-pressed="true">All</button>
+              <button type="button" data-board="Mainboard" aria-pressed="false">Mainboard</button>
+              <button type="button" data-board="SME" aria-pressed="false">SME</button>
+            </div>
+            <input id="search-input" class="search" type="search" placeholder="Search company, symbol, sector…" autocomplete="off" />
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table" id="ipo-table">
+            <thead id="ipo-thead"></thead>
+            <tbody id="ipo-tbody"></tbody>
+          </table>
+          <div id="ipo-empty" class="empty" hidden>No IPOs match your current filter.</div>
+        </div>
+      </section>
+
+      <section class="grid2">
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Live Grey-Market Premium (%)</h2>
+              <p class="sub">Active &amp; upcoming issues ranked by GMP % with profit per lot</p>
+            </div>
+          </div>
+          <div class="chart-box" id="gmp-chart-wrap"><canvas id="gmp-chart"></canvas></div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Recent Listings: Day-1 vs Current</h2>
+              <p class="sub">Opening/listing gain vs latest CMP return</p>
+            </div>
+          </div>
+          <div class="chart-box" id="list-chart-wrap"><canvas id="list-chart"></canvas></div>
+        </div>
+      </section>
+
+      <section class="panel calc-panel">
+        <div class="panel-head">
+          <div>
+            <h2>Quick Lot, Profit &amp; Allotment Calculator</h2>
+            <p class="sub">Estimate capital required, retail/HNI category, allotment odds, and GMP profit</p>
+          </div>
+        </div>
+        <div class="calc-controls">
+          <label>
+            <span>Select IPO</span>
+            <select id="calc-ipo"></select>
+          </label>
+          <label>
+            <span>Lots</span>
+            <input id="calc-lots" type="number" min="1" max="500" value="1" />
+          </label>
+          <label>
+            <span>Custom Est. Gain (%)</span>
+            <input id="calc-custom-pct" type="number" step="0.5" placeholder="Use live GMP" />
+          </label>
+        </div>
+        <div class="calc-results" id="calc-results"></div>
+      </section>
+    </section>
+
+    <!-- VIEW 2: AFTER LISTING & GMP AUDIT -->
+    <section id="view-performance" class="view" hidden>
+      <div class="kpis" id="perf-kpis"></div>
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>GMP Prediction Accuracy Audit</h2>
+            <p class="sub">How often pre-listing GMP direction matched actual listing-day gains across graded listings</p>
+          </div>
+          <div class="filters">
+            <input id="perf-search" class="search" type="search" placeholder="Filter listed IPOs…" />
+            <select id="perf-sort" class="select">
+              <option value="recent">Newest listings</option>
+              <option value="return">Highest current return</option>
+              <option value="listing">Highest listing gain</option>
+              <option value="weak">Lowest current return</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Company</th>
+                <th class="r">Listed</th>
+                <th class="r">Issue Price</th>
+                <th class="r">Pre-List GMP</th>
+                <th class="r">Listing Gain</th>
+                <th class="r">Current (CMP)</th>
+                <th class="r">Profit / Lot Now</th>
+              </tr>
+            </thead>
+            <tbody id="perf-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </section>
+
+    <!-- VIEW 3: COMPARE (UP TO 3 IPOS) -->
+    <section id="view-compare" class="view" hidden>
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Side-by-Side IPO Comparison</h2>
+            <p class="sub">Add up to 3 IPOs from the table or detail drawer to compare valuations, GMP, allotment odds &amp; scores</p>
+          </div>
+          <button id="clear-compare" class="btn small">Clear Compare</button>
+        </div>
+        <div id="compare-grid" class="compare-wrap"></div>
+      </section>
+    </section>
+
+    <!-- VIEW 4: MY APPLICATIONS & WATCHLIST -->
+    <section id="view-portfolio" class="view" hidden>
+      <div class="grid2">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Applicant Profiles (PAN / Family)</h2>
+              <p class="sub">Stored locally in your browser only — never sent to any server</p>
+            </div>
+          </div>
+          <form id="pan-form" class="inline-form">
+            <input id="pan-label" type="text" placeholder="Name (e.g. Self, Mom)" required />
+            <input id="pan-code" type="text" placeholder="PAN (optional, e.g. ABCDE1234F)" maxlength="10" />
+            <button type="submit" class="btn primary small">Add Profile</button>
+          </form>
+          <div id="pan-list" class="chip-list"></div>
+          <div class="registrar-box">
+            <h3>Official Registrar Allotment Portals</h3>
+            <div id="registrar-links" class="link-pills"></div>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>Watchlist (<span id="watch-count">0</span>)</h2>
+              <p class="sub">Star any IPO on the board to track GMP &amp; subscription changes</p>
+            </div>
+          </div>
+          <div id="watchlist-cards" class="stack-list"></div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>My IPO Applications &amp; Notes</h2>
+            <p class="sub">Track applied lots, category, status, and allotment outcome</p>
+          </div>
+          <div class="filters">
+            <button id="export-apps" class="btn small">Export JSON</button>
+          </div>
+        </div>
+        <form id="app-form" class="inline-form wrap-form">
+          <select id="app-ipo" required></select>
+          <select id="app-profile"></select>
+          <input id="app-lots" type="number" min="1" value="1" title="Lots" style="width:80px" />
+          <select id="app-status">
+            <option value="Planned">Planned</option>
+            <option value="Applied">Applied</option>
+            <option value="Allotted">Allotted</option>
+            <option value="Not Allotted">Not Allotted</option>
+          </select>
+          <input id="app-note" type="text" placeholder="Note (e.g. UPI approved)" />
+          <button type="submit" class="btn primary small">Save Entry</button>
+        </form>
+        <div id="apps-list" class="table-wrap"></div>
+      </section>
+    </section>
+
+    <!-- VIEW 5: NEWS & MARKET PULSE -->
+    <section id="view-news" class="view" hidden>
+      <div class="grid2">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>IPO News Feed</h2>
+              <p class="sub">Live headlines from Mint, Business Standard &amp; Economic Times</p>
+            </div>
+          </div>
+          <div id="news-list" class="news-list"></div>
+        </section>
+
+        <div class="stack">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>NIFTY 50 Market Breadth</h2>
+                <p class="sub" id="market-sub">Market mood context for listing risk</p>
+              </div>
+            </div>
+            <div id="market-breadth"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <h2>Pipeline &amp; Source Health</h2>
+                <p class="sub">Status of merged upstream feeds</p>
+              </div>
+              <button id="sync-sources-btn" class="btn small">Re-sync 4 Local Repos</button>
+            </div>
+            <div id="source-health"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p><b>Disclaimer:</b> GMP is unofficial grey-market data and rule-based scores are deterministic heuristics, not investment advice. Read the RHP/DRHP before applying.</p>
+      <p class="muted">Synthesized from JigarRughani/ipo-app · vikas9dev/ipo-tracker · palashkuchroo/ipo-radar · hedaprateek/ipo-tracker</p>
+    </footer>
+  </main>
+
+  <!-- DETAIL DRAWER -->
+  <div id="scrim" class="scrim" hidden></div>
+  <aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-head">
+      <div class="drawer-title-wrap">
+        <div id="drawer-logo"></div>
+        <div>
+          <h2 id="drawer-title">IPO Details</h2>
+          <div id="drawer-badges" class="badges"></div>
+        </div>
+      </div>
+      <div class="drawer-head-actions">
+        <button id="drawer-watch" class="btn small" title="Toggle watchlist">☆ Watch</button>
+        <button id="drawer-compare" class="btn small" title="Add to compare">⇄ Compare</button>
+        <button id="drawer-ics" class="btn small" title="Download calendar events">.ics</button>
+        <button id="drawer-close" class="btn icon" aria-label="Close drawer">✕</button>
+      </div>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

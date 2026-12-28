@@ -1,0 +1,17 @@
+{
+  "name": "ipo-command-center",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Unified Indian IPO Command Center combining NSE, InvestorGain, IPOWatch, IPO Guru, AI company research, dual-GMP cross-checks, allotment odds, rule-based scores, post-listing performance, and IPO news.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "sync-sources": "node scripts/sync-sources.mjs",
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build-site.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

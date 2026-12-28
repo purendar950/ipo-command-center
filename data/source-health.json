@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-28T07:57:07.570Z",
+  "mode": "live",
+  "sources": {
+    "investorgain": {
+      "ok": true,
+      "count": 40,
+      "updatedAt": "2026-12-28T07:57:07.570Z"
+    },
+    "ipowatch": {
+      "ok": true,
+      "count": 7,
+      "updatedAt": "2026-12-28T07:57:07.570Z"
+    },
+    "nse": {
+      "ok": true,
+      "count": 27,
+      "updatedAt": "2026-12-28T07:57:07.570Z"
+    },
+    "news": {
+      "ok": true,
+      "count": 60,
+      "updatedAt": "2026-12-28T07:57:29.049Z"
+    }
+  }
+}
