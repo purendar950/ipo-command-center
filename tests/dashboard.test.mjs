@@ -17,6 +17,7 @@ import { mergeAllDatasets } from '../lib/merge.mjs';
 import { parseGrowwHtml, parseInvestorgainHtml, parseIpowatchGmpHtml } from '../lib/scrapers.mjs';
 import { runBacktest } from '../public/backtest.js';
 import { createServer } from '../scripts/server.mjs';
+import { findApplyAlerts, formatTelegramMessage } from '../scripts/notify.mjs';
 
 test('nameKey normalizes corporate suffixes and status tags', () => {
   assert.equal(nameKey('Oswal Cables Limited'), 'oswalcables');
@@ -224,4 +225,22 @@ test('parseGrowwHtml, valuation signal, decision verdict, and Monte Carlo backte
   ], { minGmpPct: 20 });
   assert.equal(bt.count, 1);
   assert.equal(bt.winRatePct, 100);
+});
+
+test('notify filters only open APPLY and LOTTERY calls and deduplicates sent alerts', () => {
+  const ipos = [
+    { key: 'a', name: 'Alpha', board: 'Mainboard', bucket: 'open', priceMax: 100, minInvestment: 15000, gmp: 30, gmpPct: 30, decision: { label: 'APPLY', shortLabel: 'Apply', score: 78, grade: 4, reasons: [] } },
+    { key: 'b', name: 'Beta', board: 'SME', bucket: 'open', priceMax: 80, minInvestment: 256000, gmp: 40, gmpPct: 50, decision: { label: 'LOTTERY', shortLabel: 'Apply · lottery', score: 72, grade: 4, reasons: [] } },
+    { key: 'c', name: 'Gamma', board: 'Mainboard', bucket: 'open', decision: { label: 'CONSIDER', shortLabel: 'Consider', score: 50 } },
+    { key: 'd', name: 'Delta', board: 'Mainboard', bucket: 'upcoming', decision: { label: 'APPLY', shortLabel: 'Apply', score: 80 } },
+  ];
+  const alerts1 = findApplyAlerts(ipos, { sent: {} });
+  assert.deepEqual(alerts1.map((x) => x.key), ['a', 'b']);
+
+  const alerts2 = findApplyAlerts(ipos, { sent: { a: { sentAt: '2026-12-28T08:00:00Z' } } });
+  assert.deepEqual(alerts2.map((x) => x.key), ['b']);
+
+  const html = formatTelegramMessage(ipos[1]);
+  assert.ok(html.includes('Apply · lottery'));
+  assert.ok(html.includes('Beta'));
 });

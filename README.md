@@ -13,9 +13,13 @@ A unified Indian IPO dashboard & live data pipeline combining the strongest capa
 pnpm test          # run unit & API server tests
 pnpm run sync-sources  # merge local data from ~/ipo-sources/* (if installed)
 pnpm run fetch     # pull live InvestorGain, IPOWatch, NSE, Yahoo Finance & RSS news
+pnpm run notify -- --dry-run  # preview Telegram Apply / Apply·lottery alerts
 pnpm run build     # build static GitHub Pages bundle into site/
 pnpm start         # start local server at http://127.0.0.1:3880
 ```
+
+### Telegram Apply Alerts
+Add `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` to **GitHub Actions → Secrets** (or local environment). Every scheduled refresh notifies once whenever an open IPO has a Call of **Apply** or **Apply · lottery**.
 
 ## Disclaimer
 

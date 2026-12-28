@@ -7,6 +7,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { FILES, readJson } from '../lib/store.mjs';
 import { runLiveFetch } from './fetch.mjs';
+import { runNotify } from './notify.mjs';
 import { runSyncSources } from './sync-sources.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -29,6 +30,7 @@ let refreshPromise = null;
 function triggerRefresh() {
   if (!refreshPromise) {
     refreshPromise = runLiveFetch({ log: console.log })
+      .then(() => runNotify({ log: console.log }))
       .catch((err) => console.error('[server] live fetch failed:', err.message))
       .finally(() => { refreshPromise = null; });
   }
