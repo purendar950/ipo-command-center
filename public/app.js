@@ -1,3 +1,4 @@
+import { BACKTEST_PRESETS, runBacktest } from './backtest.js';
 import {
   REGISTRAR_LINKS,
   buildIcs,
@@ -52,6 +53,7 @@ const state = {
   data: null,
   detailsCache: null,
   historyCache: null,
+  archiveCache: null,
   watch: new Set(readLS(LS.watch, [])),
   compare: readLS(LS.compare, []),
   profiles: readLS(LS.profiles, [{ label: 'Primary', pan: '' }]),
@@ -183,6 +185,30 @@ function renderStatusPill() {
     : `${state.data?.count || 0} IPOs · ${whenIST(state.data?.updatedAt)}`;
 }
 
+function renderClosingBanner() {
+  const closing = (state.data?.ipos || []).filter((i) => i.closingToday);
+  const el = $('closing-banner');
+  if (!closing.length) {
+    el.hidden = true;
+    return;
+  }
+  const summaryText = closing
+    .map((i) => `${i.name} (${i.board}): GMP ${i.gmp != null ? `${rupee(i.gmp)} (${pct(i.gmpPct)})` : 'N/A'}, Min ${rupee(i.minInvestment)}, Sub ${times(i.subscription?.total)}`)
+    .join('\n');
+  el.hidden = false;
+  el.innerHTML = `
+    <div>
+      <b>Closing Today (5:00 PM IST cutoff):</b>
+      ${closing.map((i) => `<span class="chip ${tone(i.gmp)}" style="margin-left:6px;cursor:pointer" data-open-key="${esc(i.key)}">${esc(i.name)} · ${i.gmp != null ? pct(i.gmpPct) : 'No GMP'}</span>`).join('')}
+    </div>
+    <button type="button" class="btn small" id="copy-closing-alert">Copy Alert</button>
+  `;
+  el.querySelectorAll('[data-open-key]').forEach((b) => b.addEventListener('click', () => openDrawer(b.dataset.openKey)));
+  $('copy-closing-alert')?.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(summaryText); toast('Closing-today alert copied'); } catch { toast('Alert ready'); }
+  });
+}
+
 function renderKpis() {
   const ipos = state.data?.ipos || [];
   const open = ipos.filter((i) => i.bucket === 'open');
@@ -281,10 +307,12 @@ function renderTable() {
 
     const ls = i.listingScore;
     const lt = i.longTermScore;
+    const dec = i.decision;
     const lsHtml = ls?.score != null ? `<span class="chip ${ls.verdict.tone}">${ls.score} · ${ls.verdict.label}</span>` : `<span class="chip muted">${ls?.verdict?.label || '—'}</span>`;
     const ltHtml = lt?.score != null ? `<span class="chip ${lt.verdict.tone}">${lt.score} · ${lt.verdict.label}</span>` : `<span class="chip muted">${lt?.verdict?.label || '—'}</span>`;
+    const decHtml = dec ? `<br><small class="muted">${esc(dec.label)}</small>` : '';
 
-    const meta = [i.symbol, i.sector].filter(Boolean).join(' · ') || `${i.sources?.length || 1} src`;
+    const meta = [i.symbol, i.sector, i.valuationSignal?.label].filter(Boolean).join(' · ') || `${i.sources?.length || 1} src`;
     const dateLine = i.bucket === 'listed'
       ? `Listed ${shortDate(i.listingDate)}`
       : dateRange(i.openDate, i.closeDate);
@@ -299,12 +327,12 @@ function renderTable() {
           </div>
         </div>
       </td>
-      <td><span class="num">${dateLine}</span><br><small class="muted">${esc(i.bucket)}</small></td>
+      <td><span class="num">${dateLine}</span><br><small class="muted">${i.closingToday ? '<b class="warn-t">CLOSING TODAY</b>' : esc(i.bucket)}</small></td>
       <td class="r"><span class="num">${i.priceMin && i.priceMax && i.priceMin !== i.priceMax ? `${rupee(i.priceMin)}–${i.priceMax}` : rupee(i.issuePrice ?? i.priceMax)}</span><br><small class="muted num">${rupee(i.minInvestment)}</small></td>
       <td class="r">${gmpBadge}</td>
       <td class="r">${profitHtml}</td>
       <td class="r">${subHtml}</td>
-      <td class="r">${lsHtml}</td>
+      <td class="r">${lsHtml}${decHtml}</td>
       <td class="r">${ltHtml}</td>
       <td class="r">
         <button class="star-btn ${isWatch ? 'on' : ''}" data-watch="${esc(i.key)}" title="Toggle watchlist" aria-label="Watchlist">${isWatch ? '★' : '☆'}</button>
@@ -448,13 +476,45 @@ function renderCalculator() {
   ]
     .map(([l, v, s]) => `<div class="calc-box"><label>${l}</label><strong>${v}</strong><small>${esc(s)}</small></div>`)
     .join('');
+
+  const gmpBase = ipo.gmp ?? 0;
+  $('calc-scenarios').innerHTML = [
+    ['Bear Scenario (-50% GMP)', gmpBase * 0.5],
+    ['Base Scenario (Live GMP)', gmpBase],
+    ['Bull Scenario (+50% GMP)', gmpBase * 1.5],
+  ].map(([label, g]) => {
+    const p = Math.round(shares * g);
+    const gp = px ? (g / px) * 100 : 0;
+    return `<div class="calc-box"><label>${label}</label><strong class="${tone(p)}-t">${signedRupee(p)}</strong><small>GMP ${rupee(Math.round(g * 10) / 10)} (${pct(gp)}) · ${ipo.decision?.label || '—'}</small></div>`;
+  }).join('');
 }
 
 // ---------------------------------------------------------------------------
 // View 2: After Listing & GMP Audit
 // ---------------------------------------------------------------------------
 
+async function renderBacktester() {
+  const sel = $('bt-preset');
+  if (!sel.options.length) {
+    sel.innerHTML = BACKTEST_PRESETS.map((p) => `<option value="${esc(p.id)}">${esc(p.name)}</option>`).join('');
+  }
+  if (!state.archiveCache) {
+    state.archiveCache = await fetchJson('data/backtest-archive.json').catch(() => ({ records: [] }));
+  }
+  const preset = BACKTEST_PRESETS.find((p) => p.id === sel.value) || BACKTEST_PRESETS[0];
+  const accounts = Math.max(1, Number($('bt-accounts').value) || 1);
+  const res = runBacktest(state.archiveCache?.records || state.archiveCache?.ipos || [], preset, { accounts });
+
+  $('bt-results').innerHTML = [
+    ['Eligible IPOs', res.count, `Over 13-month archive (${accounts} PAN${accounts > 1 ? 's' : ''})`],
+    ['Expected Allots', res.expectedAllots, `Win rate ${res.winRatePct}% on allotted issues`],
+    ['Expected Net Profit', signedRupee(res.expectedNet), 'After STT, brokerage, DP & 20.8% STCG'],
+    ['Monte Carlo Range', signedRupee(res.p50), `P10 ${signedRupee(res.p10)} · P90 ${signedRupee(res.p90)}`],
+  ].map(([l, v, s]) => `<div class="calc-box"><label>${l}</label><strong>${v}</strong><small>${esc(s)}</small></div>`).join('');
+}
+
 function renderPerformance() {
+  renderBacktester();
   const acc = state.data?.accuracy || { count: 0, hits: 0, hitRatePct: null, meanAbsErrorPct: null };
   const listed = (state.data?.ipos || []).filter((i) => i.bucket === 'listed');
   const withReturn = listed.filter((i) => i.currentGainPct != null);
@@ -628,6 +688,8 @@ async function openDrawer(key) {
   $('drawer-title').textContent = ipo.name;
   $('drawer-badges').innerHTML = `
     <span class="tag ${ipo.board === 'SME' ? 'sme' : ''}">${esc(ipo.board)}</span>
+    ${ipo.decision ? `<span class="chip ${ipo.decision.tone}">${esc(ipo.decision.label)}</span>` : ''}
+    ${ipo.valuationSignal ? `<span class="tag src">${esc(ipo.valuationSignal.label)} (${esc(ipo.valuationSignal.metric)} ${ipo.valuationSignal.diffPct > 0 ? '+' : ''}${ipo.valuationSignal.diffPct}%)</span>` : ''}
     ${ipo.symbol ? `<span class="tag src">${esc(ipo.symbol)}</span>` : ''}
     ${(ipo.sources || []).map((s) => `<span class="tag src">${esc(s)}</span>`).join('')}
   `;
@@ -762,6 +824,7 @@ async function openDrawer(key) {
         ${ipo.igUrl ? `<a class="link-pill" href="${esc(ipo.igUrl)}" target="_blank" rel="noopener">InvestorGain ↗</a>` : ''}
         ${ipo.iwUrl ? `<a class="link-pill" href="${esc(ipo.iwUrl)}" target="_blank" rel="noopener">IPOWatch ↗</a>` : ''}
         ${ipo.cgUrl ? `<a class="link-pill" href="${esc(ipo.cgUrl)}" target="_blank" rel="noopener">Chittorgarh ↗</a>` : ''}
+        ${ipo.growwUrl ? `<a class="link-pill" href="${esc(ipo.growwUrl)}" target="_blank" rel="noopener">Groww ↗</a>` : ''}
         ${ipo.guruUrl ? `<a class="link-pill" href="${esc(ipo.guruUrl)}" target="_blank" rel="noopener">IPO Guru ↗</a>` : ''}
         ${ipo.website ? `<a class="link-pill" href="${esc(ipo.website)}" target="_blank" rel="noopener">Company Website ↗</a>` : ''}
       </div>
@@ -859,6 +922,7 @@ function toggleCompare(key) {
 
 function renderAll() {
   renderStatusPill();
+  renderClosingBanner();
   renderKpis();
   renderBucketTabs();
   renderTable();
@@ -936,6 +1000,8 @@ function init() {
   });
   $('perf-search').addEventListener('input', (e) => { state.perfQ = e.target.value; renderPerformance(); });
   $('perf-sort').addEventListener('change', (e) => { state.perfSort = e.target.value; renderPerformance(); });
+  $('bt-preset').addEventListener('change', renderBacktester);
+  $('bt-accounts').addEventListener('input', renderBacktester);
 
   $('calc-ipo').addEventListener('change', renderCalculator);
   $('calc-lots').addEventListener('input', renderCalculator);

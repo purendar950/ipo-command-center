@@ -4,15 +4,18 @@ import http from 'node:http';
 import {
   addBusinessDays,
   computeAllotment,
+  computeDecisionVerdict,
   computeGmpAccuracy,
   computeMath,
+  computeValuationSignal,
   deriveBucket,
   nameKey,
   parseDateAny,
 } from '../lib/normalize.mjs';
 import { computeListingScore, computeLongTermScore } from '../lib/score.mjs';
 import { mergeAllDatasets } from '../lib/merge.mjs';
-import { parseInvestorgainHtml, parseIpowatchGmpHtml } from '../lib/scrapers.mjs';
+import { parseGrowwHtml, parseInvestorgainHtml, parseIpowatchGmpHtml } from '../lib/scrapers.mjs';
+import { runBacktest } from '../public/backtest.js';
 import { createServer } from '../server.mjs';
 
 test('nameKey normalizes corporate suffixes and status tags', () => {
@@ -174,4 +177,47 @@ test('server serves dashboard and health endpoints', async () => {
   } finally {
     server.close();
   }
+});
+
+test('parseGrowwHtml, valuation signal, decision verdict, and Monte Carlo backtester work', () => {
+  const growwHtml = `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({
+    props: {
+      pageProps: {
+        openDataList: [{
+          companyName: 'Oswal Cables Ltd',
+          isSme: false,
+          bidStartTimestamp: Date.UTC(2026, 11, 28, 4, 30),
+          bidEndTimestamp: Date.UTC(2026, 11, 30, 11, 30),
+          overallSubscription: 0.25,
+          searchId: 'oswal-cables-ipo',
+          categories: [{ category: 'IND', minPrice: 100, maxPrice: 106, lotSize: 141 }],
+        }],
+      },
+    },
+  })}</script>`;
+  const g = parseGrowwHtml(growwHtml);
+  assert.equal(g.length, 1);
+  assert.equal(g[0].closeDate, '2026-12-30');
+  assert.equal(g[0].lotSize, 141);
+
+  const sig = computeValuationSignal({}, { kpis: { pb: 3.0, peerAvgPB: 4.0 } });
+  assert.equal(sig.label, 'Discount to Peers');
+  assert.equal(sig.diffPct, -25);
+
+  const dec = computeDecisionVerdict({
+    bucket: 'open',
+    gmp: 40,
+    gmpPct: 40,
+    lotSize: 100,
+    listingScore: { score: 85 },
+    allotment: { retail: { probability: 0.05 } },
+  });
+  assert.equal(dec.label, 'LOTTERY');
+  assert.equal(dec.scenarios.bull.profit, 6000);
+
+  const bt = runBacktest([
+    { id: 1, segment: 'Mainboard', price: 100, listing_price: 130, listing_gain_pct: 30, sub_final: 5, gmp_close: 25, close: '2026-10-10', listing: '2026-10-15' },
+  ], { minGmpPct: 20 });
+  assert.equal(bt.count, 1);
+  assert.equal(bt.winRatePct, 100);
 });

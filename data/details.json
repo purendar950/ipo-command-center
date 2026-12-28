@@ -33,11 +33,13 @@
     "kpis": {
       "roe": 32.9,
       "roce": 35.85,
+      "debtEquity": 0.31,
       "ronw": 28.4,
       "patMargin": 6.57,
       "ebitdaMargin": 11.03,
       "eps": 8.57,
-      "debtEquity": 0.31
+      "pb": 2.55,
+      "pe": 17.88
     },
     "peers": [
       {
@@ -208,7 +210,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "oswalcables": {
@@ -245,11 +252,13 @@
     "kpis": {
       "roe": 21.05,
       "roce": 15.27,
+      "debtEquity": 1.7,
       "ronw": 21.05,
       "patMargin": 4.62,
       "ebitdaMargin": 9.27,
       "eps": 1.53,
-      "debtEquity": 1.7
+      "pb": 11.02,
+      "pe": 26.04
     },
     "peers": [
       {
@@ -427,7 +436,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 1,
+      "may_apply": 0,
+      "neutral": 1,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "translinetechnologies": {
@@ -464,11 +478,13 @@
     "kpis": {
       "roe": 32.87,
       "roce": 46.99,
+      "debtEquity": 0.44,
       "ronw": 36.86,
       "patMargin": 14.35,
       "ebitdaMargin": 22.36,
       "eps": 5.44,
-      "debtEquity": 0.44
+      "pb": 9.54,
+      "pe": 33.8
     },
     "peers": [
       {
@@ -642,7 +658,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 3,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "shriramfoodindustry": {
@@ -679,11 +700,13 @@
     "kpis": {
       "roe": 20.02,
       "roce": 15.11,
+      "debtEquity": 0.92,
       "ronw": 20.02,
       "patMargin": 2.4,
       "ebitdaMargin": 4.25,
       "eps": 3.85,
-      "debtEquity": 0.92
+      "pb": 2.5,
+      "pe": 10.9
     },
     "peers": [
       {
@@ -839,7 +862,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "supreetchemicals": {
@@ -885,10 +913,13 @@
     "kpis": {
       "roe": 21.91,
       "roce": 19.63,
+      "debtEquity": 0.66,
       "ronw": 21.91,
       "patMargin": 13.99,
       "ebitdaMargin": 22.61,
-      "eps": 9.17
+      "eps": 9.17,
+      "pb": 2.82,
+      "pe": 13.87
     },
     "peers": [
       {
@@ -1098,7 +1129,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 9,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "maharajapolyfab": {
@@ -1144,12 +1180,13 @@
     "kpis": {
       "roe": 71.15,
       "roce": 31.52,
+      "debtEquity": 1.58,
       "ronw": 50.62,
       "patMargin": 18.98,
       "ebitdaMargin": 35.76,
       "eps": 7.45,
       "pe": 11.28,
-      "debtEquity": 1.58
+      "pb": 4.34
     },
     "peers": [
       {
@@ -1285,7 +1322,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 1,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "krishnabuildspace": {
@@ -1331,11 +1373,13 @@
     "kpis": {
       "roe": 39.28,
       "roce": 31.26,
+      "debtEquity": 0.95,
       "ronw": 30.73,
       "patMargin": 9.76,
       "ebitdaMargin": 16.55,
       "eps": 8.29,
-      "debtEquity": 0.95
+      "pb": 4.92,
+      "pe": 19.15
     },
     "peers": [
       {
@@ -1520,7 +1564,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "sagardefenceengineering": {
@@ -1566,11 +1615,13 @@
     "kpis": {
       "roe": 24.44,
       "roce": 24.31,
+      "debtEquity": 0.18,
       "ronw": 19.47,
       "patMargin": 34.53,
       "ebitdaMargin": 47.5,
       "eps": 0.42,
-      "debtEquity": 0.18
+      "pb": 31.21,
+      "pe": 106.52
     },
     "peers": [
       {
@@ -1777,7 +1828,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 9,
+      "may_apply": 0,
+      "neutral": 3,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "neptuneholidays": {
@@ -1824,8 +1880,11 @@
       "roe": 3.46,
       "roce": 8.29,
       "debtEquity": 0.71,
+      "ronw": 14.4,
       "patMargin": 0.82,
-      "ebitdaMargin": 4.03
+      "ebitdaMargin": 4.03,
+      "pb": 3.23,
+      "pe": 6.16
     },
     "peers": [
       {
@@ -1974,7 +2033,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "ecofuelsystems": {
@@ -2020,11 +2084,13 @@
     "kpis": {
       "roe": 14.8,
       "roce": 17.19,
+      "debtEquity": 1.47,
       "ronw": 12.87,
       "patMargin": 13,
       "ebitdaMargin": 19.71,
       "eps": 4.83,
-      "debtEquity": 1.47
+      "pb": 2.04,
+      "pe": 15.58
     },
     "peers": [],
     "anchors": null,
@@ -2176,7 +2242,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "ndrinvittrustinvit": {
@@ -2184,15 +2255,47 @@
     "financials": [],
     "kpis": {},
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 20,
+      "mfPct": 67.7,
+      "insurancePct": 17.5,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Kotak Equity Savings Fund",
+          "pct": 19.26
+        },
+        {
+          "name": "Sundaram Aggressive Hybrid Fund",
+          "pct": 13.19
+        },
+        {
+          "name": "Dsp Multi Asset Allocation Fund",
+          "pct": 11.11
+        },
+        {
+          "name": "Whiteoak Capital Reit & Invit Alternates Fund 2",
+          "pct": 8.59
+        },
+        {
+          "name": "Qsif Hybrid Long-Short Fund",
+          "pct": 7.41
+        }
+      ]
+    },
     "shareholding": null,
     "reservations": [],
     "objects": [],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 0,
+    "ofsCr": 0,
     "aiResearch": null,
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "sobofilmsholdings": {
@@ -2230,8 +2333,11 @@
       "roe": 10.36,
       "roce": 10.1,
       "debtEquity": 0.54,
+      "ronw": 30.58,
       "patMargin": 8.87,
-      "ebitdaMargin": 14.4
+      "ebitdaMargin": 14.4,
+      "pb": 3.7,
+      "pe": 16.23
     },
     "peers": [
       {
@@ -2339,7 +2445,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "anjalilabtech": {
@@ -2385,11 +2496,13 @@
     "kpis": {
       "roe": 47.99,
       "roce": 46.23,
+      "debtEquity": 0.27,
       "ronw": 48.01,
       "patMargin": 32.18,
       "ebitdaMargin": 42.93,
       "eps": 13.4,
-      "debtEquity": 0.27
+      "pb": 13.55,
+      "pe": 29.03
     },
     "peers": [
       {
@@ -2547,7 +2660,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 3,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "aparadvertisers": {
@@ -2593,11 +2711,13 @@
     "kpis": {
       "roe": 55.16,
       "roce": 55.18,
+      "debtEquity": 0.02,
       "ronw": 43.03,
       "patMargin": 11.5,
       "ebitdaMargin": 16.3,
       "eps": 10.05,
-      "debtEquity": 0.02
+      "pb": 2.81,
+      "pe": 7.68
     },
     "peers": [
       {
@@ -2788,7 +2908,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "applcontainers": {
@@ -2834,11 +2959,13 @@
     "kpis": {
       "roe": 26.67,
       "roce": 17.77,
+      "debtEquity": 0.26,
       "ronw": 16.84,
       "patMargin": 12.98,
       "ebitdaMargin": 19.37,
       "eps": 11.74,
-      "debtEquity": 0.26
+      "pb": 18.67,
+      "pe": 92.02
     },
     "peers": [
       {
@@ -3015,7 +3142,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 1
+    },
     "listingOhlc": null
   },
   "carlsberg": {
@@ -3061,11 +3193,13 @@
     "kpis": {
       "roe": 23.76,
       "roce": 61.7,
+      "debtEquity": 0.01,
       "ronw": 24.87,
       "patMargin": 13.73,
       "ebitdaMargin": 20.9,
       "eps": 9.28,
-      "debtEquity": 0.01
+      "pb": 11.39,
+      "pe": 39.94
     },
     "peers": [
       {
@@ -3247,7 +3381,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 3,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "hotelpolotowers": {
@@ -3282,15 +3421,45 @@
       }
     ],
     "kpis": {
-      "roe": 16.61,
       "roce": 15,
+      "debtEquity": 0.55,
       "ronw": 16.61,
       "patMargin": 15.8,
       "ebitdaMargin": 42.11,
-      "eps": 3.4
+      "roe": 16.61,
+      "eps": 3.4,
+      "pb": 11.88,
+      "pe": 47.02
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 14,
+      "mfPct": 45.8,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Baring Private Equity India Fund Vi",
+          "pct": 14.35
+        },
+        {
+          "name": "Bengal Finance & Investment Pvt.Ltd.",
+          "pct": 11.96
+        },
+        {
+          "name": "Icici Prudential Contra Fund",
+          "pct": 8.77
+        },
+        {
+          "name": "Isif Hybrid Long-Short Fund",
+          "pct": 8.77
+        },
+        {
+          "name": "Edelweiss Recently Listed Ipo Fund",
+          "pct": 7.98
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 76.79,
       "postPromoterPct": null
@@ -3407,7 +3576,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "haritindustries": {
@@ -3444,11 +3618,13 @@
     "kpis": {
       "roe": 27.42,
       "roce": 16.73,
+      "debtEquity": 1.25,
       "ronw": 27.42,
       "patMargin": 10.06,
       "ebitdaMargin": 17.54,
       "eps": 9.97,
-      "pe": 12.62
+      "pe": 12.62,
+      "pb": 2.8
     },
     "peers": [],
     "anchors": null,
@@ -3544,7 +3720,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "ujinpharma": {
@@ -3590,13 +3771,39 @@
     "kpis": {
       "roe": 30.28,
       "roce": 19.05,
+      "debtEquity": 1.63,
       "ronw": 29.16,
       "patMargin": 2.04,
       "ebitdaMargin": 3.32,
-      "eps": 6.64
+      "eps": 6.64,
+      "pb": 5.58,
+      "pe": 10.81
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 4,
+      "mfPct": 0,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Leading Light Fund Vcc-The Vintage",
+          "pct": 51.19
+        },
+        {
+          "name": "Necta Bloom Vcc-Regal Fund",
+          "pct": 22.75
+        },
+        {
+          "name": "Viney Growth Fund",
+          "pct": 20.36
+        },
+        {
+          "name": "Neomile India Opporunity Fund",
+          "pct": 5.69
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 0,
       "postPromoterPct": null
@@ -3704,7 +3911,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "svatantramicrofin": {
@@ -3739,11 +3951,42 @@
       }
     ],
     "kpis": {
+      "roe": 15,
+      "debtEquity": 3.93,
       "ronw": 15.63,
-      "eps": 9.17
+      "eps": 9.17,
+      "pb": 1.87,
+      "pe": 7.33
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 38,
+      "mfPct": 57,
+      "insurancePct": 15.1,
+      "foreignPct": 6.3,
+      "top": [
+        {
+          "name": "Sbi Banking & Financial Services Fund",
+          "pct": 7.93
+        },
+        {
+          "name": "Icici Prudential Banking & Financial Services Fund",
+          "pct": 7.93
+        },
+        {
+          "name": "International Finance Corp.",
+          "pct": 7.93
+        },
+        {
+          "name": "Qsif Equity Ex-Top 100 Long-Short Fund",
+          "pct": 5.26
+        },
+        {
+          "name": "Carmignac Portfolio",
+          "pct": 5.26
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 0,
       "postPromoterPct": null
@@ -3840,7 +4083,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 8,
+      "may_apply": 0,
+      "neutral": 1,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "sillvertonindustries": {
@@ -3886,13 +4134,43 @@
     "kpis": {
       "roe": 18.92,
       "roce": 15.28,
+      "debtEquity": 0.93,
       "ronw": 18.92,
       "patMargin": 9.8,
       "ebitdaMargin": 16.13,
-      "eps": 4.14
+      "eps": 4.14,
+      "pb": 3.29,
+      "pe": 13.38
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 12,
+      "mfPct": 45.1,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Authum Investment & Infrastructure Ltd.",
+          "pct": 31.37
+        },
+        {
+          "name": "Bank Of India Small Cap Fund",
+          "pct": 23.53
+        },
+        {
+          "name": "Bank Of India Manufacturing & Infrastructure Fund",
+          "pct": 7.84
+        },
+        {
+          "name": "Iti Elss Tax Saver Fund",
+          "pct": 7.84
+        },
+        {
+          "name": "Uni Growth Fund",
+          "pct": 7.84
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 79.07,
       "postPromoterPct": null
@@ -4011,7 +4289,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 6,
+      "may_apply": 0,
+      "neutral": 3,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "metatechventures": {
@@ -4061,7 +4344,8 @@
       "patMargin": 27.55,
       "ebitdaMargin": 46.31,
       "eps": 6.64,
-      "pe": 11.6
+      "pe": 11.6,
+      "pb": 4.45
     },
     "peers": [],
     "anchors": null,
@@ -4166,7 +4450,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 1,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "alpsdigitaldevices": {
@@ -4203,13 +4492,43 @@
     "kpis": {
       "roe": 45.73,
       "roce": 31.11,
+      "debtEquity": 1.17,
       "ronw": 45.73,
       "patMargin": 1.43,
       "ebitdaMargin": 2,
-      "eps": 12.72
+      "eps": 12.72,
+      "pb": 4.24,
+      "pe": 5.64
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 10,
+      "mfPct": 0,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Meru Investment Fund Pcc-Cell 1",
+          "pct": 21.9
+        },
+        {
+          "name": "India Max Investment Fund Ltd.",
+          "pct": 21.9
+        },
+        {
+          "name": "Hem Growth Opportunities Fund",
+          "pct": 12.49
+        },
+        {
+          "name": "360 One Lvf Treasury Solutions Fund",
+          "pct": 6.24
+        },
+        {
+          "name": "Aurrevia Deep Value Fund",
+          "pct": 6.24
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 72.99,
       "postPromoterPct": null
@@ -4329,7 +4648,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "dasrahealthcare": {
@@ -4365,10 +4689,13 @@
     ],
     "kpis": {
       "roe": 55.43,
+      "debtEquity": 1.16,
       "ronw": 55.43,
       "patMargin": 22.09,
       "ebitdaMargin": 37.05,
-      "eps": 14.7
+      "eps": 14.7,
+      "pb": 4.19,
+      "pe": 13.02
     },
     "peers": [],
     "anchors": null,
@@ -4406,7 +4733,7 @@
     "objects": [],
     "lockIn": null,
     "freshCr": 72.75,
-    "ofsCr": null,
+    "ofsCr": 0,
     "aiResearch": {
       "provider": "Groq",
       "model": "openai/gpt-oss-120b",
@@ -4482,7 +4809,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "paptech": {
@@ -4516,7 +4848,16 @@
         "debt": 40.74
       }
     ],
-    "kpis": {},
+    "kpis": {
+      "roe": 45.81,
+      "roce": 20.88,
+      "debtEquity": 2.62,
+      "ronw": 45.81,
+      "patMargin": 3.41,
+      "ebitdaMargin": 5.76,
+      "pb": 6.5,
+      "pe": 19.49
+    },
     "peers": [],
     "anchors": null,
     "shareholding": null,
@@ -4524,7 +4865,7 @@
     "objects": [],
     "lockIn": null,
     "freshCr": 39.96,
-    "ofsCr": null,
+    "ofsCr": 0,
     "aiResearch": {
       "provider": "Groq",
       "model": "openai/gpt-oss-20b",
@@ -4596,7 +4937,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "govindahnutrition": {
@@ -4642,10 +4988,13 @@
     "kpis": {
       "roe": 37.58,
       "roce": 21.02,
+      "debtEquity": 1.37,
       "ronw": 37.58,
       "patMargin": 5.44,
       "ebitdaMargin": 9.29,
-      "eps": 10.86
+      "eps": 10.86,
+      "pb": 5.2,
+      "pe": 15.98
     },
     "peers": [],
     "anchors": null,
@@ -4698,7 +5047,7 @@
     "objects": [],
     "lockIn": null,
     "freshCr": 72.08,
-    "ofsCr": null,
+    "ofsCr": 0,
     "aiResearch": {
       "provider": "Groq",
       "model": "openai/gpt-oss-120b",
@@ -4773,7 +5122,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "oyo": {
@@ -4824,14 +5178,42 @@
       }
     ],
     "kpis": {
-      "roe": -67.05,
       "ronw": -67.05,
       "ebitdaMargin": -2.87,
+      "roe": -67.05,
       "eps": -2.89,
-      "pe": -43.94
+      "pe": -43.94,
+      "pb": 24.38
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 52,
+      "mfPct": 53.6,
+      "insurancePct": 12.4,
+      "foreignPct": 16.8,
+      "top": [
+        {
+          "name": "Fidelity Funds-India Focus Fund",
+          "pct": 8.38
+        },
+        {
+          "name": "Sbi Consumption Opportunities Fund",
+          "pct": 5.7
+        },
+        {
+          "name": "Icici Prudential Smallcap Fund",
+          "pct": 5.7
+        },
+        {
+          "name": "Infinity Hybrid Long-Short Fund",
+          "pct": 5.7
+        },
+        {
+          "name": "Aditya Birla Sun Life Consumption Fund",
+          "pct": 5.7
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 25.93,
       "postPromoterPct": null
@@ -4965,7 +5347,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 4,
+      "may_apply": 0,
+      "neutral": 4,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "lalbabaengineering": {
@@ -5002,13 +5389,43 @@
     "kpis": {
       "roe": 27.93,
       "roce": 24.79,
+      "debtEquity": 1.44,
       "ronw": 28.07,
       "patMargin": 6.5,
       "ebitdaMargin": 13.75,
-      "eps": 5.8
+      "eps": 5.8,
+      "pb": 17.83,
+      "pe": 85.08
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 28,
+      "mfPct": 84.5,
+      "insurancePct": 6.9,
+      "foreignPct": 6.9,
+      "top": [
+        {
+          "name": "Sbi Balanced Hybrid Fund",
+          "pct": 11.03
+        },
+        {
+          "name": "Icici Prudential Retirement Fund-Pure Equity Plan",
+          "pct": 7.93
+        },
+        {
+          "name": "Blackrock Global Funds-India Fund",
+          "pct": 6.89
+        },
+        {
+          "name": "Icici Prudential Contra Fund",
+          "pct": 5.86
+        },
+        {
+          "name": "Kotak Manufacture In India Fund",
+          "pct": 5.17
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 0,
       "postPromoterPct": null
@@ -5137,7 +5554,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 1,
+      "may_apply": 0,
+      "neutral": 1,
+      "avoid": 1
+    },
     "listingOhlc": null
   },
   "socialworthtechnologies": {
@@ -5173,12 +5595,42 @@
     ],
     "kpis": {
       "roe": 13.23,
+      "debtEquity": 1.63,
       "ronw": 14.95,
       "patMargin": 12.8,
-      "eps": 8.6
+      "eps": 8.6,
+      "pb": 2.63,
+      "pe": 15.14
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 31,
+      "mfPct": 39.4,
+      "insurancePct": 5.8,
+      "foreignPct": 14.1,
+      "top": [
+        {
+          "name": "Blackrock Global Funds-India Fund",
+          "pct": 8.14
+        },
+        {
+          "name": "Amansa Holdings Pvt.Ltd.",
+          "pct": 8.14
+        },
+        {
+          "name": "Invesco India Business Cycle Fund",
+          "pct": 6.98
+        },
+        {
+          "name": "Tata Banking & Financial Services Fund",
+          "pct": 6.98
+        },
+        {
+          "name": "Steadview Capital Master Fund Ltd.",
+          "pct": 6.98
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 0,
       "postPromoterPct": null
@@ -5312,7 +5764,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 5,
+      "may_apply": 0,
+      "neutral": 1,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "adityacreativeornaments": {
@@ -5358,13 +5815,101 @@
     "kpis": {
       "roe": 41.89,
       "roce": 28.81,
+      "debtEquity": 1.07,
       "ronw": 41.89,
       "patMargin": 8.09,
       "ebitdaMargin": 11.67,
-      "eps": 9.91
+      "eps": 9.91,
+      "pb": 4.48,
+      "pe": 11.06
     },
-    "peers": [],
-    "anchors": null,
+    "peers": [
+      {
+        "name": "R.K.Fashion Accessories Ltd.",
+        "pe": 14.67,
+        "listingGainPct": -7.32
+      },
+      {
+        "name": "Omara Ventures India Ltd.",
+        "pe": 10,
+        "listingGainPct": 2.59
+      },
+      {
+        "name": "SMR Jewels Ltd.",
+        "pe": 18.01,
+        "listingGainPct": -19.49
+      },
+      {
+        "name": "Yaashvi Jewellers Ltd.",
+        "pe": 5.6,
+        "listingGainPct": 4.88
+      },
+      {
+        "name": "Grover Jewells Ltd.",
+        "pe": 12.31,
+        "listingGainPct": 14.55
+      },
+      {
+        "name": "M.K.Sons Fine Jewels Ltd.",
+        "pe": 13.36,
+        "listingGainPct": 0.12
+      },
+      {
+        "name": "Nityas Gems & Jewellery Ltd.",
+        "pe": 14.51,
+        "listingGainPct": 12.2
+      },
+      {
+        "name": "Deepa Jewellers Ltd.",
+        "pe": 13.85,
+        "listingGainPct": 9.77
+      },
+      {
+        "name": "Priority Jewels Ltd.",
+        "pe": 15.21,
+        "listingGainPct": 18.22
+      },
+      {
+        "name": "Shankesh Jewellers Ltd.",
+        "pe": 10.24,
+        "listingGainPct": 2.18
+      },
+      {
+        "name": "Lalithaa Jewellery Mart Ltd.",
+        "pe": 9.95,
+        "listingGainPct": 23.58
+      },
+      {
+        "name": "Advit Jewels Ltd.",
+        "pe": 18.41,
+        "listingGainPct": 29.09
+      },
+      {
+        "name": "PNGS Reva Diamond Jewellery Ltd.",
+        "pe": 14.19,
+        "listingGainPct": 7.24
+      }
+    ],
+    "anchors": {
+      "count": 3,
+      "mfPct": 0,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Zeal Global Opportunities Fund",
+          "pct": 35.9
+        },
+        {
+          "name": "Md Multitrade Scheme I",
+          "pct": 32.05
+        },
+        {
+          "name": "Krushnam Nexus Capital Trust-Krushnam Nexus Capital Scheme 1",
+          "pct": 32.05
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 69.26,
       "postPromoterPct": null
@@ -5493,7 +6038,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "incredholdings": {
@@ -5538,12 +6088,54 @@
     ],
     "kpis": {
       "roe": 10.2,
+      "roce": 9.76,
+      "debtEquity": 2.52,
       "ronw": 10.2,
       "patMargin": 11.41,
-      "eps": 6.37
+      "eps": 6.37,
+      "pb": 1.96,
+      "pe": 14.77
     },
-    "peers": [],
-    "anchors": null,
+    "peers": [
+      {
+        "name": "Asset Reconstruction Co.(India) Ltd.",
+        "pe": 11.08,
+        "listingGainPct": -1.4
+      },
+      {
+        "name": "OnEMI Technology Solutions Ltd.",
+        "pe": 12.65,
+        "listingGainPct": 21.87
+      }
+    ],
+    "anchors": {
+      "count": 19,
+      "mfPct": 38.8,
+      "insurancePct": 13.5,
+      "foreignPct": 25.3,
+      "top": [
+        {
+          "name": "Sbi Children'S Fund-Investment Plan",
+          "pct": 17.41
+        },
+        {
+          "name": "Qsif Active Asset Allocator Long-Short Fund",
+          "pct": 13.48
+        },
+        {
+          "name": "Societe Generale-Odi",
+          "pct": 8.98
+        },
+        {
+          "name": "Blackrock Global Funds-India Fund",
+          "pct": 6.83
+        },
+        {
+          "name": "Blackrock Emerging Frontiers Master Fund Ltd.",
+          "pct": 5.97
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 19.38,
       "postPromoterPct": null
@@ -5670,7 +6262,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 5,
+      "may_apply": 0,
+      "neutral": 3,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "veritasfinance": {
@@ -5715,12 +6312,52 @@
     ],
     "kpis": {
       "roe": 11.25,
+      "debtEquity": 2.36,
       "ronw": 11.25,
       "eps": 26.66,
-      "pe": 13.17
+      "pe": 13.17,
+      "pb": 1.47
     },
-    "peers": [],
-    "anchors": null,
+    "peers": [
+      {
+        "name": "Aye Finance Ltd.",
+        "pe": 14.11,
+        "listingGainPct": -0.08
+      },
+      {
+        "name": "Vaibhav Vyapaar Ltd.",
+        "pe": 55.67,
+        "listingGainPct": -1.76
+      }
+    ],
+    "anchors": {
+      "count": 18,
+      "mfPct": 65.8,
+      "insurancePct": 6.2,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Icici Prudential Smallcap Fund",
+          "pct": 14.08
+        },
+        {
+          "name": "Axis Small Cap Fund",
+          "pct": 14.08
+        },
+        {
+          "name": "360 One Best In Class",
+          "pct": 9.73
+        },
+        {
+          "name": "Mirae Asset Banking & Financial Services Fund",
+          "pct": 8.45
+        },
+        {
+          "name": "Qsif Equity Ex-Top 100 Long-Short Fund",
+          "pct": 8.45
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 0,
       "postPromoterPct": null
@@ -5830,7 +6467,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 6,
+      "may_apply": 0,
+      "neutral": 3,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "motheragrifood": {
@@ -5876,14 +6518,84 @@
     "kpis": {
       "roe": 30.19,
       "roce": 46.02,
+      "debtEquity": 0.68,
       "ronw": 30.19,
       "patMargin": 4.61,
       "ebitdaMargin": 7.21,
       "eps": 4.83,
-      "pe": 8.7
+      "pe": 8.7,
+      "pb": 2.63
     },
-    "peers": [],
-    "anchors": null,
+    "peers": [
+      {
+        "name": "Farm Peace Ltd.",
+        "pe": 11.87,
+        "listingGainPct": 80.51
+      },
+      {
+        "name": "Dhanwel Hybrid Seeds Ltd.",
+        "pe": 10.37,
+        "listingGainPct": -5
+      },
+      {
+        "name": "Adon Agro Commodities Ltd.",
+        "pe": 16.22,
+        "listingGainPct": 17.37
+      },
+      {
+        "name": "M R Maniveni Foods Ltd.",
+        "pe": 18.11,
+        "listingGainPct": -20.9
+      },
+      {
+        "name": "NFP Sampoorna Foods Ltd.",
+        "pe": 16.81,
+        "listingGainPct": -5.82
+      },
+      {
+        "name": "Stanbik Agro Ltd.",
+        "pe": 5.9,
+        "listingGainPct": 11.1
+      },
+      {
+        "name": "Unisem Agritech Ltd.",
+        "pe": 12.21,
+        "listingGainPct": -5
+      },
+      {
+        "name": "Amir Chand Jagdish Kumar (Exports) Ltd.",
+        "pe": 28.86,
+        "listingGainPct": -17.22
+      }
+    ],
+    "anchors": {
+      "count": 5,
+      "mfPct": 0,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Krushnam Nexus Capital Trust-Krushnam Nexus Capital Scheme 1",
+          "pct": 32.83
+        },
+        {
+          "name": "Longthrive Capital Vcc-Trendview Capital Fund",
+          "pct": 26.77
+        },
+        {
+          "name": "Vbcube Ventures Fund",
+          "pct": 13.47
+        },
+        {
+          "name": "Viney Growth Fund",
+          "pct": 13.47
+        },
+        {
+          "name": "North Star Opportunities Fund Vcc-Bull Value Incorporated Vcc Sub Fund",
+          "pct": 13.47
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 69.95,
       "postPromoterPct": null
@@ -6005,7 +6717,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "mehtahitech": {
@@ -6014,13 +6731,174 @@
     "kpis": {
       "roe": 21.71,
       "roce": 18.24,
+      "debtEquity": 0.62,
       "ronw": 17.36,
       "patMargin": 3.64,
       "ebitdaMargin": 6.04,
-      "eps": 6.78
+      "eps": 6.78,
+      "pb": 6.14,
+      "pe": 33.43
     },
-    "peers": [],
-    "anchors": null,
+    "peers": [
+      {
+        "name": "Zetwerk Manufacturing Businesses Ltd.",
+        "pe": -14.17,
+        "listingGainPct": -8.41
+      },
+      {
+        "name": "Bonfiglioli Transmissions Ltd.",
+        "pe": 46.32,
+        "listingGainPct": -1.65
+      },
+      {
+        "name": "HD Fire Protect Ltd.",
+        "pe": 40.69,
+        "listingGainPct": 13.36
+      },
+      {
+        "name": "Tempsens Instruments (India) Ltd.",
+        "pe": 34.05,
+        "listingGainPct": 95.6
+      },
+      {
+        "name": "MV Electrosystems Ltd.",
+        "pe": -68.88,
+        "listingGainPct": 46.53
+      },
+      {
+        "name": "Indo-MIM Ltd.",
+        "pe": 44.01,
+        "listingGainPct": 52.95
+      },
+      {
+        "name": "Lohia Corp Ltd.",
+        "pe": 23.21,
+        "listingGainPct": 16.39
+      },
+      {
+        "name": "Omnitech Engineering Ltd.",
+        "pe": 54.47,
+        "listingGainPct": -9.63
+      },
+      {
+        "name": "HGS (India) Ltd.",
+        "pe": 8.8,
+        "listingGainPct": 40
+      },
+      {
+        "name": "Maxwell Engineering Solutions Ltd.",
+        "pe": 13.39,
+        "listingGainPct": 99.49
+      },
+      {
+        "name": "Carver Roboweld Ltd.",
+        "pe": 21.98,
+        "listingGainPct": 18.12
+      },
+      {
+        "name": "Sollfege Smart Electronics Ltd.",
+        "pe": 15.15,
+        "listingGainPct": 80.33
+      },
+      {
+        "name": "SJP Ultrasonics Ltd.",
+        "pe": 12.07,
+        "listingGainPct": 8.97
+      },
+      {
+        "name": "Roopa Screen Ltd.",
+        "pe": 7.96,
+        "listingGainPct": 80.5
+      },
+      {
+        "name": "FX Multitech Ltd.",
+        "pe": 10.86,
+        "listingGainPct": 11.38
+      },
+      {
+        "name": "SpectraA Technology Solutions Ltd.",
+        "pe": 10.31,
+        "listingGainPct": 99.49
+      },
+      {
+        "name": "Kwick Forensic Solutions Ltd.",
+        "pe": 11.25,
+        "listingGainPct": 75
+      },
+      {
+        "name": "Skytech Infinite Platform Ltd.",
+        "pe": 12.58,
+        "listingGainPct": -8.7
+      },
+      {
+        "name": "Merritronix Ltd.",
+        "pe": 11.83,
+        "listingGainPct": 99.5
+      },
+      {
+        "name": "Adisoft Technologies Ltd.",
+        "pe": 12.82,
+        "listingGainPct": 25.15
+      },
+      {
+        "name": "Highness Microelectronics Ltd.",
+        "pe": 16.7,
+        "listingGainPct": 8.12
+      },
+      {
+        "name": "Tipco Engineering India Ltd.",
+        "pe": 8.73,
+        "listingGainPct": -4.73
+      },
+      {
+        "name": "Gabion Technologies India Ltd.",
+        "pe": 12.18,
+        "listingGainPct": 15.32
+      },
+      {
+        "name": "Admach Systems Ltd.",
+        "pe": 19.56,
+        "listingGainPct": -16
+      },
+      {
+        "name": "Apollo Techno Industries Ltd.",
+        "pe": 9.43,
+        "listingGainPct": 16.88
+      },
+      {
+        "name": "HRS Aluglaze Ltd.",
+        "pe": 26.07,
+        "listingGainPct": 37.81
+      }
+    ],
+    "anchors": {
+      "count": 8,
+      "mfPct": 0,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Aarth Aif Growth Fund",
+          "pct": 20.28
+        },
+        {
+          "name": "Finavenue Capital Trust-Finavenue Growth Fund",
+          "pct": 13.28
+        },
+        {
+          "name": "Ashika Global Finance Pvt.Ltd.",
+          "pct": 11.08
+        },
+        {
+          "name": "Chhattisgarh Investments Ltd.",
+          "pct": 11.08
+        },
+        {
+          "name": "Sb Opportunities Fund Ii",
+          "pct": 11.07
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 69.85,
       "postPromoterPct": null
@@ -6074,10 +6952,15 @@
     ],
     "objects": [],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 153.24,
+    "ofsCr": 0,
     "aiResearch": null,
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 2,
+      "avoid": 1
+    },
     "listingOhlc": null
   },
   "milestonegears": {
@@ -6123,14 +7006,94 @@
     "kpis": {
       "roe": 23.39,
       "roce": 14.48,
+      "debtEquity": 3.17,
       "ronw": 20.91,
       "patMargin": 4.6,
       "ebitdaMargin": 19.09,
       "eps": 3.17,
-      "pe": 59.68
+      "pe": 59.68,
+      "pb": 12.47
     },
-    "peers": [],
-    "anchors": null,
+    "peers": [
+      {
+        "name": "Adroit Industries (India) Ltd.",
+        "pe": 17.89,
+        "listingGainPct": 85.34
+      },
+      {
+        "name": "Hero Motors Ltd.",
+        "pe": 77.78,
+        "listingGainPct": 17.27
+      },
+      {
+        "name": "Dhoot Transmission Ltd.",
+        "pe": 41.36,
+        "listingGainPct": 36.34
+      },
+      {
+        "name": "SEDEMAC Mechatronics Ltd.",
+        "pe": 126.91,
+        "listingGainPct": 7.4
+      },
+      {
+        "name": "Kheria Autocomp Ltd.",
+        "pe": 9.95,
+        "listingGainPct": 2.03
+      },
+      {
+        "name": "Sumax Engineering Ltd.",
+        "pe": 11.66,
+        "listingGainPct": 9.36
+      },
+      {
+        "name": "LAPL Automotive Ltd.",
+        "pe": 9.91,
+        "listingGainPct": 36.48
+      },
+      {
+        "name": "Poojaa Precision Engg.Ltd.",
+        "pe": 14.25,
+        "listingGainPct": 63.95
+      },
+      {
+        "name": "Happy Steels Ltd.",
+        "pe": 9.76,
+        "listingGainPct": 3.79
+      },
+      {
+        "name": "Autofurnish Ltd.",
+        "pe": 11.64,
+        "listingGainPct": 10.12
+      }
+    ],
+    "anchors": {
+      "count": 25,
+      "mfPct": 58.1,
+      "insurancePct": 27.3,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Kotak Small Cap Fund",
+          "pct": 20.51
+        },
+        {
+          "name": "Kotak Funds-India Midcap Fund",
+          "pct": 11.97
+        },
+        {
+          "name": "Aditya Birla Sun Life Transportation & Logistics Fund",
+          "pct": 8.55
+        },
+        {
+          "name": "Clarus Capital I",
+          "pct": 8.55
+        },
+        {
+          "name": "Invesco India Manufacturing Fund",
+          "pct": 8.55
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 59.94,
       "postPromoterPct": null
@@ -6248,7 +7211,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 3,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "shreyasfabtech": {
@@ -6294,13 +7262,41 @@
     "kpis": {
       "roe": 40.6,
       "roce": 37.02,
+      "debtEquity": 0.4,
       "ronw": 40.6,
       "patMargin": 20.2,
       "ebitdaMargin": 28.52,
       "eps": 8.82
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 5,
+      "mfPct": 0,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Zeal Global Opportunites Fund",
+          "pct": 30.16
+        },
+        {
+          "name": "Darwin Evolution Growth Fund",
+          "pct": 17.46
+        },
+        {
+          "name": "Next Orbit Growth Fund Iii",
+          "pct": 17.46
+        },
+        {
+          "name": "Finvesta First",
+          "pct": 17.46
+        },
+        {
+          "name": "Visionary Capital Appreciation Fund",
+          "pct": 17.46
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 0,
       "postPromoterPct": null
@@ -6396,23 +7392,69 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "gujaratvictoryforging": {
     "about": null,
     "financials": [],
-    "kpis": {},
+    "kpis": {
+      "roe": 36.42,
+      "roce": 37.6,
+      "debtEquity": 0.3,
+      "ronw": 37.19,
+      "patMargin": 6.11,
+      "ebitdaMargin": 6.77,
+      "pb": 7.64,
+      "pe": 18.47
+    },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 7,
+      "mfPct": 0,
+      "insurancePct": 0,
+      "foreignPct": 0,
+      "top": [
+        {
+          "name": "Zeta Global Funds (Oeic) Pcc Ltd.-Zeta Series B Fund Pc",
+          "pct": 18.97
+        },
+        {
+          "name": "Nippon India Equity Opportunities Aif-Scheme 7",
+          "pct": 17.78
+        },
+        {
+          "name": "Lc Pharos Multi Strategy Fund Vcc-Lc Pharos Multi Strategy Fund Sf1",
+          "pct": 17.78
+        },
+        {
+          "name": "Nippon India Equity Opportunities Aif-Scheme 9",
+          "pct": 11.86
+        },
+        {
+          "name": "Ashika Global Finance Pvt.Ltd.",
+          "pct": 11.86
+        }
+      ]
+    },
     "shareholding": null,
     "reservations": [],
     "objects": [],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 98.8,
+    "ofsCr": 182.4,
     "aiResearch": null,
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 6,
+      "may_apply": 0,
+      "neutral": 3,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "yogirajpowertech": {
@@ -6458,13 +7500,106 @@
     "kpis": {
       "roe": 27.13,
       "roce": 48.09,
+      "debtEquity": 1.21,
       "ronw": 27.13,
       "patMargin": 11.82,
       "ebitdaMargin": 22.8,
       "eps": 7.33,
-      "pe": 11.05
+      "pe": 11.05,
+      "pb": 3
     },
-    "peers": [],
+    "peers": [
+      {
+        "name": "Ajwa Projects Ltd.",
+        "pe": 14.97,
+        "listingGainPct": -5
+      },
+      {
+        "name": "Core4 Engineers Ltd.",
+        "pe": 11.12,
+        "listingGainPct": -16
+      },
+      {
+        "name": "Ravita Engineering Services Ltd.",
+        "pe": 10.92,
+        "listingGainPct": 1.52
+      },
+      {
+        "name": "Sai Urja Indo Ventures Ltd.",
+        "pe": 20.96,
+        "listingGainPct": 24.29
+      },
+      {
+        "name": "Infrax Renewable Ltd.",
+        "pe": 11.19,
+        "listingGainPct": 1.44
+      },
+      {
+        "name": "Paluck Technologies Ltd.",
+        "pe": 6.95,
+        "listingGainPct": 2.38
+      },
+      {
+        "name": "Oneindig Technologies Ltd.",
+        "pe": 18.53,
+        "listingGainPct": 31.25
+      },
+      {
+        "name": "Leapfrog Engineering Services Ltd.",
+        "pe": 15.19,
+        "listingGainPct": 0.43
+      },
+      {
+        "name": "Safety Controls & Devices Ltd.",
+        "pe": 12.3,
+        "listingGainPct": -1.26
+      },
+      {
+        "name": "Srinibas Pradhan Constructions Ltd.",
+        "pe": 9.15,
+        "listingGainPct": 6.53
+      },
+      {
+        "name": "GRE Renew Enertech Ltd.",
+        "pe": 15.72,
+        "listingGainPct": -13.14
+      },
+      {
+        "name": "E to E Transportation Infrastructure Ltd.",
+        "pe": 15.44,
+        "listingGainPct": 88.39
+      },
+      {
+        "name": "Vishal Nirmiti Ltd.",
+        "pe": 17.45,
+        "listingGainPct": -7.16
+      },
+      {
+        "name": "Swastika Infra Ltd.",
+        "pe": 11.78,
+        "listingGainPct": 13.49
+      },
+      {
+        "name": "LCC Projects Ltd.",
+        "pe": 13.87,
+        "listingGainPct": 6.58
+      },
+      {
+        "name": "Annu Projects Ltd.",
+        "pe": 14.33,
+        "listingGainPct": -21.31
+      },
+      {
+        "name": "Technocraft Ventures Ltd.",
+        "pe": 14.73,
+        "listingGainPct": 46.77
+      },
+      {
+        "name": "Om Power Transmission Ltd.",
+        "pe": 21.13,
+        "listingGainPct": 8.66
+      }
+    ],
     "anchors": null,
     "shareholding": {
       "prePromoterPct": 70.5,
@@ -6558,7 +7693,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "cloudinteriors": {
@@ -6604,13 +7744,26 @@
     "kpis": {
       "roe": 52.59,
       "roce": 36.6,
+      "debtEquity": 0.92,
       "ronw": 52.59,
       "patMargin": 10.01,
       "ebitdaMargin": 18.96,
       "eps": 26.02,
-      "pe": 2.54
+      "pe": 2.54,
+      "pb": 0.17
     },
-    "peers": [],
+    "peers": [
+      {
+        "name": "Eventions Ltd.",
+        "pe": 13.69,
+        "listingGainPct": -10.64
+      },
+      {
+        "name": "Mopshop Distribution Ltd.",
+        "pe": 22.22,
+        "listingGainPct": -5.69
+      }
+    ],
     "anchors": null,
     "shareholding": {
       "prePromoterPct": 54.91,
@@ -6717,7 +7870,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 0,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 0
+    },
     "listingOhlc": null
   },
   "integrismedtech": {
@@ -9482,12 +10640,41 @@
       }
     ],
     "kpis": {
+      "debtEquity": 1.67,
       "ronw": 15.17,
       "eps": 0.66,
-      "pe": 19.7
+      "pe": 19.7,
+      "pb": 2.88
     },
     "peers": [],
-    "anchors": null,
+    "anchors": {
+      "count": 32,
+      "mfPct": 1.6,
+      "insurancePct": 19.2,
+      "foreignPct": 16.6,
+      "top": [
+        {
+          "name": "Life Insurance Corp.Of India",
+          "pct": 16.59
+        },
+        {
+          "name": "Government Of Singapore",
+          "pct": 13.53
+        },
+        {
+          "name": "Pantai Remis Investments Ltd.",
+          "pct": 8.11
+        },
+        {
+          "name": "Arrow Multi Assets Fund Spc",
+          "pct": 8
+        },
+        {
+          "name": "Pinebridge Global Funds-Pinebridge India Equity Fund",
+          "pct": 6.64
+        }
+      ]
+    },
     "shareholding": {
       "prePromoterPct": 0,
       "postPromoterPct": null
@@ -9542,7 +10729,7 @@
     "objects": [],
     "lockIn": null,
     "freshCr": 3350,
-    "ofsCr": null,
+    "ofsCr": 0,
     "aiResearch": {
       "provider": "Groq",
       "model": "openai/gpt-oss-120b",
@@ -9609,7 +10796,12 @@
         }
       ]
     },
-    "brokerViews": null,
+    "brokerViews": {
+      "subscribe": 7,
+      "may_apply": 0,
+      "neutral": 0,
+      "avoid": 1
+    },
     "listingOhlc": null
   },
   "mehtahitechindustries": {
@@ -10869,7 +12061,7 @@
       "d30": "Oct 2, 2026",
       "d90": "Dec 1, 2026"
     },
-    "freshCr": null,
+    "freshCr": 720,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -10983,7 +12175,7 @@
       "d30": "Oct 2, 2026",
       "d90": "Dec 1, 2026"
     },
-    "freshCr": null,
+    "freshCr": 91.5,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -11125,8 +12317,8 @@
       "d30": "Oct 1, 2026",
       "d90": "Nov 30, 2026"
     },
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 500,
+    "ofsCr": 200,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -11249,8 +12441,8 @@
       "d30": "Oct 4, 2026",
       "d90": "Dec 3, 2026"
     },
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 250,
+    "ofsCr": 209.72,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -11452,7 +12644,7 @@
       "d30": "Oct 3, 2026",
       "d90": "Dec 2, 2026"
     },
-    "freshCr": null,
+    "freshCr": 53.52,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -11549,7 +12741,7 @@
       "d30": "Oct 3, 2026",
       "d90": "Dec 2, 2026"
     },
-    "freshCr": null,
+    "freshCr": 44.87,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -11644,7 +12836,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 42.82,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -11818,7 +13010,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 210,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -11894,7 +13086,7 @@
     ],
     "lockIn": null,
     "freshCr": null,
-    "ofsCr": null,
+    "ofsCr": 732.97,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -12001,8 +13193,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 258,
+    "ofsCr": 169.14,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -12089,8 +13281,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 60,
+    "ofsCr": 367.89,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -12173,8 +13365,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 300,
+    "ofsCr": 755.74,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -12309,8 +13501,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 80,
+    "ofsCr": 420,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -12423,7 +13615,7 @@
       "d30": "Oct 4, 2026",
       "d90": "Dec 3, 2026"
     },
-    "freshCr": null,
+    "freshCr": 125,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -12550,8 +13742,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 315.6,
+    "ofsCr": 35.43,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -12753,7 +13945,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 175.06,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -12842,7 +14034,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 16.98,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -13010,7 +14202,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 30.4,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -13106,7 +14298,7 @@
       "d30": "Oct 3, 2026",
       "d90": "Dec 2, 2026"
     },
-    "freshCr": null,
+    "freshCr": 13.83,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -13202,7 +14394,7 @@
       "d30": "Oct 2, 2026",
       "d90": "Dec 1, 2026"
     },
-    "freshCr": null,
+    "freshCr": 31.35,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -13289,8 +14481,8 @@
       "d30": "October 1, 2026",
       "d90": "November 30, 2026"
     },
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 38.51,
+    "ofsCr": 9.72,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -13466,7 +14658,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 32.4,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -13764,8 +14956,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 353,
+    "ofsCr": 61,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -13901,8 +15093,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 675,
+    "ofsCr": 200,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -13994,7 +15186,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 40.7,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -14047,8 +15239,8 @@
     "reservations": [],
     "objects": [],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 31.74,
+    "ofsCr": 7.08,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -14156,8 +15348,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 112.93,
+    "ofsCr": 30.03,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -14268,8 +15460,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 92.5,
+    "ofsCr": 33,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -14374,7 +15566,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 16.24,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -14459,7 +15651,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 23.35,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -14643,7 +15835,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 99.75,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -14754,8 +15946,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 99.89,
+    "ofsCr": 24.99,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -14852,7 +16044,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 53.29,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -14958,7 +16150,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 141.57,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -15085,8 +16277,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 360.16,
+    "ofsCr": 139.84,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -15179,7 +16371,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 48.17,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -15266,7 +16458,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 29.47,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -15366,7 +16558,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 25.57,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -15467,7 +16659,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 44.12,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -15586,8 +16778,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 600,
+    "ofsCr": 400,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -15689,7 +16881,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 47.06,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -15900,8 +17092,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 355.02,
+    "ofsCr": 49.98,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -15989,7 +17181,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 27.56,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -16078,7 +17270,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 29.37,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -16258,8 +17450,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 38.92,
+    "ofsCr": 4.04,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -16362,7 +17554,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 21.09,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -16461,7 +17653,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 25.16,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -16578,7 +17770,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 300,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -16686,8 +17878,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 320,
+    "ofsCr": 388.02,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -16799,8 +17991,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 32.17,
+    "ofsCr": 4.87,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -16911,7 +18103,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 24.24,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -17003,8 +18195,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 18.22,
+    "ofsCr": 4.28,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -17079,7 +18271,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 2100,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -17183,7 +18375,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 32.71,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -17249,7 +18441,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 41.95,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -17364,8 +18556,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 132.62,
+    "ofsCr": 18.09,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -17662,8 +18854,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 128.5,
+    "ofsCr": 32.38,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -17786,8 +18978,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 750,
+    "ofsCr": 341.68,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -17896,8 +19088,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 57.26,
+    "ofsCr": 7.35,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -17998,8 +19190,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 49.47,
+    "ofsCr": 6.88,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -18095,7 +19287,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 17.86,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -18198,7 +19390,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 50.54,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -18305,8 +19497,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 35.27,
+    "ofsCr": 5.04,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -18659,8 +19851,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 320,
+    "ofsCr": 232,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -18790,7 +19982,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 500,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -18891,7 +20083,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 16.91,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -19003,7 +20195,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 10.02,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -19120,7 +20312,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 218.4,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -19231,7 +20423,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 90.17,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -19332,8 +20524,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 41.33,
+    "ofsCr": 10.99,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -19453,7 +20645,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 39.87,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -19549,8 +20741,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 36.61,
+    "ofsCr": 9.41,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -19738,7 +20930,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 13.31,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -19854,7 +21046,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 30.21,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -19956,7 +21148,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 77.69,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -20060,8 +21252,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 54.98,
+    "ofsCr": 13.99,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -20241,7 +21433,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 32.26,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -20346,8 +21538,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 145,
+    "ofsCr": 33,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -20559,7 +21751,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 35.95,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -20631,7 +21823,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 20.68,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -20733,7 +21925,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 36.21,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -20817,7 +22009,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 22.27,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -20905,8 +22097,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 99.82,
+    "ofsCr": 15.71,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -24328,7 +25520,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 110.21,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -24444,7 +25636,7 @@
     "objects": [],
     "lockIn": null,
     "freshCr": null,
-    "ofsCr": null,
+    "ofsCr": 712.13,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -24547,7 +25739,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 39.99,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -24683,8 +25875,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 500,
+    "ofsCr": 202,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -24790,7 +25982,7 @@
     ],
     "lockIn": null,
     "freshCr": null,
-    "ofsCr": null,
+    "ofsCr": 475.48,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -24911,7 +26103,7 @@
     ],
     "lockIn": null,
     "freshCr": null,
-    "ofsCr": null,
+    "ofsCr": 2533.67,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -25148,8 +26340,8 @@
       "d30": "Nov 29, 2026",
       "d90": "Jan 28, 2027"
     },
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 150,
+    "ofsCr": 517.53,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -25272,7 +26464,7 @@
       "d30": "Nov 29, 2026",
       "d90": "Jan 28, 2027"
     },
-    "freshCr": null,
+    "freshCr": 255,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -25423,7 +26615,7 @@
       "d90": "Jan 27, 2027"
     },
     "freshCr": null,
-    "ofsCr": null,
+    "ofsCr": 1200,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -25518,8 +26710,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 26.17,
+    "ofsCr": 6.65,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -25633,7 +26825,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 54.12,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -25787,8 +26979,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 500,
+    "ofsCr": 950,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -25889,7 +27081,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 30187.65,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -26012,7 +27204,7 @@
       "d30": "Dec 3, 2026",
       "d90": "Feb 1, 2027"
     },
-    "freshCr": null,
+    "freshCr": 183.06,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -26142,8 +27334,8 @@
       "d30": "Dec 2, 2026",
       "d90": "Jan 31, 2027"
     },
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 220.32,
+    "ofsCr": 55.08,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -26274,7 +27466,7 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
+    "freshCr": 53.18,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -26501,8 +27693,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 39.93,
+    "ofsCr": 10.46,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -26609,8 +27801,8 @@
       }
     ],
     "lockIn": null,
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 28.54,
+    "ofsCr": 7.6,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -26732,7 +27924,7 @@
       "d30": "Dec 2, 2026",
       "d90": "Jan 31, 2027"
     },
-    "freshCr": null,
+    "freshCr": 26.87,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,
@@ -26853,8 +28045,8 @@
       "d30": "Nov 29, 2026",
       "d90": "Jan 28, 2027"
     },
-    "freshCr": null,
-    "ofsCr": null,
+    "freshCr": 80.05,
+    "ofsCr": 22,
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
@@ -27006,6 +28198,3302 @@
     "objects": [],
     "lockIn": null,
     "freshCr": null,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "atombergtechnologiesatomberghome": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 425,
+    "ofsCr": 904.36,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "socialworthtechnologiesfibe": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 750.2,
+    "ofsCr": 668.2,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "incredholdingsincred": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 750.36,
+    "ofsCr": 743.69,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "travelstacktechtravelstack": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 198.71,
+    "ofsCr": 447.66,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "core4engineers": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 48.12,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shellz": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 54.07,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "zetwerkmanufacturingbusinesseszetwerk": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 2830.43,
+    "ofsCr": 2181.9,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "tonboimagingtonbo": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 852.09,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "rkfashionaccessories": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 33.23,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "nityasgemsandjewellery": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 108.35,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "papadmaljiagrofoods": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 17.49,
+    "ofsCr": 1.66,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "acmeuniversalsafezone9": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 34.13,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "germangreensteelandpower": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 290,
+    "ofsCr": 13.9,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "acevectorsnapdeal": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 287,
+    "ofsCr": 133,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "coreintegraconsultingservices": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 20.88,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "spectraatechnologysolutions": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 36.26,
+    "ofsCr": 4.11,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "nationalstockexchangeofnse": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 22562.71,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "maharajaandspeedex": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 60.09,
+    "ofsCr": 16.03,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "manipalpaymentandidentitysolutionsmanipalcards": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 320,
+    "ofsCr": 485,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "rentomojorentomojo": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 150.06,
+    "ofsCr": 1105.51,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "flyhimaritimetravels": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 39.74,
+    "ofsCr": 10.2,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "purplestylelabspurple": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 680,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "completesportsandmanagement": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 71.15,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "sumaxengineering": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 40.65,
+    "ofsCr": 10.06,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "skywaysairservices": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 398.8,
+    "ofsCr": 184,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "abhhealthcare": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 33.22,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "hytechengineers": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 60,
+    "ofsCr": 75.73,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "madhurknitcrafts": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 50.6,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "symbiotecpharmalab": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 150.27,
+    "ofsCr": 1606.72,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "augmontenterprises": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 620,
+    "ofsCr": 205,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "tempsensinstruments": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 95,
+    "ofsCr": 555,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "gajaalternativeassetmanagement": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 450,
+    "ofsCr": 100,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "mopshopdistribution": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 20.71,
+    "ofsCr": 5.18,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "dhanwelhybridseeds": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.38,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "sunshinepictures": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 172.8,
+    "ofsCr": 109.34,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shankeshjewellers": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 274.18,
+    "ofsCr": 93,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "lalithaajewellerymart": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1200.18,
+    "ofsCr": 499.82,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "horizonindustrialparks": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 2600,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "skytechinfiniteplatform": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 21.54,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "ensenterprises": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 31.48,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "technocratsplasmasystems": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 57.93,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "credentconnectncare": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 89.13,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shiprocket": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 885.55,
+    "ofsCr": 731.94,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "beharilalengineering": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 93,
+    "ofsCr": 208.62,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "pramodinimedicare": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 59.17,
+    "ofsCr": 5.9,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "qandtfoods": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 24.91,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "fascinatetextiles": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 48.96,
+    "ofsCr": 12.62,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "milkymistdairyfood": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1428.02,
+    "ofsCr": 124.98,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shamfoam": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 38.45,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "molbiodiagnostics": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 200.12,
+    "ofsCr": 739.57,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "dhoottransmission": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1400.33,
+    "ofsCr": 1666.56,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "technocraftventures": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 201.51,
+    "ofsCr": 50.37,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "leapleap": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 480,
+    "ofsCr": 2000,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "optimystixentertainment": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 76.65,
+    "ofsCr": 21,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "laplautomotive": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 30.77,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "ardeeindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 320,
+    "ofsCr": 105.87,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "aegeustechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 20.3,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "anawilwireandengineering": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 133.75,
+    "ofsCr": 35.12,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "gvelectricals": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 35.36,
+    "ofsCr": 3.25,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "fusionklassroomedutech": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 29.67,
+    "ofsCr": 7.41,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "junipergreenenergy": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1800,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "oneindigtechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 26.27,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "mvelectrosystems": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 290,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "dhavalpackaging": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 34.54,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "hrhygieneproducts": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 40.44,
+    "ofsCr": 10.79,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "manipalhealthenterprises": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 8000.22,
+    "ofsCr": 1275,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "poojaaprecisionengg": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 151.82,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "advancetechnoforge": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 22.81,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "propshopeventsandexhibitions": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 21.56,
+    "ofsCr": 5.52,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "silverstormparksandresorts": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 78.3,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "lohia": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 1101.28,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "indomim": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 500.78,
+    "ofsCr": 3311.33,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "xtranettechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 166.8,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shreebalajimalatextilesmalasaree": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 17.95,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "cubehighwaystrustinvit": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 5000,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "metalictechnoforge": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 47.43,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "gulflloyds": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 17.28,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "caliberminingandlogistics": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 400,
+    "ofsCr": 50,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "sotefinbharat": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 85.27,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "alpinetexworld": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 126.25,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "millworkstechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 146.3,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "sbifundsmanagement": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 9795.32,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "laserpowerandinfra": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 542,
+    "ofsCr": 200,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "happysteels": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 23.75,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "devsoncatalyst": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 37.26,
+    "ofsCr": 2.95,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "kusumgar": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 650,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "icelectricals": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 45.51,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "knackpackaging": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 380.03,
+    "ofsCr": 59.47,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "tejaengineeringindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 35.48,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "atharvapolyplast": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.64,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "seemaxresources": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 18.75,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "samparklogistics": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.85,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "vinitmobile": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 32.42,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "kratikaltech": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 37.67,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "adonagrocommodities": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 41.82,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "aasthaspintex": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 170,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "crazysnacks": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 23.61,
+    "ofsCr": 6.28,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "csmtechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 145.78,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "waterwaysleisuretourism": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 585,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "advitjewels": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 165.16,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "jivialindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.05,
+    "ofsCr": 5.34,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shreedharspinners": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 28.63,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "turtlemintfintechsolutionsturtlemint": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 660.72,
+    "ofsCr": 221.95,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "anubhavplast": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 22.8,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "riyaasatlifestyle": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 28.65,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "aviencebiomedicals": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 28.53,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "leapfrogengineeringservices": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 75.17,
+    "ofsCr": 8.91,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "liotechindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 27.04,
+    "ofsCr": 7.13,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "dikshapolymers": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 16.99,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "claycraft": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 104.58,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "horizonreclaim": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 51.55,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "susanelectricals": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 54.41,
+    "ofsCr": 10.16,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "utkalspecialityindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 32.8,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "hexagonnutrition": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 138.87,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "genxaianalytics": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 51.91,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "vahhchemicals": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 12.77,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "uhmvacation": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 27.2,
+    "ofsCr": 6.97,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "cmrgreentechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 630.62,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "merritronix": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 66.51,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "aureatetradde": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.91,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "smrjewels": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 48.01,
+    "ofsCr": 12.54,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "rajnandinifashion": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 17.29,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "yaashvijewellers": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 41.66,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "mrmanivenifoods": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.69,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "biomedicalaboratories": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 44.56,
+    "ofsCr": 5.24,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "autofurnish": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 13.86,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "qlinebiotech": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 203.74,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "harikantaoverseas": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 23.07,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "vegoramapunjabiangithi": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 28.77,
+    "ofsCr": 7.68,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "teamtechformworksolutions": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 47.63,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "nfpsampoornafoods": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 23.3,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "goldlinepharmaceutical": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 11.02,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "rfblflexipack": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 33.56,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "simcaadvertising": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 55.13,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "recodestudios": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 37.26,
+    "ofsCr": 5.04,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "bagmanereit": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 2390,
+    "ofsCr": 1015,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "value360communications": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 35.43,
+    "ofsCr": 4.16,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "onemitechnologysolutionskissht": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 850,
+    "ofsCr": 75.92,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "ambaautosalesandservices": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 61.86,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "adisofttechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 70.38,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "mehultelecom": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 26.32,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "citiustransnetinvit": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1105,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "propertyshareinvestmenttrustpropsharecelestia": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 244.65,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "ompowertransmission": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 132.56,
+    "ofsCr": 17.5,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "safetycontrolsanddevices": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 45.57,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "emiactechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 30.11,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "vividelectromech": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 97.97,
+    "ofsCr": 25.97,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "amirchandjagdishkumarexports": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 440,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "powerica": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 700.07,
+    "ofsCr": 399.93,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "saiparenterals": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 285,
+    "ofsCr": 123.79,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "highnessmicroelectronics": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 18.75,
+    "ofsCr": 1.83,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "tipcoengineering": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 39.4,
+    "ofsCr": 12.06,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "specialitymedicines": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 27.28,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "centralmineplanninganddesigninstitute": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 1841.45,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "novusloyalty": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 44.82,
+    "ofsCr": 11.97,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "gspcropscience": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 240,
+    "ofsCr": 160,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "apsisaerocom": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 33.95,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "raajmarginfrainvestmenttrust": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 6000,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "innovision": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 255,
+    "ofsCr": 64.25,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "rajputanastainless": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 178.73,
+    "ofsCr": 76.25,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "srinibaspradhanconstructions": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 15.77,
+    "ofsCr": 3.53,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "elfinagro": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 23.77,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "sedemacmechatronicssedemac": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 1087.35,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "acetechecommerce": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 46.49,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "stridersimpex": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 30.8,
+    "ofsCr": 3.66,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "omnitechengineering": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 418.01,
+    "ofsCr": 164.99,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "yaapdigital": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 76.05,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "pngsrevadiamondjewellery": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 379.52,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "kiaasaretail": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 66.24,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shreeramtwistex": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 110.24,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "cleanmaxenviroenergysolutions": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1196.16,
+    "ofsCr": 1883.72,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "mobiliseapplab": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 19.08,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "accordtransformerandswitchgear": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 24.29,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "gaudiumivfandwomenhealth": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 90,
+    "ofsCr": 75,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "manilamindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 30.4,
+    "ofsCr": 7.53,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "yashhtejindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 84.43,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "fractalindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 46.54,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "marushikatechnology": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.61,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "ayefinance": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 710,
+    "ofsCr": 300,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "fractalanalyticsfractal": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1025.58,
+    "ofsCr": 1808.32,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "biopolchemicals": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 29.63,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "panhrsolutions": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 11.08,
+    "ofsCr": 3,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "brandmanretail": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 81.78,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "groverjewells": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 32.13,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "ckkretailmart": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 67.39,
+    "ofsCr": 16.17,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "kanishkaluminium": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 27.74,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "msafeequipments": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 50.45,
+    "ofsCr": 12.3,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "accretionnutraveda": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 23.53,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "kasturimetalcomposite": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 16.73,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "hannahjosephhospital": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 39.9,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shayonaengineering": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 14.11,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "krmayurveda": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 69.74,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "shadowfaxtechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 1000,
+    "ofsCr": 907.27,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "digilogicsystems": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 65.61,
+    "ofsCr": 11.33,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "aritasvinyl": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 31,
+    "ofsCr": 4.63,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "armoursecurity": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 25.17,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "grerenewenertech": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 37.55,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "amagimedialabsamagi": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 816,
+    "ofsCr": 972.62,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "indosmc": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 87.34,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "narmadeshbrassindustries": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 33.74,
+    "ofsCr": 8.78,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "avanaelectrosystems": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 28.77,
+    "ofsCr": 4.68,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "bharatcokingcoal": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": null,
+    "ofsCr": 1068.78,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "defrailtechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 13.07,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "yajurfibres": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 114.38,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "victoryelectricvehiclesinternational": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 32.83,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
+  },
+  "gabiontechnologies": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 27.7,
     "ofsCr": null,
     "aiResearch": null,
     "brokerViews": null,

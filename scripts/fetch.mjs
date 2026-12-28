@@ -1,9 +1,11 @@
 #!/usr/bin/env node
-// Live multi-source fetch: pulls fresh InvestorGain GMP, IPOWatch GMP, NSE issues + category bids,
-// Yahoo Finance listing prices for recent listed issues, and IPO RSS news, then merges with saved data.
+// Live multi-source fetch: pulls InvestorGain GMP, IPOWatch GMP, NSE issues + category bids,
+// Groww IPO pipeline, Chittorgarh JSON API, Yahoo Finance listing quotes, and IPO RSS news.
 
 import { mergeAllDatasets } from '../lib/merge.mjs';
 import {
+  fetchChittorgarhJson,
+  fetchGrowwIpos,
   fetchInvestorgain,
   fetchIpoNews,
   fetchIpowatchGmp,
@@ -21,27 +23,32 @@ export async function runLiveFetch({ log = console.log } = {}) {
     sources: {},
   };
 
-  const [igRes, iwRes, nseRes] = await Promise.allSettled([
+  const [igRes, iwRes, nseRes, growwRes, cgRes] = await Promise.allSettled([
     fetchInvestorgain(),
     fetchIpowatchGmp(),
     fetchNseIssues(),
+    fetchGrowwIpos(),
+    fetchChittorgarhJson(),
   ]);
 
   const investorgain = igRes.status === 'fulfilled' ? igRes.value : [];
   const ipowatch = iwRes.status === 'fulfilled' ? iwRes.value : [];
   const nse = nseRes.status === 'fulfilled' ? nseRes.value : [];
+  const groww = growwRes.status === 'fulfilled' ? growwRes.value : [];
+  const chittorgarh = cgRes.status === 'fulfilled' ? cgRes.value : [];
 
-  health.sources.investorgain = igRes.status === 'fulfilled'
-    ? { ok: true, count: investorgain.length, updatedAt: startedAt }
-    : { ok: false, error: igRes.reason?.message };
-  health.sources.ipowatch = iwRes.status === 'fulfilled'
-    ? { ok: true, count: ipowatch.length, updatedAt: startedAt }
-    : { ok: false, error: iwRes.reason?.message };
-  health.sources.nse = nseRes.status === 'fulfilled'
-    ? { ok: true, count: nse.length, updatedAt: startedAt }
-    : { ok: false, error: nseRes.reason?.message };
+  const record = (name, res, arr) => {
+    health.sources[name] = res.status === 'fulfilled'
+      ? { ok: true, count: arr.length, updatedAt: startedAt }
+      : { ok: false, error: res.reason?.message };
+  };
+  record('investorgain', igRes, investorgain);
+  record('ipowatch', iwRes, ipowatch);
+  record('nse', nseRes, nse);
+  record('groww', growwRes, groww);
+  record('chittorgarh', cgRes, chittorgarh);
 
-  log(`[fetch] IG=${investorgain.length} IW=${ipowatch.length} NSE=${nse.length}`);
+  log(`[fetch] IG=${investorgain.length} IW=${ipowatch.length} NSE=${nse.length} Groww=${groww.length} CG=${chittorgarh.length}`);
 
   // Enrich active/recent NSE symbols with category-wise subscription & registrar info
   const today = new Date().toISOString().slice(0, 10);
@@ -55,9 +62,7 @@ export async function runLiveFetch({ log = console.log } = {}) {
       if (det.registrar) row.registrar = det.registrar;
       if (det.issueType) row.issueType = det.issueType;
       if (det.rhpUrl) row.rhpUrl = det.rhpUrl;
-    } catch {
-      // individual symbol failure should not abort the run
-    }
+    } catch {}
   }
 
   // Enrich recently listed NSE issues with Yahoo Finance opening + CMP quotes
@@ -76,7 +81,7 @@ export async function runLiveFetch({ log = console.log } = {}) {
   const existingHistory = readJson(FILES.history, {});
 
   const merged = mergeAllDatasets({
-    live: { investorgain, ipowatch, nse },
+    live: { investorgain, ipowatch, nse, groww, chittorgarh },
     existing: {
       ipos: prevIposDoc.ipos || [],
       details: existingDetails,

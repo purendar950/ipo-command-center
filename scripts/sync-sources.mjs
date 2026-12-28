@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Reads already-installed local source repos under ~/ipo-sources/ (or IPO_SOURCES_DIR)
-// and merges all 4 datasets into unified data/*.json files.
+// and merges all datasets into unified data/*.json files.
 
 import fs from 'node:fs';
 import os from 'node:os';
@@ -36,6 +36,8 @@ export function runSyncSources() {
   const palashDir = path.join(SOURCES_ROOT, 'palash-ipo-radar', 'data');
   const hedaDir = path.join(SOURCES_ROOT, 'heda-ipo-tracker', 'data');
   const jigarDir = path.join(SOURCES_ROOT, 'jigar-ipo-app', 'data');
+  const djsoniDir = path.join(SOURCES_ROOT, 'djsoni-ipo-gmp-dashboard');
+  const amanFile = path.join(SOURCES_ROOT, 'aman-ipo-gmp-pulse', 'public', 'data', 'live-ipos.json');
 
   const vikas = {
     ipos: readSafe(path.join(vikasDir, 'ipos.json'), {}),
@@ -58,16 +60,26 @@ export function runSyncSources() {
     ipos: readSafe(path.join(jigarDir, 'ipos.json'), {}),
     logos: readSafe(path.join(jigarDir, 'logos.json'), {}),
   };
+  const djsoni = {
+    ipo: readSafe(path.join(djsoniDir, 'ipo.json'), {}),
+    insights: readSafe(path.join(djsoniDir, 'insights.json'), {}),
+    history: readSafe(path.join(djsoniDir, 'history.json'), {}),
+  };
+  const amanDoc = readSafe(amanFile, {});
+  const aman = { ipos: [...(amanDoc.records || amanDoc.ipos || []), ...(amanDoc.recentListings || [])] };
 
   const existing = {
     details: readJson(FILES.details, {}),
     history: readJson(FILES.history, {}),
   };
 
-  const merged = mergeAllDatasets({ vikas, palash, heda, jigar, existing });
+  const merged = mergeAllDatasets({ vikas, palash, heda, jigar, djsoni, aman, existing });
   writeJson(FILES.ipos, merged.iposDoc);
   writeJson(FILES.details, merged.details);
   writeJson(FILES.history, merged.history);
+
+  const archive = readSafe(path.join(djsoniDir, 'archive.json'));
+  if (archive) writeJson(FILES.archive, archive);
 
   const news = readSafe(path.join(jigarDir, 'news.json'));
   if (news) writeJson(FILES.news, news);
@@ -86,6 +98,8 @@ export function runSyncSources() {
       palash: { ok: !!(palash.ipos?.ipos?.length), count: palash.ipos?.ipos?.length || 0, aiCompanies: Object.keys(palash.companies).length },
       heda: { ok: !!(heda.ipos?.ipos?.length), count: heda.ipos?.ipos?.length || 0 },
       jigar: { ok: !!(jigar.ipos?.ipos?.length), count: jigar.ipos?.ipos?.length || 0, news: news?.items?.length || 0 },
+      djsoni: { ok: !!(djsoni.ipo?.ipos?.length), count: djsoni.ipo?.ipos?.length || 0, archive: archive?.records?.length || 0 },
+      aman: { ok: !!(aman.ipos?.length), count: aman.ipos?.length || 0 },
     },
   };
   writeJson(FILES.health, health);
@@ -94,6 +108,6 @@ export function runSyncSources() {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const res = runSyncSources();
-  console.log(`[sync-sources] Merged ${res.count} unique IPOs across all 4 repos.`);
+  console.log(`[sync-sources] Merged ${res.count} unique IPOs across all installed repos.`);
   console.log(JSON.stringify(res.health.sources, null, 2));
 }

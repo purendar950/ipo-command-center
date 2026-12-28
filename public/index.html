@@ -18,7 +18,7 @@
         <span class="brand-mark">₹</span>
         <div>
           <div class="brand-name">IPO Command Center</div>
-          <div class="brand-sub">NSE · InvestorGain · IPOWatch · IPO Guru · AI Research</div>
+          <div class="brand-sub">NSE · InvestorGain · IPOWatch · Groww · Chittorgarh · IPO Guru · AI Research</div>
         </div>
       </div>
 
@@ -47,6 +47,7 @@
 
     <!-- VIEW 1: COMMAND BOARD -->
     <section id="view-board" class="view active">
+      <div id="closing-banner" class="urgent-banner" hidden></div>
       <div class="kpis" id="kpi-strip"></div>
 
       <section class="panel" id="board-panel">
@@ -115,12 +116,30 @@
           </label>
         </div>
         <div class="calc-results" id="calc-results"></div>
+        <div class="calc-results" id="calc-scenarios" style="margin-top:10px"></div>
       </section>
     </section>
 
     <!-- VIEW 2: AFTER LISTING & GMP AUDIT -->
     <section id="view-performance" class="view" hidden>
       <div class="kpis" id="perf-kpis"></div>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>13-Month Monte Carlo Strategy Backtester</h2>
+            <p class="sub">Simulates 1,500 draws over historical listings with STT, brokerage, DP charges &amp; 20.8% STCG tax</p>
+          </div>
+          <div class="filters">
+            <select id="bt-preset" class="select"></select>
+            <label style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)">
+              <span>Accounts/PANs</span>
+              <input id="bt-accounts" type="number" min="1" max="15" value="1" style="width:68px" />
+            </label>
+          </div>
+        </div>
+        <div class="calc-results" id="bt-results"></div>
+      </section>
       <section class="panel">
         <div class="panel-head">
           <div>
