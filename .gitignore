@@ -3,3 +3,4 @@ site/
 data/*.tmp-*
 .DS_Store
 *.log
+.vercel

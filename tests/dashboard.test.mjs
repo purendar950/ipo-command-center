@@ -16,7 +16,7 @@ import { computeListingScore, computeLongTermScore } from '../lib/score.mjs';
 import { mergeAllDatasets } from '../lib/merge.mjs';
 import { parseGrowwHtml, parseInvestorgainHtml, parseIpowatchGmpHtml } from '../lib/scrapers.mjs';
 import { runBacktest } from '../public/backtest.js';
-import { createServer } from '../server.mjs';
+import { createServer } from '../scripts/server.mjs';
 
 test('nameKey normalizes corporate suffixes and status tags', () => {
   assert.equal(nameKey('Oswal Cables Limited'), 'oswalcables');

@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "start": "node server.mjs",
+    "start": "node scripts/server.mjs",
     "sync-sources": "node scripts/sync-sources.mjs",
     "fetch": "node scripts/fetch.mjs",
     "build": "node scripts/build-site.mjs",

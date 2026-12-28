@@ -5,11 +5,11 @@ import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { FILES, readJson } from './lib/store.mjs';
-import { runLiveFetch } from './scripts/fetch.mjs';
-import { runSyncSources } from './scripts/sync-sources.mjs';
+import { FILES, readJson } from '../lib/store.mjs';
+import { runLiveFetch } from './fetch.mjs';
+import { runSyncSources } from './sync-sources.mjs';
 
-const ROOT = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC_DIR = path.join(ROOT, 'public');
 const PORT = Number(process.env.PORT) || 3880;
 const HOST = process.env.HOST || '127.0.0.1';
