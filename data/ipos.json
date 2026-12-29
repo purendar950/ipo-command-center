@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:28:18.227Z",
+  "updatedAt": "2026-12-29T20:46:57.482Z",
   "count": 412,
   "accuracy": {
     "count": 42,
@@ -633,14 +633,14 @@
         "diffPct": -85.08,
         "label": "Discount to Peers"
       },
-      "closingToday": false,
+      "closingToday": true,
       "hasDetail": true,
       "hasAiResearch": true,
       "decision": {
         "label": "LOTTERY",
         "shortLabel": "Apply · lottery",
         "tone": "warn",
-        "score": 73,
+        "score": 75,
         "grade": 4,
         "confidence": 100,
         "expectedPerBid": 18037,
@@ -888,7 +888,7 @@
         "diffPct": -4.97,
         "label": "Fairly Priced"
       },
-      "closingToday": false,
+      "closingToday": true,
       "hasDetail": true,
       "hasAiResearch": true,
       "decision": {
@@ -1129,15 +1129,15 @@
         "diffPct": -49.12,
         "label": "Discount to Peers"
       },
-      "closingToday": false,
+      "closingToday": true,
       "hasDetail": true,
       "hasAiResearch": true,
       "decision": {
         "label": "SKIP",
         "shortLabel": "Skip",
         "tone": "down",
-        "score": 43,
-        "grade": 3,
+        "score": 38,
+        "grade": 2,
         "confidence": 100,
         "expectedPerBid": 274,
         "invested": 14946,
@@ -1378,14 +1378,14 @@
         "diffPct": -82.8,
         "label": "Discount to Peers"
       },
-      "closingToday": false,
+      "closingToday": true,
       "hasDetail": true,
       "hasAiResearch": true,
       "decision": {
         "label": "SKIP",
         "shortLabel": "Skip",
         "tone": "down",
-        "score": 44,
+        "score": 41,
         "grade": 3,
         "confidence": 100,
         "expectedPerBid": 188,
@@ -1572,14 +1572,14 @@
         ]
       },
       "valuationSignal": null,
-      "closingToday": false,
+      "closingToday": true,
       "hasDetail": true,
       "hasAiResearch": true,
       "decision": {
         "label": "WAIT",
         "shortLabel": "Wait",
         "tone": "muted",
-        "score": 59,
+        "score": 49,
         "grade": 3,
         "confidence": 50,
         "expectedPerBid": null,
