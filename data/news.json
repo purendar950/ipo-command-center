@@ -1,7 +1,21 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-28T20:49:36.531Z",
+  "updatedAt": "2026-12-29T12:28:18.656Z",
   "items": [
+    {
+      "id": "1",
+      "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+      "publishedAt": "2026-12-29T06:18:56.000Z"
+    },
+    {
+      "id": "2",
+      "title": "PNGS Reva Diamond Jewellery shares jump 17%, rally 58% from IPO price; can the surge continue? Key levels",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/pngs-reva-diamond-jewellery-shares-jump-17-rally-58-from-ipo-price-can-the-surge-continue-key-levels-11798521551454.html",
+      "publishedAt": "2026-12-29T05:54:34.000Z"
+    },
     {
       "id": "1",
       "title": "IPO Listing Today: Anjali LabTech shares up 55% from issue price band - should investors book profits or hold?",
@@ -17,7 +31,7 @@
       "publishedAt": "2026-12-28T05:57:36.000Z"
     },
     {
-      "id": "3",
+      "id": "5",
       "title": "IPO mobilisation hits record Rs 1.97 lakh cr in 2026; Rs 3.56 lakh cr in pipeline for 2027",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-mobilisation-hits-record-rs-1-97-lakh-cr-in-2026-rs-3-56-lakh-cr-in-pipeline-for-2027/articleshow/137098601.cms",
@@ -407,20 +421,6 @@
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/cbi-books-suspended-sebi-official-two-others-over-multi-crore-bribery-126122100608_1.html",
       "publishedAt": "2026-12-21T17:28:00.000Z"
-    },
-    {
-      "id": "49",
-      "title": "Carlsberg India's ₹3,672-crore IPO has its allotment on 22 Dec — listing date, FY26 revenue, profit and key details",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/ipo/carlsberg-indias-rs-3-672-crore-ipo-has-its-allotment-on-22-dec-listing-date-fy26-revenue-profit-and-key-details-11797867809326.html",
-      "publishedAt": "2026-12-21T16:17:00.000Z"
-    },
-    {
-      "id": "50",
-      "title": "Anthropic shares turn volatile ahead of Nasdaq 100 inclusion, fall 2% in premarket but remain up 87% from IPO",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/anthropic-shares-turn-volatile-ahead-of-nasdaq-100-inclusion-fall-2-in-premarket-but-remain-up-87-from-ipo-11797860108556.html",
-      "publishedAt": "2026-12-21T14:03:05.000Z"
     }
   ]
 }
