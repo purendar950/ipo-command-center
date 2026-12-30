@@ -1,37 +1,44 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-30T11:50:54.143Z",
+  "updatedAt": "2026-12-30T20:14:33.607Z",
   "items": [
     {
       "id": "1",
+      "title": "Sagar Defence stock wipes out listing gains, ends nearly 1% lower",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/ipo/sagar-defence-stock-wipes-out-listing-gains-ends-nearly-1-lower-126123000859_1.html",
+      "publishedAt": "2026-12-30T17:19:03.000Z"
+    },
+    {
+      "id": "2",
       "title": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list",
       "source": "Mint",
       "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html",
       "publishedAt": "2026-12-30T10:14:50.000Z"
     },
     {
-      "id": "2",
+      "id": "3",
       "title": "IPO Listings Today: Sagar Defence vs Krishna Buildspace vs Supreet Chemicals - Check gains, discount vs share price band",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-sagar-defence-vs-krishna-buildspace-vs-supreet-chemicals-check-gains-discount-vs-share-price-band-11798616761734.html",
       "publishedAt": "2026-12-30T08:50:04.000Z"
     },
     {
-      "id": "3",
+      "id": "4",
       "title": "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html",
       "publishedAt": "2026-12-30T08:06:26.000Z"
     },
     {
-      "id": "4",
+      "id": "5",
       "title": "Supreet Chemicals stock lists at 8% premium after massive 45x subscription",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/supreet-chemicals-stock-lists-at-8-premium-after-massive-45x-subscription-126123000198_1.html",
       "publishedAt": "2026-12-30T04:34:15.000Z"
     },
     {
-      "id": "5",
+      "id": "6",
       "title": "Krishna Buildspace shares list at up to 3% premium over IPO price",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/krishna-buildspace-shares-list-at-up-to-3-premium-over-ipo-price-126123000192_1.html",
@@ -45,7 +52,7 @@
       "publishedAt": "2026-12-30T03:09:40.000Z"
     },
     {
-      "id": "7",
+      "id": "8",
       "title": "85 IPO stocks sustain gains in 2026; 5 deliver over 150% returns",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/85-ipo-stocks-sustain-gains-in-2026-5-deliver-over-150-returns-126122900504_1.html",
@@ -59,7 +66,7 @@
       "publishedAt": "2026-12-29T18:46:26.000Z"
     },
     {
-      "id": "9",
+      "id": "10",
       "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
@@ -414,13 +421,6 @@
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/supreet-chemicals-ipo-opens-today-should-investors-subscribe-126122200155_1.html",
       "publishedAt": "2026-12-22T04:02:33.000Z"
-    },
-    {
-      "id": "40",
-      "title": "Sebi board to meet today: FPI relief, SME IPO reforms among key proposals",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-board-meeting-december-22-fpi-relief-sme-ipo-reforms-agenda-126122200154_1.html",
-      "publishedAt": "2026-12-22T03:57:12.000Z"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:50:53.887Z",
+  "updatedAt": "2026-12-30T20:14:33.017Z",
   "count": 412,
   "accuracy": {
     "count": 42,
@@ -430,1182 +430,6 @@
     ]
   },
   "ipos": [
-    {
-      "key": "conceptiatechnologies",
-      "slug": "conceptia-technologies",
-      "name": "Conceptia Technologies",
-      "symbol": "CONCEPTIA",
-      "board": "SME",
-      "exchange": "NSE SME",
-      "sector": "Information Technology",
-      "industry": "Computers - Software & Consulting",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "allotmentDate": "2026-12-31",
-      "refundDate": "2027-01-01",
-      "listingDate": "2027-01-04",
-      "priceMin": 81,
-      "priceMax": 81,
-      "issuePrice": 81,
-      "lotSize": 1600,
-      "issueSizeCr": 21.07,
-      "issueType": "Fresh Issue",
-      "minInvestment": 259200,
-      "gmp": 45,
-      "gmpPct": 55.56,
-      "gmpCrossCheck": null,
-      "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
-      "gmpLow": null,
-      "gmpHigh": 50,
-      "subscription": {
-        "qib": 0,
-        "nii": 7.09,
-        "retail": 7.51,
-        "total": 907.47
-      },
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": "Integrated Registry Management Services Private Limited",
-      "allotmentUrl": null,
-      "website": "https://www.conceptia.in",
-      "logoUrl": "https://www.ipoguru.in/storage/logos/conceptia-technologies-sme-ipo.webp",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
-      "igUrl": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/",
-      "iwUrl": "https://ipowatch.in/conceptia-technologies-ipo-details/",
-      "cgUrl": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
-      "guruUrl": "https://www.ipoguru.in/ipo/conceptia-technologies-sme-ipo",
-      "growwUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
-      "leadManagers": "GYR Capital",
-      "rating": 5,
-      "brokerReviews": {
-        "subscribe": 0,
-        "mayApply": 0,
-        "neutral": 0,
-        "avoid": 0
-      },
-      "statusHint": "open",
-      "sources": [
-        "vikas-tracker",
-        "palash-radar",
-        "heda-tracker",
-        "jigar-app",
-        "djsoni-desk",
-        "aman-pulse",
-        "investorgain",
-        "nse",
-        "groww",
-        "chittorgarh",
-        "ipowatch"
-      ],
-      "bucket": "open",
-      "estListing": 126,
-      "profitPerLotGmp": 72000,
-      "minProfitGmp": 144000,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 2,
-      "minShares": 3200,
-      "allotment": {
-        "rows": [
-          {
-            "key": "retail",
-            "label": "Individual (Retail)",
-            "range": "Min. application (2 lots)",
-            "times": 7.51,
-            "probability": 0.13315579227696406,
-            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-            "kind": "draw"
-          },
-          {
-            "key": "nii",
-            "label": "HNI / NII",
-            "range": "Above min. application",
-            "times": 7.09,
-            "probability": 0.14104372355430184,
-            "how": "Allotment by draw/proportion per issue terms; overall NII figure shown.",
-            "kind": "draw"
-          },
-          {
-            "key": "qib",
-            "label": "QIB",
-            "range": "Institutions",
-            "times": 0,
-            "probability": 1,
-            "how": "Proportional allotment (no lottery draw).",
-            "kind": "prop"
-          }
-        ],
-        "rough": false,
-        "retail": {
-          "key": "retail",
-          "label": "Individual (Retail)",
-          "range": "Min. application (2 lots)",
-          "times": 7.51,
-          "probability": 0.13315579227696406,
-          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-          "kind": "draw"
-        },
-        "hni": {
-          "key": "nii",
-          "label": "HNI / NII",
-          "range": "Above min. application",
-          "times": 7.09,
-          "probability": 0.14104372355430184,
-          "how": "Allotment by draw/proportion per issue terms; overall NII figure shown.",
-          "kind": "draw"
-        }
-      },
-      "listingScore": {
-        "score": 90,
-        "verdict": {
-          "label": "Strong",
-          "tone": "good"
-        },
-        "reasons": [
-          {
-            "impact": 35,
-            "text": "GMP +55.6% of issue price: very strong demand."
-          },
-          {
-            "impact": 15,
-            "text": "Subscribed 907.47×: very high demand."
-          },
-          {
-            "impact": -10,
-            "text": "SME issue: thinner liquidity, volatile GMP, larger minimum outlay."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": 65,
-        "verdict": {
-          "label": "Fair",
-          "tone": "warn"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
-          },
-          {
-            "impact": 10,
-            "text": "Profitable: PAT ₹6.03 Cr in 31 MAR 2026."
-          },
-          {
-            "impact": -5,
-            "text": "PAT more than doubled in latest year (₹1.79 → ₹6.03 Cr); verify sustainability."
-          },
-          {
-            "impact": 5,
-            "text": "Revenue CAGR +15.9% over 2 yrs."
-          },
-          {
-            "impact": 10,
-            "text": "Strong ROE/RoNW (32.9%)."
-          },
-          {
-            "impact": 5,
-            "text": "Conservative leverage (D/E 0.31×)."
-          },
-          {
-            "impact": 10,
-            "text": "Valuation discount: P/E 17.88× vs peer median 119.86×."
-          },
-          {
-            "impact": 5,
-            "text": "100% fresh issue: all capital goes into the business."
-          },
-          {
-            "impact": -15,
-            "text": "SME board: higher business concentration and post-listing liquidity risk."
-          }
-        ]
-      },
-      "valuationSignal": {
-        "metric": "P/E",
-        "value": 17.88,
-        "peerAvg": 119.86,
-        "diffPct": -85.08,
-        "label": "Discount to Peers"
-      },
-      "closingToday": true,
-      "hasDetail": true,
-      "hasAiResearch": true,
-      "decision": {
-        "label": "LOTTERY",
-        "shortLabel": "Apply · lottery",
-        "tone": "warn",
-        "score": 75,
-        "grade": 4,
-        "confidence": 100,
-        "expectedPerBid": 18037,
-        "invested": 259200,
-        "basePct": 53.56,
-        "bearPct": 12.78,
-        "reasons": [
-          {
-            "impact": "+",
-            "text": "GMP +55.56% implies strong listing demand."
-          },
-          {
-            "impact": "-",
-            "text": "18% of 11 comparable SME IPOs listed positive (avg -3.5%)."
-          },
-          {
-            "impact": "+",
-            "text": "Priced at discount (P/E 17.88× vs 119.86× peer median)."
-          }
-        ],
-        "scenarios": {
-          "bear": {
-            "label": "Bear (-50%)",
-            "gmp": 22.5,
-            "profit": 36000
-          },
-          "base": {
-            "label": "Base (Live)",
-            "gmp": 45,
-            "profit": 72000
-          },
-          "bull": {
-            "label": "Bull (+50%)",
-            "gmp": 67.5,
-            "profit": 108000
-          }
-        }
-      }
-    },
-    {
-      "key": "shriramfoodindustry",
-      "slug": "shriram-food-industry",
-      "name": "Shriram Food Industry",
-      "symbol": "SFIL",
-      "board": "Mainboard",
-      "exchange": "BSE & NSE",
-      "sector": "Fast Moving Consumer Goods",
-      "industry": "Other Agricultural Products",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "allotmentDate": "2026-12-31",
-      "refundDate": "2027-01-01",
-      "listingDate": "2027-01-04",
-      "priceMin": 57,
-      "priceMax": 57,
-      "issuePrice": 57,
-      "lotSize": 260,
-      "issueSizeCr": 150.43,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "minInvestment": 14820,
-      "gmp": 4,
-      "gmpPct": 7.02,
-      "gmpCrossCheck": null,
-      "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
-      "gmpLow": null,
-      "gmpHigh": 5,
-      "subscription": {
-        "qib": 7.82,
-        "nii": 4.07,
-        "shni": 0.58,
-        "bhni": 5.81,
-        "retail": 0.15,
-        "employee": 0.41,
-        "total": 11.72
-      },
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": "MUFG Intime India Private Limited",
-      "allotmentUrl": null,
-      "website": "https://www.shriramfood.com",
-      "logoUrl": "https://www.ipoguru.in/storage/logos/shriram-food-industry-ipo.webp",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
-      "igUrl": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
-      "iwUrl": "https://ipowatch.in/shriram-food-industry-ipo-details/",
-      "cgUrl": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
-      "guruUrl": "https://www.ipoguru.in/ipo/shriram-food-industry-ipo",
-      "growwUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
-      "leadManagers": "Choice Capital",
-      "rating": 2,
-      "brokerReviews": {
-        "subscribe": 0,
-        "mayApply": 0,
-        "neutral": 0,
-        "avoid": 0
-      },
-      "statusHint": "open",
-      "sources": [
-        "vikas-tracker",
-        "palash-radar",
-        "heda-tracker",
-        "jigar-app",
-        "djsoni-desk",
-        "aman-pulse",
-        "investorgain",
-        "nse",
-        "groww",
-        "chittorgarh",
-        "ipowatch"
-      ],
-      "bucket": "open",
-      "estListing": 61,
-      "profitPerLotGmp": 1040,
-      "minProfitGmp": 1040,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 1,
-      "minShares": 260,
-      "allotment": {
-        "rows": [
-          {
-            "key": "retail",
-            "label": "Retail",
-            "range": "Up to ₹2 L",
-            "times": 0.15,
-            "probability": 1,
-            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-            "kind": "draw"
-          },
-          {
-            "key": "shni",
-            "label": "sHNI",
-            "range": "₹2 L – ₹10 L",
-            "times": 0.58,
-            "probability": 1,
-            "how": "Separate lottery draw among sHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "bhni",
-            "label": "bHNI",
-            "range": "Above ₹10 L",
-            "times": 5.81,
-            "probability": 0.17211703958691912,
-            "how": "Separate lottery draw among bHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "employee",
-            "label": "Employee",
-            "range": "Eligible staff",
-            "times": 0.41,
-            "probability": 1,
-            "how": "Reserved employee quota.",
-            "kind": "draw"
-          },
-          {
-            "key": "qib",
-            "label": "QIB",
-            "range": "Institutions",
-            "times": 7.82,
-            "probability": 0.1278772378516624,
-            "how": "Proportional allotment (no lottery draw).",
-            "kind": "prop"
-          }
-        ],
-        "rough": false,
-        "retail": {
-          "key": "retail",
-          "label": "Retail",
-          "range": "Up to ₹2 L",
-          "times": 0.15,
-          "probability": 1,
-          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-          "kind": "draw"
-        },
-        "hni": {
-          "key": "shni",
-          "label": "sHNI",
-          "range": "₹2 L – ₹10 L",
-          "times": 0.58,
-          "probability": 1,
-          "how": "Separate lottery draw among sHNI applicants.",
-          "kind": "draw"
-        }
-      },
-      "listingScore": {
-        "score": 53,
-        "verdict": {
-          "label": "Weak",
-          "tone": "bad"
-        },
-        "reasons": [
-          {
-            "impact": -5,
-            "text": "GMP +7%: weak buffer against market dip."
-          },
-          {
-            "impact": 8,
-            "text": "Subscribed 11.72×: solid demand."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": 55,
-        "verdict": {
-          "label": "Fair",
-          "tone": "warn"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
-          },
-          {
-            "impact": 10,
-            "text": "Profitable: PAT ₹32.35 Cr in 31 MAR 2026."
-          },
-          {
-            "impact": -10,
-            "text": "PAT declined: ₹42.76 Cr → ₹32.35 Cr."
-          },
-          {
-            "impact": 10,
-            "text": "Revenue CAGR +42.9% over 2 yrs."
-          },
-          {
-            "impact": -5,
-            "text": "Thin net margin (2.4%)."
-          },
-          {
-            "impact": 10,
-            "text": "Strong ROE/RoNW (20.02%)."
-          },
-          {
-            "impact": 0,
-            "text": "Priced inline with peers (P/E 10.9× vs 11.47× median)."
-          }
-        ]
-      },
-      "valuationSignal": {
-        "metric": "P/E",
-        "value": 10.9,
-        "peerAvg": 11.47,
-        "diffPct": -4.97,
-        "label": "Fairly Priced"
-      },
-      "closingToday": true,
-      "hasDetail": true,
-      "hasAiResearch": true,
-      "decision": {
-        "label": "CONSIDER",
-        "shortLabel": "Consider",
-        "tone": "warn",
-        "score": 48,
-        "grade": 3,
-        "confidence": 100,
-        "expectedPerBid": 889,
-        "invested": 14820,
-        "basePct": 6.52,
-        "bearPct": -4.49,
-        "reasons": [
-          {
-            "impact": "-",
-            "text": "Thin GMP (+7.02%) after listing costs & slippage."
-          },
-          {
-            "impact": "·",
-            "text": "57% of 14 comparable Mainboard IPOs listed positive (avg 2.82%)."
-          }
-        ],
-        "scenarios": {
-          "bear": {
-            "label": "Bear (-50%)",
-            "gmp": 2,
-            "profit": 520
-          },
-          "base": {
-            "label": "Base (Live)",
-            "gmp": 4,
-            "profit": 1040
-          },
-          "bull": {
-            "label": "Bull (+50%)",
-            "gmp": 6,
-            "profit": 1560
-          }
-        }
-      }
-    },
-    {
-      "key": "oswalcables",
-      "slug": "oswal-cables",
-      "name": "Oswal Cables",
-      "symbol": "OSWALCABLE",
-      "board": "Mainboard",
-      "exchange": "BSE & NSE",
-      "sector": "Capital Goods",
-      "industry": "Cables - Electricals",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "allotmentDate": "2026-12-31",
-      "refundDate": "2027-01-01",
-      "listingDate": "2027-01-04",
-      "priceMin": 106,
-      "priceMax": 106,
-      "issuePrice": 106,
-      "lotSize": 141,
-      "issueSizeCr": 435,
-      "issueType": "Offer for Sale + Fresh Issue",
-      "minInvestment": 14946,
-      "gmp": 3,
-      "gmpPct": 2.83,
-      "gmpCrossCheck": null,
-      "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
-      "gmpLow": null,
-      "gmpHigh": 8,
-      "subscription": {
-        "qib": 0,
-        "nii": 0.19,
-        "shni": 0.19,
-        "bhni": 0.18,
-        "retail": 0.33,
-        "total": 5.38
-      },
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": "MUFG Intime India Private Limited",
-      "allotmentUrl": null,
-      "website": "https://oswalcables.com",
-      "logoUrl": "https://www.ipoguru.in/storage/logos/oswal-cables-ipo.webp",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
-      "igUrl": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/",
-      "iwUrl": "https://ipowatch.in/oswal-cables-ipo-details/",
-      "cgUrl": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
-      "guruUrl": "https://www.ipoguru.in/ipo/oswal-cables-ipo",
-      "growwUrl": "https://groww.in/ipo/oswal-cables-ipo",
-      "leadManagers": "Pantomath Capital",
-      "rating": 2,
-      "brokerReviews": {
-        "subscribe": 1,
-        "mayApply": 0,
-        "neutral": 1,
-        "avoid": 0
-      },
-      "statusHint": "open",
-      "sources": [
-        "vikas-tracker",
-        "palash-radar",
-        "heda-tracker",
-        "jigar-app",
-        "djsoni-desk",
-        "aman-pulse",
-        "investorgain",
-        "nse",
-        "groww",
-        "chittorgarh",
-        "ipowatch"
-      ],
-      "bucket": "open",
-      "estListing": 109,
-      "profitPerLotGmp": 423,
-      "minProfitGmp": 423,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 1,
-      "minShares": 141,
-      "allotment": {
-        "rows": [
-          {
-            "key": "retail",
-            "label": "Retail",
-            "range": "Up to ₹2 L",
-            "times": 0.33,
-            "probability": 1,
-            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-            "kind": "draw"
-          },
-          {
-            "key": "shni",
-            "label": "sHNI",
-            "range": "₹2 L – ₹10 L",
-            "times": 0.19,
-            "probability": 1,
-            "how": "Separate lottery draw among sHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "bhni",
-            "label": "bHNI",
-            "range": "Above ₹10 L",
-            "times": 0.18,
-            "probability": 1,
-            "how": "Separate lottery draw among bHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "qib",
-            "label": "QIB",
-            "range": "Institutions",
-            "times": 0,
-            "probability": 1,
-            "how": "Proportional allotment (no lottery draw).",
-            "kind": "prop"
-          }
-        ],
-        "rough": false,
-        "retail": {
-          "key": "retail",
-          "label": "Retail",
-          "range": "Up to ₹2 L",
-          "times": 0.33,
-          "probability": 1,
-          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-          "kind": "draw"
-        },
-        "hni": {
-          "key": "shni",
-          "label": "sHNI",
-          "range": "₹2 L – ₹10 L",
-          "times": 0.19,
-          "probability": 1,
-          "how": "Separate lottery draw among sHNI applicants.",
-          "kind": "draw"
-        }
-      },
-      "listingScore": {
-        "score": 40,
-        "verdict": {
-          "label": "Weak",
-          "tone": "bad"
-        },
-        "reasons": [
-          {
-            "impact": -15,
-            "text": "GMP +2.8%: almost flat; risk of weak listing."
-          },
-          {
-            "impact": 5,
-            "text": "GMP rising: ₹3 → ₹8."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": 55,
-        "verdict": {
-          "label": "Fair",
-          "tone": "warn"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
-          },
-          {
-            "impact": 10,
-            "text": "Profitable: PAT ₹28.93 Cr in 31 MAR 2026."
-          },
-          {
-            "impact": -10,
-            "text": "PAT declined: ₹29.77 Cr → ₹28.93 Cr."
-          },
-          {
-            "impact": 5,
-            "text": "Revenue CAGR +11.4% over 2 yrs."
-          },
-          {
-            "impact": 10,
-            "text": "Strong ROE/RoNW (21.05%)."
-          },
-          {
-            "impact": -10,
-            "text": "Elevated leverage (D/E 1.7×)."
-          },
-          {
-            "impact": 10,
-            "text": "Valuation discount: P/E 26.04× vs peer median 51.18×."
-          }
-        ]
-      },
-      "valuationSignal": {
-        "metric": "P/E",
-        "value": 26.04,
-        "peerAvg": 51.18,
-        "diffPct": -49.12,
-        "label": "Discount to Peers"
-      },
-      "closingToday": true,
-      "hasDetail": true,
-      "hasAiResearch": true,
-      "decision": {
-        "label": "SKIP",
-        "shortLabel": "Skip",
-        "tone": "down",
-        "score": 38,
-        "grade": 2,
-        "confidence": 100,
-        "expectedPerBid": 274,
-        "invested": 14946,
-        "basePct": 2.33,
-        "bearPct": -6.58,
-        "reasons": [
-          {
-            "impact": "-",
-            "text": "Thin GMP (+2.83%) after listing costs & slippage."
-          },
-          {
-            "impact": "·",
-            "text": "57% of 14 comparable Mainboard IPOs listed positive (avg 2.82%)."
-          },
-          {
-            "impact": "+",
-            "text": "Priced at discount (P/E 26.04× vs 51.18× peer median)."
-          }
-        ],
-        "scenarios": {
-          "bear": {
-            "label": "Bear (-50%)",
-            "gmp": 1.5,
-            "profit": 212
-          },
-          "base": {
-            "label": "Base (Live)",
-            "gmp": 3,
-            "profit": 423
-          },
-          "bull": {
-            "label": "Bull (+50%)",
-            "gmp": 4.5,
-            "profit": 635
-          }
-        }
-      }
-    },
-    {
-      "key": "translinetechnologies",
-      "slug": "transline-technologies",
-      "name": "Transline Technologies",
-      "symbol": "TRANSLINE",
-      "board": "Mainboard",
-      "exchange": "BSE & NSE",
-      "sector": "Information Technology",
-      "industry": "IT Enabled Services",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "allotmentDate": "2026-12-31",
-      "refundDate": "2027-01-01",
-      "listingDate": "2027-01-04",
-      "priceMin": 265,
-      "priceMax": 265,
-      "issuePrice": 265,
-      "lotSize": 56,
-      "issueSizeCr": 429.07,
-      "issueType": "Offer for Sale",
-      "minInvestment": 14840,
-      "gmp": 6,
-      "gmpPct": 2.26,
-      "gmpCrossCheck": 7,
-      "gmpCrossSource": "ipowatch",
-      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
-      "gmpLow": null,
-      "gmpHigh": 18,
-      "subscription": {
-        "qib": 0.36,
-        "nii": 2.64,
-        "shni": 0.5,
-        "bhni": 3.72,
-        "retail": 0.24,
-        "total": 11.25
-      },
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": "Bigshare Services Private Limited",
-      "allotmentUrl": null,
-      "website": "https://transline.co.in",
-      "logoUrl": "https://www.ipoguru.in/storage/logos/transline-technologies-ipo.webp",
-      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
-      "igUrl": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
-      "iwUrl": "https://ipowatch.in/transline-technologies-ipo-details/",
-      "cgUrl": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
-      "guruUrl": "https://www.ipoguru.in/ipo/transline-technologies-ipo",
-      "growwUrl": "https://groww.in/ipo/transline-technologies-ipo",
-      "leadManagers": "Motilal Oswal Investment",
-      "rating": 1,
-      "brokerReviews": {
-        "subscribe": 3,
-        "mayApply": 0,
-        "neutral": 2,
-        "avoid": 0
-      },
-      "statusHint": "open",
-      "sources": [
-        "vikas-tracker",
-        "palash-radar",
-        "heda-tracker",
-        "jigar-app",
-        "djsoni-desk",
-        "aman-pulse",
-        "investorgain",
-        "nse",
-        "ipowatch",
-        "groww",
-        "chittorgarh"
-      ],
-      "bucket": "open",
-      "estListing": 271,
-      "profitPerLotGmp": 336,
-      "minProfitGmp": 336,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 1,
-      "minShares": 56,
-      "allotment": {
-        "rows": [
-          {
-            "key": "retail",
-            "label": "Retail",
-            "range": "Up to ₹2 L",
-            "times": 0.24,
-            "probability": 1,
-            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-            "kind": "draw"
-          },
-          {
-            "key": "shni",
-            "label": "sHNI",
-            "range": "₹2 L – ₹10 L",
-            "times": 0.5,
-            "probability": 1,
-            "how": "Separate lottery draw among sHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "bhni",
-            "label": "bHNI",
-            "range": "Above ₹10 L",
-            "times": 3.72,
-            "probability": 0.26881720430107525,
-            "how": "Separate lottery draw among bHNI applicants.",
-            "kind": "draw"
-          },
-          {
-            "key": "qib",
-            "label": "QIB",
-            "range": "Institutions",
-            "times": 0.36,
-            "probability": 1,
-            "how": "Proportional allotment (no lottery draw).",
-            "kind": "prop"
-          }
-        ],
-        "rough": false,
-        "retail": {
-          "key": "retail",
-          "label": "Retail",
-          "range": "Up to ₹2 L",
-          "times": 0.24,
-          "probability": 1,
-          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
-          "kind": "draw"
-        },
-        "hni": {
-          "key": "shni",
-          "label": "sHNI",
-          "range": "₹2 L – ₹10 L",
-          "times": 0.5,
-          "probability": 1,
-          "how": "Separate lottery draw among sHNI applicants.",
-          "kind": "draw"
-        }
-      },
-      "listingScore": {
-        "score": 48,
-        "verdict": {
-          "label": "Weak",
-          "tone": "bad"
-        },
-        "reasons": [
-          {
-            "impact": -15,
-            "text": "GMP +2.3%: almost flat; risk of weak listing."
-          },
-          {
-            "impact": 5,
-            "text": "GMP rising: ₹6 → ₹12."
-          },
-          {
-            "impact": 8,
-            "text": "Subscribed 11.25×: solid demand."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": 85,
-        "verdict": {
-          "label": "Strong",
-          "tone": "good"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
-          },
-          {
-            "impact": 10,
-            "text": "Profitable: PAT ₹70.28 Cr in 31 MAR 2026."
-          },
-          {
-            "impact": 10,
-            "text": "Profit after tax grew every reported full year."
-          },
-          {
-            "impact": 10,
-            "text": "Revenue CAGR +47.1% over 2 yrs."
-          },
-          {
-            "impact": 10,
-            "text": "Strong ROE/RoNW (32.87%)."
-          },
-          {
-            "impact": 5,
-            "text": "Conservative leverage (D/E 0.44×)."
-          },
-          {
-            "impact": 10,
-            "text": "Valuation discount: P/E 33.8× vs peer median 196.52×."
-          },
-          {
-            "impact": -10,
-            "text": "100% OFS: proceeds go mostly to exiting holders."
-          }
-        ]
-      },
-      "valuationSignal": {
-        "metric": "P/E",
-        "value": 33.8,
-        "peerAvg": 196.52,
-        "diffPct": -82.8,
-        "label": "Discount to Peers"
-      },
-      "closingToday": true,
-      "hasDetail": true,
-      "hasAiResearch": true,
-      "decision": {
-        "label": "SKIP",
-        "shortLabel": "Skip",
-        "tone": "down",
-        "score": 41,
-        "grade": 3,
-        "confidence": 100,
-        "expectedPerBid": 188,
-        "invested": 14840,
-        "basePct": 1.76,
-        "bearPct": -6.87,
-        "reasons": [
-          {
-            "impact": "-",
-            "text": "Thin GMP (+2.26%) after listing costs & slippage."
-          },
-          {
-            "impact": "·",
-            "text": "57% of 14 comparable Mainboard IPOs listed positive (avg 2.82%)."
-          },
-          {
-            "impact": "+",
-            "text": "Priced at discount (P/E 33.8× vs 196.52× peer median)."
-          },
-          {
-            "impact": "-",
-            "text": "Pure OFS: proceeds go to existing sellers."
-          }
-        ],
-        "scenarios": {
-          "bear": {
-            "label": "Bear (-50%)",
-            "gmp": 3,
-            "profit": 168
-          },
-          "base": {
-            "label": "Base (Live)",
-            "gmp": 6,
-            "profit": 336
-          },
-          "bull": {
-            "label": "Bull (+50%)",
-            "gmp": 9,
-            "profit": 504
-          }
-        }
-      }
-    },
-    {
-      "key": "utazzoservices",
-      "slug": "utazzo-services-sme-ipo",
-      "name": "Utazzo Services",
-      "symbol": null,
-      "board": "SME",
-      "exchange": null,
-      "sector": "Consumer Services",
-      "industry": "Tour, Travel Related Services",
-      "openDate": "2026-12-28",
-      "closeDate": "2026-12-30",
-      "allotmentDate": "2026-12-31",
-      "refundDate": "2027-01-01",
-      "listingDate": "2027-01-04",
-      "priceMin": 63,
-      "priceMax": 63,
-      "issuePrice": 63,
-      "lotSize": 2000,
-      "issueSizeCr": 17.49,
-      "issueType": null,
-      "minInvestment": 252000,
-      "gmp": null,
-      "gmpPct": null,
-      "gmpCrossCheck": null,
-      "gmpCrossSource": null,
-      "gmpUpdatedAt": null,
-      "gmpLow": null,
-      "gmpHigh": null,
-      "subscription": {
-        "total": 0
-      },
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": null,
-      "allotmentUrl": null,
-      "website": null,
-      "logoUrl": "https://www.ipoguru.in/storage/logos/utazzo-services-sme-ipo.webp",
-      "rhpUrl": null,
-      "igUrl": null,
-      "iwUrl": "https://ipowatch.in/utazzo-services-ipo-details",
-      "cgUrl": null,
-      "guruUrl": "https://www.ipoguru.in/ipo/utazzo-services-sme-ipo",
-      "growwUrl": null,
-      "leadManagers": null,
-      "rating": null,
-      "brokerReviews": null,
-      "statusHint": "Open",
-      "sources": [
-        "palash-radar",
-        "heda-tracker",
-        "ipowatch"
-      ],
-      "bucket": "open",
-      "estListing": null,
-      "profitPerLotGmp": null,
-      "minProfitGmp": null,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 2,
-      "minShares": 4000,
-      "allotment": {
-        "rows": [
-          {
-            "key": "retail",
-            "label": "Individual (Retail)",
-            "range": "Min. application",
-            "times": 0,
-            "probability": 1,
-            "how": "Rough estimate from overall subscription; category split not reported yet.",
-            "kind": "rough"
-          }
-        ],
-        "rough": true,
-        "retail": {
-          "key": "retail",
-          "label": "Individual (Retail)",
-          "range": "Min. application",
-          "times": 0,
-          "probability": 1,
-          "how": "Rough estimate from overall subscription; category split not reported yet.",
-          "kind": "rough"
-        },
-        "hni": null
-      },
-      "listingScore": {
-        "score": null,
-        "verdict": {
-          "label": "Wait",
-          "tone": "muted"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "No GMP quoted yet. Check closer to opening."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": 55,
-        "verdict": {
-          "label": "Fair",
-          "tone": "warn"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
-          },
-          {
-            "impact": 10,
-            "text": "Profitable: PAT ₹4.22 Cr in FY26."
-          },
-          {
-            "impact": -5,
-            "text": "PAT more than doubled in latest year (₹0.97 → ₹4.22 Cr); verify sustainability."
-          },
-          {
-            "impact": 10,
-            "text": "Revenue CAGR +58.9% over 3 yrs."
-          },
-          {
-            "impact": 10,
-            "text": "Strong ROE/RoNW (48.88%)."
-          },
-          {
-            "impact": 0,
-            "text": "P/E 11.43× (no listed peers for comparison)."
-          },
-          {
-            "impact": 5,
-            "text": "100% fresh issue: all capital goes into the business."
-          },
-          {
-            "impact": -15,
-            "text": "SME board: higher business concentration and post-listing liquidity risk."
-          }
-        ]
-      },
-      "valuationSignal": null,
-      "closingToday": true,
-      "hasDetail": true,
-      "hasAiResearch": true,
-      "decision": {
-        "label": "WAIT",
-        "shortLabel": "Wait",
-        "tone": "muted",
-        "score": 49,
-        "grade": 3,
-        "confidence": 50,
-        "expectedPerBid": null,
-        "invested": 252000,
-        "basePct": null,
-        "bearPct": -15,
-        "reasons": [],
-        "scenarios": null
-      }
-    },
     {
       "key": "batterysmart",
       "slug": "battery-smart",
@@ -4830,6 +3654,1214 @@
       }
     },
     {
+      "key": "conceptiatechnologies",
+      "slug": "conceptia-technologies",
+      "name": "Conceptia Technologies",
+      "symbol": "CONCEPTIA",
+      "board": "SME",
+      "exchange": "NSE SME",
+      "sector": "Information Technology",
+      "industry": "Computers - Software & Consulting",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "refundDate": "2027-01-01",
+      "listingDate": "2027-01-04",
+      "priceMin": 81,
+      "priceMax": 81,
+      "issuePrice": 81,
+      "lotSize": 1600,
+      "issueSizeCr": 21.07,
+      "issueType": "Fresh Issue",
+      "minInvestment": 259200,
+      "gmp": 45,
+      "gmpPct": 55.56,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
+      "gmpLow": null,
+      "gmpHigh": 50,
+      "subscription": {
+        "qib": 0,
+        "nii": 7.09,
+        "retail": 7.51,
+        "total": 907.47
+      },
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": "Integrated Registry Management Services Private Limited",
+      "allotmentUrl": null,
+      "website": "https://www.conceptia.in",
+      "logoUrl": "https://www.ipoguru.in/storage/logos/conceptia-technologies-sme-ipo.webp",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
+      "igUrl": "https://www.investorgain.com/gmp/conceptia-technologies-ipo/2488/",
+      "iwUrl": "https://ipowatch.in/conceptia-technologies-ipo-details/",
+      "cgUrl": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
+      "guruUrl": "https://www.ipoguru.in/ipo/conceptia-technologies-sme-ipo",
+      "growwUrl": "https://groww.in/ipo/conceptia-technologies-ipo",
+      "leadManagers": "GYR Capital",
+      "rating": 5,
+      "brokerReviews": {
+        "subscribe": 0,
+        "mayApply": 0,
+        "neutral": 0,
+        "avoid": 0
+      },
+      "statusHint": "open",
+      "sources": [
+        "vikas-tracker",
+        "palash-radar",
+        "heda-tracker",
+        "jigar-app",
+        "djsoni-desk",
+        "aman-pulse",
+        "investorgain",
+        "nse",
+        "groww",
+        "chittorgarh",
+        "ipowatch"
+      ],
+      "bucket": "closed",
+      "estListing": 126,
+      "profitPerLotGmp": 72000,
+      "minProfitGmp": 144000,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 2,
+      "minShares": 3200,
+      "allotment": {
+        "rows": [
+          {
+            "key": "retail",
+            "label": "Individual (Retail)",
+            "range": "Min. application (2 lots)",
+            "times": 7.51,
+            "probability": 0.13315579227696406,
+            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+            "kind": "draw"
+          },
+          {
+            "key": "nii",
+            "label": "HNI / NII",
+            "range": "Above min. application",
+            "times": 7.09,
+            "probability": 0.14104372355430184,
+            "how": "Allotment by draw/proportion per issue terms; overall NII figure shown.",
+            "kind": "draw"
+          },
+          {
+            "key": "qib",
+            "label": "QIB",
+            "range": "Institutions",
+            "times": 0,
+            "probability": 1,
+            "how": "Proportional allotment (no lottery draw).",
+            "kind": "prop"
+          }
+        ],
+        "rough": false,
+        "retail": {
+          "key": "retail",
+          "label": "Individual (Retail)",
+          "range": "Min. application (2 lots)",
+          "times": 7.51,
+          "probability": 0.13315579227696406,
+          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+          "kind": "draw"
+        },
+        "hni": {
+          "key": "nii",
+          "label": "HNI / NII",
+          "range": "Above min. application",
+          "times": 7.09,
+          "probability": 0.14104372355430184,
+          "how": "Allotment by draw/proportion per issue terms; overall NII figure shown.",
+          "kind": "draw"
+        }
+      },
+      "listingScore": {
+        "score": 80,
+        "verdict": {
+          "label": "Strong",
+          "tone": "good"
+        },
+        "reasons": [
+          {
+            "impact": 35,
+            "text": "GMP +55.6% of issue price: very strong demand."
+          },
+          {
+            "impact": 15,
+            "text": "Subscribed 907.47×: very high demand."
+          },
+          {
+            "impact": -10,
+            "text": "QIB did not fill quota (0×)."
+          },
+          {
+            "impact": -10,
+            "text": "SME issue: thinner liquidity, volatile GMP, larger minimum outlay."
+          },
+          {
+            "impact": 0,
+            "text": "Bidding closed; score is for reference only."
+          }
+        ]
+      },
+      "longTermScore": {
+        "score": 65,
+        "verdict": {
+          "label": "Fair",
+          "tone": "warn"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
+          },
+          {
+            "impact": 10,
+            "text": "Profitable: PAT ₹6.03 Cr in 31 MAR 2026."
+          },
+          {
+            "impact": -5,
+            "text": "PAT more than doubled in latest year (₹1.79 → ₹6.03 Cr); verify sustainability."
+          },
+          {
+            "impact": 5,
+            "text": "Revenue CAGR +15.9% over 2 yrs."
+          },
+          {
+            "impact": 10,
+            "text": "Strong ROE/RoNW (32.9%)."
+          },
+          {
+            "impact": 5,
+            "text": "Conservative leverage (D/E 0.31×)."
+          },
+          {
+            "impact": 10,
+            "text": "Valuation discount: P/E 17.88× vs peer median 119.86×."
+          },
+          {
+            "impact": 5,
+            "text": "100% fresh issue: all capital goes into the business."
+          },
+          {
+            "impact": -15,
+            "text": "SME board: higher business concentration and post-listing liquidity risk."
+          }
+        ]
+      },
+      "valuationSignal": {
+        "metric": "P/E",
+        "value": 17.88,
+        "peerAvg": 119.86,
+        "diffPct": -85.08,
+        "label": "Discount to Peers"
+      },
+      "closingToday": false,
+      "hasDetail": true,
+      "hasAiResearch": true,
+      "decision": {
+        "label": "CLOSED",
+        "shortLabel": "Closed",
+        "tone": "muted",
+        "score": 75,
+        "grade": 4,
+        "confidence": 100,
+        "expectedPerBid": 18037,
+        "invested": 259200,
+        "basePct": 53.56,
+        "bearPct": 12.78,
+        "reasons": [
+          {
+            "impact": "+",
+            "text": "GMP +55.56% implies strong listing demand."
+          },
+          {
+            "impact": "-",
+            "text": "18% of 11 comparable SME IPOs listed positive (avg -3.5%)."
+          },
+          {
+            "impact": "-",
+            "text": "QIB undersubscribed (0×)."
+          },
+          {
+            "impact": "+",
+            "text": "Priced at discount (P/E 17.88× vs 119.86× peer median)."
+          }
+        ],
+        "scenarios": {
+          "bear": {
+            "label": "Bear (-50%)",
+            "gmp": 22.5,
+            "profit": 36000
+          },
+          "base": {
+            "label": "Base (Live)",
+            "gmp": 45,
+            "profit": 72000
+          },
+          "bull": {
+            "label": "Bull (+50%)",
+            "gmp": 67.5,
+            "profit": 108000
+          }
+        }
+      }
+    },
+    {
+      "key": "shriramfoodindustry",
+      "slug": "shriram-food-industry",
+      "name": "Shriram Food Industry",
+      "symbol": "SFIL",
+      "board": "Mainboard",
+      "exchange": "BSE & NSE",
+      "sector": "Fast Moving Consumer Goods",
+      "industry": "Other Agricultural Products",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "refundDate": "2027-01-01",
+      "listingDate": "2027-01-04",
+      "priceMin": 57,
+      "priceMax": 57,
+      "issuePrice": 57,
+      "lotSize": 260,
+      "issueSizeCr": 150.43,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "minInvestment": 14820,
+      "gmp": 4,
+      "gmpPct": 7.02,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
+      "gmpLow": null,
+      "gmpHigh": 5,
+      "subscription": {
+        "qib": 7.82,
+        "nii": 4.07,
+        "shni": 0.58,
+        "bhni": 5.81,
+        "retail": 0.15,
+        "employee": 0.41,
+        "total": 11.72
+      },
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": "MUFG Intime India Private Limited",
+      "allotmentUrl": null,
+      "website": "https://www.shriramfood.com",
+      "logoUrl": "https://www.ipoguru.in/storage/logos/shriram-food-industry-ipo.webp",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
+      "igUrl": "https://www.investorgain.com/gmp/shriram-food-industry-ipo/1893/",
+      "iwUrl": "https://ipowatch.in/shriram-food-industry-ipo-details/",
+      "cgUrl": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
+      "guruUrl": "https://www.ipoguru.in/ipo/shriram-food-industry-ipo",
+      "growwUrl": "https://groww.in/ipo/shriram-food-industry-ipo",
+      "leadManagers": "Choice Capital",
+      "rating": 2,
+      "brokerReviews": {
+        "subscribe": 0,
+        "mayApply": 0,
+        "neutral": 0,
+        "avoid": 0
+      },
+      "statusHint": "open",
+      "sources": [
+        "vikas-tracker",
+        "palash-radar",
+        "heda-tracker",
+        "jigar-app",
+        "djsoni-desk",
+        "aman-pulse",
+        "investorgain",
+        "nse",
+        "groww",
+        "chittorgarh",
+        "ipowatch"
+      ],
+      "bucket": "closed",
+      "estListing": 61,
+      "profitPerLotGmp": 1040,
+      "minProfitGmp": 1040,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": 260,
+      "allotment": {
+        "rows": [
+          {
+            "key": "retail",
+            "label": "Retail",
+            "range": "Up to ₹2 L",
+            "times": 0.15,
+            "probability": 1,
+            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+            "kind": "draw"
+          },
+          {
+            "key": "shni",
+            "label": "sHNI",
+            "range": "₹2 L – ₹10 L",
+            "times": 0.58,
+            "probability": 1,
+            "how": "Separate lottery draw among sHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "bhni",
+            "label": "bHNI",
+            "range": "Above ₹10 L",
+            "times": 5.81,
+            "probability": 0.17211703958691912,
+            "how": "Separate lottery draw among bHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "employee",
+            "label": "Employee",
+            "range": "Eligible staff",
+            "times": 0.41,
+            "probability": 1,
+            "how": "Reserved employee quota.",
+            "kind": "draw"
+          },
+          {
+            "key": "qib",
+            "label": "QIB",
+            "range": "Institutions",
+            "times": 7.82,
+            "probability": 0.1278772378516624,
+            "how": "Proportional allotment (no lottery draw).",
+            "kind": "prop"
+          }
+        ],
+        "rough": false,
+        "retail": {
+          "key": "retail",
+          "label": "Retail",
+          "range": "Up to ₹2 L",
+          "times": 0.15,
+          "probability": 1,
+          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+          "kind": "draw"
+        },
+        "hni": {
+          "key": "shni",
+          "label": "sHNI",
+          "range": "₹2 L – ₹10 L",
+          "times": 0.58,
+          "probability": 1,
+          "how": "Separate lottery draw among sHNI applicants.",
+          "kind": "draw"
+        }
+      },
+      "listingScore": {
+        "score": 53,
+        "verdict": {
+          "label": "Weak",
+          "tone": "bad"
+        },
+        "reasons": [
+          {
+            "impact": -5,
+            "text": "GMP +7%: weak buffer against market dip."
+          },
+          {
+            "impact": 8,
+            "text": "Subscribed 11.72×: solid demand."
+          },
+          {
+            "impact": 0,
+            "text": "Bidding closed; score is for reference only."
+          }
+        ]
+      },
+      "longTermScore": {
+        "score": 55,
+        "verdict": {
+          "label": "Fair",
+          "tone": "warn"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
+          },
+          {
+            "impact": 10,
+            "text": "Profitable: PAT ₹32.35 Cr in 31 MAR 2026."
+          },
+          {
+            "impact": -10,
+            "text": "PAT declined: ₹42.76 Cr → ₹32.35 Cr."
+          },
+          {
+            "impact": 10,
+            "text": "Revenue CAGR +42.9% over 2 yrs."
+          },
+          {
+            "impact": -5,
+            "text": "Thin net margin (2.4%)."
+          },
+          {
+            "impact": 10,
+            "text": "Strong ROE/RoNW (20.02%)."
+          },
+          {
+            "impact": 0,
+            "text": "Priced inline with peers (P/E 10.9× vs 11.47× median)."
+          }
+        ]
+      },
+      "valuationSignal": {
+        "metric": "P/E",
+        "value": 10.9,
+        "peerAvg": 11.47,
+        "diffPct": -4.97,
+        "label": "Fairly Priced"
+      },
+      "closingToday": false,
+      "hasDetail": true,
+      "hasAiResearch": true,
+      "decision": {
+        "label": "CLOSED",
+        "shortLabel": "Closed",
+        "tone": "muted",
+        "score": 48,
+        "grade": 3,
+        "confidence": 100,
+        "expectedPerBid": 889,
+        "invested": 14820,
+        "basePct": 6.52,
+        "bearPct": -4.49,
+        "reasons": [
+          {
+            "impact": "-",
+            "text": "Thin GMP (+7.02%) after listing costs & slippage."
+          },
+          {
+            "impact": "·",
+            "text": "57% of 14 comparable Mainboard IPOs listed positive (avg 2.82%)."
+          }
+        ],
+        "scenarios": {
+          "bear": {
+            "label": "Bear (-50%)",
+            "gmp": 2,
+            "profit": 520
+          },
+          "base": {
+            "label": "Base (Live)",
+            "gmp": 4,
+            "profit": 1040
+          },
+          "bull": {
+            "label": "Bull (+50%)",
+            "gmp": 6,
+            "profit": 1560
+          }
+        }
+      }
+    },
+    {
+      "key": "oswalcables",
+      "slug": "oswal-cables",
+      "name": "Oswal Cables",
+      "symbol": "OSWALCABLE",
+      "board": "Mainboard",
+      "exchange": "BSE & NSE",
+      "sector": "Capital Goods",
+      "industry": "Cables - Electricals",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "refundDate": "2027-01-01",
+      "listingDate": "2027-01-04",
+      "priceMin": 106,
+      "priceMax": 106,
+      "issuePrice": 106,
+      "lotSize": 141,
+      "issueSizeCr": 435,
+      "issueType": "Offer for Sale + Fresh Issue",
+      "minInvestment": 14946,
+      "gmp": 3,
+      "gmpPct": 2.83,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
+      "gmpLow": null,
+      "gmpHigh": 8,
+      "subscription": {
+        "qib": 0,
+        "nii": 0.19,
+        "shni": 0.19,
+        "bhni": 0.18,
+        "retail": 0.33,
+        "total": 5.38
+      },
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": "MUFG Intime India Private Limited",
+      "allotmentUrl": null,
+      "website": "https://oswalcables.com",
+      "logoUrl": "https://www.ipoguru.in/storage/logos/oswal-cables-ipo.webp",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
+      "igUrl": "https://www.investorgain.com/gmp/oswal-cables-ipo/1942/",
+      "iwUrl": "https://ipowatch.in/oswal-cables-ipo-details/",
+      "cgUrl": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
+      "guruUrl": "https://www.ipoguru.in/ipo/oswal-cables-ipo",
+      "growwUrl": "https://groww.in/ipo/oswal-cables-ipo",
+      "leadManagers": "Pantomath Capital",
+      "rating": 2,
+      "brokerReviews": {
+        "subscribe": 1,
+        "mayApply": 0,
+        "neutral": 1,
+        "avoid": 0
+      },
+      "statusHint": "open",
+      "sources": [
+        "vikas-tracker",
+        "palash-radar",
+        "heda-tracker",
+        "jigar-app",
+        "djsoni-desk",
+        "aman-pulse",
+        "investorgain",
+        "nse",
+        "groww",
+        "chittorgarh",
+        "ipowatch"
+      ],
+      "bucket": "closed",
+      "estListing": 109,
+      "profitPerLotGmp": 423,
+      "minProfitGmp": 423,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": 141,
+      "allotment": {
+        "rows": [
+          {
+            "key": "retail",
+            "label": "Retail",
+            "range": "Up to ₹2 L",
+            "times": 0.33,
+            "probability": 1,
+            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+            "kind": "draw"
+          },
+          {
+            "key": "shni",
+            "label": "sHNI",
+            "range": "₹2 L – ₹10 L",
+            "times": 0.19,
+            "probability": 1,
+            "how": "Separate lottery draw among sHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "bhni",
+            "label": "bHNI",
+            "range": "Above ₹10 L",
+            "times": 0.18,
+            "probability": 1,
+            "how": "Separate lottery draw among bHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "qib",
+            "label": "QIB",
+            "range": "Institutions",
+            "times": 0,
+            "probability": 1,
+            "how": "Proportional allotment (no lottery draw).",
+            "kind": "prop"
+          }
+        ],
+        "rough": false,
+        "retail": {
+          "key": "retail",
+          "label": "Retail",
+          "range": "Up to ₹2 L",
+          "times": 0.33,
+          "probability": 1,
+          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+          "kind": "draw"
+        },
+        "hni": {
+          "key": "shni",
+          "label": "sHNI",
+          "range": "₹2 L – ₹10 L",
+          "times": 0.19,
+          "probability": 1,
+          "how": "Separate lottery draw among sHNI applicants.",
+          "kind": "draw"
+        }
+      },
+      "listingScore": {
+        "score": 25,
+        "verdict": {
+          "label": "Weak",
+          "tone": "bad"
+        },
+        "reasons": [
+          {
+            "impact": -15,
+            "text": "GMP +2.8%: almost flat; risk of weak listing."
+          },
+          {
+            "impact": -10,
+            "text": "QIB did not fill quota (0×)."
+          },
+          {
+            "impact": 0,
+            "text": "Bidding closed; score is for reference only."
+          }
+        ]
+      },
+      "longTermScore": {
+        "score": 55,
+        "verdict": {
+          "label": "Fair",
+          "tone": "warn"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
+          },
+          {
+            "impact": 10,
+            "text": "Profitable: PAT ₹28.93 Cr in 31 MAR 2026."
+          },
+          {
+            "impact": -10,
+            "text": "PAT declined: ₹29.77 Cr → ₹28.93 Cr."
+          },
+          {
+            "impact": 5,
+            "text": "Revenue CAGR +11.4% over 2 yrs."
+          },
+          {
+            "impact": 10,
+            "text": "Strong ROE/RoNW (21.05%)."
+          },
+          {
+            "impact": -10,
+            "text": "Elevated leverage (D/E 1.7×)."
+          },
+          {
+            "impact": 10,
+            "text": "Valuation discount: P/E 26.04× vs peer median 51.18×."
+          }
+        ]
+      },
+      "valuationSignal": {
+        "metric": "P/E",
+        "value": 26.04,
+        "peerAvg": 51.18,
+        "diffPct": -49.12,
+        "label": "Discount to Peers"
+      },
+      "closingToday": false,
+      "hasDetail": true,
+      "hasAiResearch": true,
+      "decision": {
+        "label": "CLOSED",
+        "shortLabel": "Closed",
+        "tone": "muted",
+        "score": 38,
+        "grade": 2,
+        "confidence": 100,
+        "expectedPerBid": 274,
+        "invested": 14946,
+        "basePct": 2.33,
+        "bearPct": -6.58,
+        "reasons": [
+          {
+            "impact": "-",
+            "text": "Thin GMP (+2.83%) after listing costs & slippage."
+          },
+          {
+            "impact": "·",
+            "text": "57% of 14 comparable Mainboard IPOs listed positive (avg 2.82%)."
+          },
+          {
+            "impact": "-",
+            "text": "QIB undersubscribed (0×)."
+          },
+          {
+            "impact": "+",
+            "text": "Priced at discount (P/E 26.04× vs 51.18× peer median)."
+          }
+        ],
+        "scenarios": {
+          "bear": {
+            "label": "Bear (-50%)",
+            "gmp": 1.5,
+            "profit": 212
+          },
+          "base": {
+            "label": "Base (Live)",
+            "gmp": 3,
+            "profit": 423
+          },
+          "bull": {
+            "label": "Bull (+50%)",
+            "gmp": 4.5,
+            "profit": 635
+          }
+        }
+      }
+    },
+    {
+      "key": "translinetechnologies",
+      "slug": "transline-technologies",
+      "name": "Transline Technologies",
+      "symbol": "TRANSLINE",
+      "board": "Mainboard",
+      "exchange": "BSE & NSE",
+      "sector": "Information Technology",
+      "industry": "IT Enabled Services",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "refundDate": "2027-01-01",
+      "listingDate": "2027-01-04",
+      "priceMin": 265,
+      "priceMax": 265,
+      "issuePrice": 265,
+      "lotSize": 56,
+      "issueSizeCr": 429.07,
+      "issueType": "Offer for Sale",
+      "minInvestment": 14840,
+      "gmp": 6,
+      "gmpPct": 2.26,
+      "gmpCrossCheck": 7,
+      "gmpCrossSource": "ipowatch",
+      "gmpUpdatedAt": "2026-12-28T20:49:33.959Z",
+      "gmpLow": null,
+      "gmpHigh": 18,
+      "subscription": {
+        "qib": 0.36,
+        "nii": 2.64,
+        "shni": 0.5,
+        "bhni": 3.72,
+        "retail": 0.24,
+        "total": 11.25
+      },
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": "Bigshare Services Private Limited",
+      "allotmentUrl": null,
+      "website": "https://transline.co.in",
+      "logoUrl": "https://www.ipoguru.in/storage/logos/transline-technologies-ipo.webp",
+      "rhpUrl": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
+      "igUrl": "https://www.investorgain.com/gmp/transline-technologies-ipo/1863/",
+      "iwUrl": "https://ipowatch.in/transline-technologies-ipo-details/",
+      "cgUrl": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
+      "guruUrl": "https://www.ipoguru.in/ipo/transline-technologies-ipo",
+      "growwUrl": "https://groww.in/ipo/transline-technologies-ipo",
+      "leadManagers": "Motilal Oswal Investment",
+      "rating": 1,
+      "brokerReviews": {
+        "subscribe": 3,
+        "mayApply": 0,
+        "neutral": 2,
+        "avoid": 0
+      },
+      "statusHint": "open",
+      "sources": [
+        "vikas-tracker",
+        "palash-radar",
+        "heda-tracker",
+        "jigar-app",
+        "djsoni-desk",
+        "aman-pulse",
+        "investorgain",
+        "nse",
+        "ipowatch",
+        "groww",
+        "chittorgarh"
+      ],
+      "bucket": "closed",
+      "estListing": 271,
+      "profitPerLotGmp": 336,
+      "minProfitGmp": 336,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": 56,
+      "allotment": {
+        "rows": [
+          {
+            "key": "retail",
+            "label": "Retail",
+            "range": "Up to ₹2 L",
+            "times": 0.24,
+            "probability": 1,
+            "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+            "kind": "draw"
+          },
+          {
+            "key": "shni",
+            "label": "sHNI",
+            "range": "₹2 L – ₹10 L",
+            "times": 0.5,
+            "probability": 1,
+            "how": "Separate lottery draw among sHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "bhni",
+            "label": "bHNI",
+            "range": "Above ₹10 L",
+            "times": 3.72,
+            "probability": 0.26881720430107525,
+            "how": "Separate lottery draw among bHNI applicants.",
+            "kind": "draw"
+          },
+          {
+            "key": "qib",
+            "label": "QIB",
+            "range": "Institutions",
+            "times": 0.36,
+            "probability": 1,
+            "how": "Proportional allotment (no lottery draw).",
+            "kind": "prop"
+          }
+        ],
+        "rough": false,
+        "retail": {
+          "key": "retail",
+          "label": "Retail",
+          "range": "Up to ₹2 L",
+          "times": 0.24,
+          "probability": 1,
+          "how": "Draw. Each winning PAN gets one minimum application; extra lots do not raise odds.",
+          "kind": "draw"
+        },
+        "hni": {
+          "key": "shni",
+          "label": "sHNI",
+          "range": "₹2 L – ₹10 L",
+          "times": 0.5,
+          "probability": 1,
+          "how": "Separate lottery draw among sHNI applicants.",
+          "kind": "draw"
+        }
+      },
+      "listingScore": {
+        "score": 33,
+        "verdict": {
+          "label": "Weak",
+          "tone": "bad"
+        },
+        "reasons": [
+          {
+            "impact": -15,
+            "text": "GMP +2.3%: almost flat; risk of weak listing."
+          },
+          {
+            "impact": 8,
+            "text": "Subscribed 11.25×: solid demand."
+          },
+          {
+            "impact": -10,
+            "text": "QIB did not fill quota (0.36×)."
+          },
+          {
+            "impact": 0,
+            "text": "Bidding closed; score is for reference only."
+          }
+        ]
+      },
+      "longTermScore": {
+        "score": 85,
+        "verdict": {
+          "label": "Strong",
+          "tone": "good"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
+          },
+          {
+            "impact": 10,
+            "text": "Profitable: PAT ₹70.28 Cr in 31 MAR 2026."
+          },
+          {
+            "impact": 10,
+            "text": "Profit after tax grew every reported full year."
+          },
+          {
+            "impact": 10,
+            "text": "Revenue CAGR +47.1% over 2 yrs."
+          },
+          {
+            "impact": 10,
+            "text": "Strong ROE/RoNW (32.87%)."
+          },
+          {
+            "impact": 5,
+            "text": "Conservative leverage (D/E 0.44×)."
+          },
+          {
+            "impact": 10,
+            "text": "Valuation discount: P/E 33.8× vs peer median 196.52×."
+          },
+          {
+            "impact": -10,
+            "text": "100% OFS: proceeds go mostly to exiting holders."
+          }
+        ]
+      },
+      "valuationSignal": {
+        "metric": "P/E",
+        "value": 33.8,
+        "peerAvg": 196.52,
+        "diffPct": -82.8,
+        "label": "Discount to Peers"
+      },
+      "closingToday": false,
+      "hasDetail": true,
+      "hasAiResearch": true,
+      "decision": {
+        "label": "CLOSED",
+        "shortLabel": "Closed",
+        "tone": "muted",
+        "score": 41,
+        "grade": 3,
+        "confidence": 100,
+        "expectedPerBid": 188,
+        "invested": 14840,
+        "basePct": 1.76,
+        "bearPct": -6.87,
+        "reasons": [
+          {
+            "impact": "-",
+            "text": "Thin GMP (+2.26%) after listing costs & slippage."
+          },
+          {
+            "impact": "·",
+            "text": "57% of 14 comparable Mainboard IPOs listed positive (avg 2.82%)."
+          },
+          {
+            "impact": "-",
+            "text": "QIB undersubscribed (0.36×)."
+          },
+          {
+            "impact": "+",
+            "text": "Priced at discount (P/E 33.8× vs 196.52× peer median)."
+          },
+          {
+            "impact": "-",
+            "text": "Pure OFS: proceeds go to existing sellers."
+          }
+        ],
+        "scenarios": {
+          "bear": {
+            "label": "Bear (-50%)",
+            "gmp": 3,
+            "profit": 168
+          },
+          "base": {
+            "label": "Base (Live)",
+            "gmp": 6,
+            "profit": 336
+          },
+          "bull": {
+            "label": "Bull (+50%)",
+            "gmp": 9,
+            "profit": 504
+          }
+        }
+      }
+    },
+    {
+      "key": "utazzoservices",
+      "slug": "utazzo-services-sme-ipo",
+      "name": "Utazzo Services",
+      "symbol": null,
+      "board": "SME",
+      "exchange": null,
+      "sector": "Consumer Services",
+      "industry": "Tour, Travel Related Services",
+      "openDate": "2026-12-28",
+      "closeDate": "2026-12-30",
+      "allotmentDate": "2026-12-31",
+      "refundDate": "2027-01-01",
+      "listingDate": "2027-01-04",
+      "priceMin": 63,
+      "priceMax": 63,
+      "issuePrice": 63,
+      "lotSize": 2000,
+      "issueSizeCr": 17.49,
+      "issueType": null,
+      "minInvestment": 252000,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {
+        "total": 0
+      },
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": "https://www.ipoguru.in/storage/logos/utazzo-services-sme-ipo.webp",
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": "https://ipowatch.in/utazzo-services-ipo-details",
+      "cgUrl": null,
+      "guruUrl": "https://www.ipoguru.in/ipo/utazzo-services-sme-ipo",
+      "growwUrl": null,
+      "leadManagers": null,
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": "Open",
+      "sources": [
+        "palash-radar",
+        "heda-tracker",
+        "ipowatch"
+      ],
+      "bucket": "closed",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 2,
+      "minShares": 4000,
+      "allotment": {
+        "rows": [
+          {
+            "key": "retail",
+            "label": "Individual (Retail)",
+            "range": "Min. application",
+            "times": 0,
+            "probability": 1,
+            "how": "Rough estimate from overall subscription; category split not reported yet.",
+            "kind": "rough"
+          }
+        ],
+        "rough": true,
+        "retail": {
+          "key": "retail",
+          "label": "Individual (Retail)",
+          "range": "Min. application",
+          "times": 0,
+          "probability": 1,
+          "how": "Rough estimate from overall subscription; category split not reported yet.",
+          "kind": "rough"
+        },
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Wait",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No GMP quoted yet. Check closer to opening."
+          }
+        ]
+      },
+      "longTermScore": {
+        "score": 55,
+        "verdict": {
+          "label": "Fair",
+          "tone": "warn"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
+          },
+          {
+            "impact": 10,
+            "text": "Profitable: PAT ₹4.22 Cr in FY26."
+          },
+          {
+            "impact": -5,
+            "text": "PAT more than doubled in latest year (₹0.97 → ₹4.22 Cr); verify sustainability."
+          },
+          {
+            "impact": 10,
+            "text": "Revenue CAGR +58.9% over 3 yrs."
+          },
+          {
+            "impact": 10,
+            "text": "Strong ROE/RoNW (48.88%)."
+          },
+          {
+            "impact": 0,
+            "text": "P/E 11.43× (no listed peers for comparison)."
+          },
+          {
+            "impact": 5,
+            "text": "100% fresh issue: all capital goes into the business."
+          },
+          {
+            "impact": -15,
+            "text": "SME board: higher business concentration and post-listing liquidity risk."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": true,
+      "hasAiResearch": true,
+      "decision": {
+        "label": "CLOSED",
+        "shortLabel": "Closed",
+        "tone": "muted",
+        "score": 49,
+        "grade": 3,
+        "confidence": 50,
+        "expectedPerBid": null,
+        "invested": 252000,
+        "basePct": null,
+        "bearPct": -15,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
       "key": "ndrinvittrustinvit",
       "slug": "ndr-invit-trust-invit",
       "name": "NDR InvIT Trust InvIT",
@@ -4990,201 +5022,6 @@
           {
             "impact": "-",
             "text": "Pure OFS: proceeds go to existing sellers."
-          }
-        ],
-        "scenarios": {
-          "bear": {
-            "label": "Bear (-50%)",
-            "gmp": 0,
-            "profit": 0
-          },
-          "base": {
-            "label": "Base (Live)",
-            "gmp": 0,
-            "profit": 0
-          },
-          "bull": {
-            "label": "Bull (+50%)",
-            "gmp": 0,
-            "profit": 0
-          }
-        }
-      }
-    },
-    {
-      "key": "ndrinvittrust",
-      "slug": "ndr-invit-trust-ipo",
-      "name": "NDR InvIT Trust",
-      "symbol": null,
-      "board": "Mainboard",
-      "exchange": "BSE, NSE",
-      "sector": "Services",
-      "industry": "Logistics Solution Provider",
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "allotmentDate": "2026-12-28",
-      "refundDate": "2026-12-24",
-      "listingDate": "2026-12-31",
-      "priceMin": 144,
-      "priceMax": 145,
-      "issuePrice": 145,
-      "lotSize": 103,
-      "issueSizeCr": 750,
-      "issueType": "Bookbuilding",
-      "minInvestment": 14935,
-      "gmp": 0,
-      "gmpPct": 0,
-      "gmpCrossCheck": null,
-      "gmpCrossSource": null,
-      "gmpUpdatedAt": "2026-12-28T02:56:21.329Z",
-      "gmpLow": null,
-      "gmpHigh": null,
-      "subscription": {
-        "qib": 1.69,
-        "nii": 0.81,
-        "total": 1.29
-      },
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": null,
-      "allotmentUrl": null,
-      "website": null,
-      "logoUrl": "https://www.ipoguru.in/storage/logos/ndr-invit-trust-ipo.webp",
-      "rhpUrl": null,
-      "igUrl": null,
-      "iwUrl": "https://ipowatch.in/ndr-invit-trust-ipo-details",
-      "cgUrl": "https://www.chittorgarh.com/ipo/ndr-invit-trust-invit/3236/",
-      "guruUrl": "https://www.ipoguru.in/ipo/ndr-invit-trust-ipo",
-      "growwUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
-      "leadManagers": "ICICI Securities",
-      "rating": null,
-      "brokerReviews": null,
-      "statusHint": "Closed",
-      "sources": [
-        "palash-radar",
-        "heda-tracker",
-        "ipowatch",
-        "groww",
-        "chittorgarh"
-      ],
-      "bucket": "closed",
-      "estListing": 145,
-      "profitPerLotGmp": 0,
-      "minProfitGmp": 0,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 1,
-      "minShares": 103,
-      "allotment": {
-        "rows": [
-          {
-            "key": "nii",
-            "label": "HNI / NII",
-            "range": "Above ₹2 L",
-            "times": 0.81,
-            "probability": 1,
-            "how": "Combined NII subscription (sHNI ₹2–10L and bHNI >₹10L have separate draws).",
-            "kind": "draw"
-          },
-          {
-            "key": "qib",
-            "label": "QIB",
-            "range": "Institutions",
-            "times": 1.69,
-            "probability": 0.591715976331361,
-            "how": "Proportional allotment (no lottery draw).",
-            "kind": "prop"
-          }
-        ],
-        "rough": false,
-        "retail": null,
-        "hni": {
-          "key": "nii",
-          "label": "HNI / NII",
-          "range": "Above ₹2 L",
-          "times": 0.81,
-          "probability": 1,
-          "how": "Combined NII subscription (sHNI ₹2–10L and bHNI >₹10L have separate draws).",
-          "kind": "draw"
-        }
-      },
-      "listingScore": {
-        "score": 5,
-        "verdict": {
-          "label": "Weak",
-          "tone": "bad"
-        },
-        "reasons": [
-          {
-            "impact": -30,
-            "text": "GMP 0%: grey market expects flat or negative listing."
-          },
-          {
-            "impact": -15,
-            "text": "Closed at 1.29× subscription: tepid demand."
-          },
-          {
-            "impact": 0,
-            "text": "Bidding closed; score is for reference only."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": 50,
-        "verdict": {
-          "label": "Fair",
-          "tone": "warn"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
-          },
-          {
-            "impact": 10,
-            "text": "Profitable: PAT ₹113.44 Cr in FY26."
-          },
-          {
-            "impact": -10,
-            "text": "PAT declined: ₹136.73 Cr → ₹113.44 Cr."
-          },
-          {
-            "impact": 10,
-            "text": "Revenue CAGR +833.8% over 2 yrs."
-          },
-          {
-            "impact": 0,
-            "text": "P/E 58.47× (no listed peers for comparison)."
-          }
-        ]
-      },
-      "valuationSignal": null,
-      "closingToday": false,
-      "hasDetail": true,
-      "hasAiResearch": true,
-      "decision": {
-        "label": "CLOSED",
-        "shortLabel": "Closed",
-        "tone": "muted",
-        "score": 33,
-        "grade": 2,
-        "confidence": 85,
-        "expectedPerBid": -37,
-        "invested": 14935,
-        "basePct": -0.5,
-        "bearPct": -8,
-        "reasons": [
-          {
-            "impact": "-",
-            "text": "No positive grey-market premium quoted."
-          },
-          {
-            "impact": "·",
-            "text": "57% of 14 comparable Mainboard IPOs listed positive (avg 2.82%)."
           }
         ],
         "scenarios": {
@@ -5858,7 +5695,7 @@
         }
       },
       "listingScore": {
-        "score": 20,
+        "score": 35,
         "verdict": {
           "label": "Weak",
           "tone": "bad"
@@ -5867,10 +5704,6 @@
           {
             "impact": -15,
             "text": "GMP +1.5%: almost flat; risk of weak listing."
-          },
-          {
-            "impact": -15,
-            "text": "GMP cooled from ₹3.5 peak to ₹2 over the last 7 days."
           },
           {
             "impact": 0,
@@ -6886,6 +6719,163 @@
         "invested": null,
         "basePct": null,
         "bearPct": -15,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
+    {
+      "key": "ndrinvittrust",
+      "slug": "ndr-invit-trust-ipo",
+      "name": "NDR InvIT Trust",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "BSE, NSE",
+      "sector": "Services",
+      "industry": "Logistics Solution Provider",
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "allotmentDate": "2026-12-28",
+      "refundDate": "2026-12-24",
+      "listingDate": "2026-12-31",
+      "priceMin": 144,
+      "priceMax": 145,
+      "issuePrice": 145,
+      "lotSize": 103,
+      "issueSizeCr": 750,
+      "issueType": "Bookbuilding",
+      "minInvestment": 14935,
+      "gmp": 0,
+      "gmpPct": 0,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": "2026-12-28T02:56:21.329Z",
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {
+        "qib": 1.69,
+        "nii": 0.81,
+        "total": 1.29
+      },
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": "https://www.ipoguru.in/storage/logos/ndr-invit-trust-ipo.webp",
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": "https://ipowatch.in/ndr-invit-trust-ipo-details",
+      "cgUrl": "https://www.chittorgarh.com/ipo/ndr-invit-trust-invit/3236/",
+      "guruUrl": "https://www.ipoguru.in/ipo/ndr-invit-trust-ipo",
+      "growwUrl": "https://groww.in/ipo/ndr-invit-trust-ipo",
+      "leadManagers": "ICICI Securities",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": "Closed",
+      "sources": [
+        "palash-radar",
+        "heda-tracker",
+        "ipowatch",
+        "groww",
+        "chittorgarh"
+      ],
+      "bucket": "listed",
+      "estListing": 145,
+      "profitPerLotGmp": 0,
+      "minProfitGmp": 0,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": 103,
+      "allotment": {
+        "rows": [
+          {
+            "key": "nii",
+            "label": "HNI / NII",
+            "range": "Above ₹2 L",
+            "times": 0.81,
+            "probability": 1,
+            "how": "Combined NII subscription (sHNI ₹2–10L and bHNI >₹10L have separate draws).",
+            "kind": "draw"
+          },
+          {
+            "key": "qib",
+            "label": "QIB",
+            "range": "Institutions",
+            "times": 1.69,
+            "probability": 0.591715976331361,
+            "how": "Proportional allotment (no lottery draw).",
+            "kind": "prop"
+          }
+        ],
+        "rough": false,
+        "retail": null,
+        "hni": {
+          "key": "nii",
+          "label": "HNI / NII",
+          "range": "Above ₹2 L",
+          "times": 0.81,
+          "probability": 1,
+          "how": "Combined NII subscription (sHNI ₹2–10L and bHNI >₹10L have separate draws).",
+          "kind": "draw"
+        }
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Listed",
+          "tone": "muted"
+        },
+        "reasons": []
+      },
+      "longTermScore": {
+        "score": 50,
+        "verdict": {
+          "label": "Fair",
+          "tone": "warn"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "Base 40: issuers time listings around peak cycles and set the offer price."
+          },
+          {
+            "impact": 10,
+            "text": "Profitable: PAT ₹113.44 Cr in FY26."
+          },
+          {
+            "impact": -10,
+            "text": "PAT declined: ₹136.73 Cr → ₹113.44 Cr."
+          },
+          {
+            "impact": 10,
+            "text": "Revenue CAGR +833.8% over 2 yrs."
+          },
+          {
+            "impact": 0,
+            "text": "P/E 58.47× (no listed peers for comparison)."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": true,
+      "hasAiResearch": true,
+      "decision": {
+        "label": "LISTED",
+        "shortLabel": "Listed",
+        "tone": "muted",
+        "score": null,
+        "grade": null,
+        "confidence": 0,
+        "expectedPerBid": null,
+        "invested": 14935,
+        "basePct": null,
+        "bearPct": null,
         "reasons": [],
         "scenarios": null
       }
