@@ -1,7 +1,56 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-29T20:46:59.159Z",
+  "updatedAt": "2026-12-30T11:50:54.143Z",
   "items": [
+    {
+      "id": "1",
+      "title": "IPO Lock-in Expiry: NSE, SBI Funds, Shiprocket, Oravel among 149 cos set to unlock $100 bn firms by Mar 2027 | Full list",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/ipo/ipo-lock-in-expiry-nse-sbi-funds-shiprocket-oravel-among-149-cos-set-to-unlock-100-bn-firms-by-mar-2027-full-list-11798621044379.html",
+      "publishedAt": "2026-12-30T10:14:50.000Z"
+    },
+    {
+      "id": "2",
+      "title": "IPO Listings Today: Sagar Defence vs Krishna Buildspace vs Supreet Chemicals - Check gains, discount vs share price band",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-sagar-defence-vs-krishna-buildspace-vs-supreet-chemicals-check-gains-discount-vs-share-price-band-11798616761734.html",
+      "publishedAt": "2026-12-30T08:50:04.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Jio Platforms shares up 22.6% from IPO price - HDFC Sec sees 18% upside in Reliance Industries arm | Should you buy?",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-shares-up-22-6-from-ipo-price-hdfc-sec-sees-18-upside-in-reliance-industries-arm-should-you-buy-11798614815879.html",
+      "publishedAt": "2026-12-30T08:06:26.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Supreet Chemicals stock lists at 8% premium after massive 45x subscription",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/supreet-chemicals-stock-lists-at-8-premium-after-massive-45x-subscription-126123000198_1.html",
+      "publishedAt": "2026-12-30T04:34:15.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Krishna Buildspace shares list at up to 3% premium over IPO price",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/krishna-buildspace-shares-list-at-up-to-3-premium-over-ipo-price-126123000192_1.html",
+      "publishedAt": "2026-12-30T04:31:08.000Z"
+    },
+    {
+      "id": "6",
+      "title": "SME IPO fundraising falls 17% in 2026; listing day gains moderate sharply",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/sme-ipo-fundraising-falls-17-in-2026-listing-day-gains-moderate-sharply-126122900455_1.html",
+      "publishedAt": "2026-12-30T03:09:40.000Z"
+    },
+    {
+      "id": "7",
+      "title": "85 IPO stocks sustain gains in 2026; 5 deliver over 150% returns",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/85-ipo-stocks-sustain-gains-in-2026-5-deliver-over-150-returns-126122900504_1.html",
+      "publishedAt": "2026-12-30T02:09:56.000Z"
+    },
     {
       "id": "1",
       "title": "Sebi raises profit bar for SME IPOs, opens QIB route for ineligible firms",
@@ -10,7 +59,7 @@
       "publishedAt": "2026-12-29T18:46:26.000Z"
     },
     {
-      "id": "2",
+      "id": "9",
       "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
@@ -372,55 +421,6 @@
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/sebi-board-meeting-december-22-fpi-relief-sme-ipo-reforms-agenda-126122200154_1.html",
       "publishedAt": "2026-12-22T03:57:12.000Z"
-    },
-    {
-      "id": "41",
-      "title": "Acko files draft papers for ₹1,250 crore IPO, plans fresh share issue",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/companies/news/acko-files-draft-papers-for-1-250-crore-ipo-plans-fresh-share-issue-126122200076_1.html",
-      "publishedAt": "2026-12-22T03:54:37.000Z"
-    },
-    {
-      "id": "42",
-      "title": "NSE shares rise 47% against IPO price, HDFC Securities sees 15% more gains | Check target price, returns",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/nse-shares-rise-47-against-ipo-price-hdfc-securities-sees-15-more-gains-check-target-price-returns-11797908027568.html",
-      "publishedAt": "2026-12-22T03:23:29.000Z"
-    },
-    {
-      "id": "43",
-      "title": "Amazon-backed Indian insurer Acko seeks $135 million in IPO issue",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/amazon-backed-indian-insurer-acko-seeks-135-million-in-ipo-issue/articleshow/136937325.cms",
-      "publishedAt": "2026-12-22T03:02:52.000Z"
-    },
-    {
-      "id": "44",
-      "title": "IPO boom may hit ₹2 trillion in 2027, minus mega deals",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/ipo/ipo-boom-may-hit-2-trillion-in-2027-minus-mega-deals-11797576855766.html",
-      "publishedAt": "2026-12-22T03:00:28.000Z"
-    },
-    {
-      "id": "45",
-      "title": "OYO share price up 16% from IPO level of ₹13; expert recommends 'Buy' rating for 46% upside",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/oyo-share-price-up-16-from-ipo-level-of-rs-13-expert-recommends-buy-rating-for-46-upside-11797906730498.html",
-      "publishedAt": "2026-12-22T02:42:38.000Z"
-    },
-    {
-      "id": "46",
-      "title": "Jhunjhunwala-backed Akasa Air eyes new jet order within two years, IPO by summer 2030",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030-spicejet-boeing-airbus-indigo-air-india-spicejet/articleshow/136967246.cms",
-      "publishedAt": "2026-12-22T01:36:20.000Z"
-    },
-    {
-      "id": "47",
-      "title": "Sagar Defence IPO: Can its technology justify a premium valuation?",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/ipo/sagar-defence-ipo-can-its-technology-justify-a-premium-valuation-11797854726648.html",
-      "publishedAt": "2026-12-22T00:30:43.000Z"
     }
   ]
 }

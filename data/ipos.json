@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:46:57.482Z",
+  "updatedAt": "2026-12-30T11:50:53.887Z",
   "count": 412,
   "accuracy": {
     "count": 42,
@@ -462,7 +462,7 @@
         "qib": 0,
         "nii": 7.09,
         "retail": 7.51,
-        "total": 180.66
+        "total": 907.47
       },
       "isListed": false,
       "listingPrice": null,
@@ -573,7 +573,7 @@
           },
           {
             "impact": 15,
-            "text": "Subscribed 180.66×: very high demand."
+            "text": "Subscribed 907.47×: very high demand."
           },
           {
             "impact": -10,
@@ -715,7 +715,7 @@
         "bhni": 5.81,
         "retail": 0.15,
         "employee": 0.41,
-        "total": 5.72
+        "total": 11.72
       },
       "isListed": false,
       "listingPrice": null,
@@ -832,7 +832,7 @@
         }
       },
       "listingScore": {
-        "score": 45,
+        "score": 53,
         "verdict": {
           "label": "Weak",
           "tone": "bad"
@@ -841,6 +841,10 @@
           {
             "impact": -5,
             "text": "GMP +7%: weak buffer against market dip."
+          },
+          {
+            "impact": 8,
+            "text": "Subscribed 11.72×: solid demand."
           }
         ]
       },
@@ -965,7 +969,7 @@
         "shni": 0.19,
         "bhni": 0.18,
         "retail": 0.33,
-        "total": 1.35
+        "total": 5.38
       },
       "isListed": false,
       "listingPrice": null,
@@ -1073,7 +1077,7 @@
         }
       },
       "listingScore": {
-        "score": 35,
+        "score": 40,
         "verdict": {
           "label": "Weak",
           "tone": "bad"
@@ -1082,6 +1086,10 @@
           {
             "impact": -15,
             "text": "GMP +2.8%: almost flat; risk of weak listing."
+          },
+          {
+            "impact": 5,
+            "text": "GMP rising: ₹3 → ₹8."
           }
         ]
       },
@@ -1210,7 +1218,7 @@
         "shni": 0.5,
         "bhni": 3.72,
         "retail": 0.24,
-        "total": 3.3
+        "total": 11.25
       },
       "isListed": false,
       "listingPrice": null,
@@ -1318,7 +1326,7 @@
         }
       },
       "listingScore": {
-        "score": 35,
+        "score": 48,
         "verdict": {
           "label": "Weak",
           "tone": "bad"
@@ -1327,6 +1335,14 @@
           {
             "impact": -15,
             "text": "GMP +2.3%: almost flat; risk of weak listing."
+          },
+          {
+            "impact": 5,
+            "text": "GMP rising: ₹6 → ₹12."
+          },
+          {
+            "impact": 8,
+            "text": "Subscribed 11.25×: solid demand."
           }
         ]
       },
