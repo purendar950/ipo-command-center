@@ -1,9 +1,58 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-30T20:14:33.607Z",
+  "updatedAt": "2026-12-31T12:17:06.864Z",
   "items": [
     {
       "id": "1",
+      "title": "Sebi overhauls SME IPO framework; minimum application size cut to Rs 1 lakh",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
+      "publishedAt": "2026-12-31T12:01:07.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
+      "publishedAt": "2026-12-31T11:59:48.000Z"
+    },
+    {
+      "id": "3",
+      "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
+      "publishedAt": "2026-12-31T11:46:27.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Stock Market in 2026: Crashes, IPOs and Shockers",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
+      "publishedAt": "2026-12-31T10:41:00.000Z"
+    },
+    {
+      "id": "5",
+      "title": "IPO market 2026: 141 companies raise record ₹1.98 lakh crore; Jio Platforms, NSE, SBI Funds top the list",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/ipo/ipo-market-2026-141-companies-raise-record-rs-1-98-lakh-crore-jio-platforms-nse-sbi-funds-top-the-list-11798711785853.html",
+      "publishedAt": "2026-12-31T10:27:03.000Z"
+    },
+    {
+      "id": "6",
+      "title": "Sagar Defence shares fall over 10% from listing price | Should you stay invested or sell? Expert views",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/sagar-defence-shares-fall-over-10-from-listing-price-should-you-stay-invested-or-sell-expert-views-11798708251159.html",
+      "publishedAt": "2026-12-31T09:39:31.000Z"
+    },
+    {
+      "id": "7",
+      "title": "India among buzziest IPO mkts; fundraising may hit ₹4 trn in '27: Pantomath",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/india-among-most-active-ipo-markets-fundraising-may-hit-4-trn-pantamoth-126123100271_1.html",
+      "publishedAt": "2026-12-31T05:59:59.000Z"
+    },
+    {
+      "id": "8",
       "title": "Sagar Defence stock wipes out listing gains, ends nearly 1% lower",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/ipo/sagar-defence-stock-wipes-out-listing-gains-ends-nearly-1-lower-126123000859_1.html",
@@ -372,55 +421,6 @@
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/sebi-resets-sme-ipo-rules-1-lakh-minimum-application-single-share-trading-eligibility-what-changes-for-investors-11797946707000.html",
       "publishedAt": "2026-12-22T14:12:55.000Z"
-    },
-    {
-      "id": "33",
-      "title": "Acko files papers for ₹2,700-3,000 cr IPO; Amazon, Lightspeed to exit part",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/companies/news/acko-files-papers-for-2-700-3-000-cr-ipo-amazon-lightspeed-to-exit-part-126122200578_1.html",
-      "publishedAt": "2026-12-22T08:59:40.000Z"
-    },
-    {
-      "id": "34",
-      "title": "Acko is bringing its IPO to D-Street: 5 key things to know",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/acko-is-bringing-its-ipo-to-d-street-5-key-things-to-know/slideshow/136945605.cms",
-      "publishedAt": "2026-12-22T08:51:56.000Z"
-    },
-    {
-      "id": "35",
-      "title": "Kross shares jump 19% in biggest rally since IPO; trading volumes surge. What triggered the sudden buying interest?",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/kross-shares-jump-19-in-biggest-rally-since-ipo-trading-volumes-surge-what-triggered-the-sudden-buying-interest-11797926786541.html",
-      "publishedAt": "2026-12-22T08:32:39.000Z"
-    },
-    {
-      "id": "36",
-      "title": "Bharat Coking Coal shares rebound 14% after hitting record low, set to snap 6-day losing run; what's driving recovery?",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/bharat-coking-coal-shares-rebound-14-after-hitting-record-low-set-to-snap-6-day-losing-run-whats-driving-recovery-11797922623159.html",
-      "publishedAt": "2026-12-22T07:09:34.000Z"
-    },
-    {
-      "id": "37",
-      "title": "Bandhan Financial Services eyes IPO in 2027 after shelving stake sale plans",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/companies/news/bandhan-financial-services-eyes-ipo-in-2027-after-shelving-stake-sale-plans-126122200088_1.html",
-      "publishedAt": "2026-12-22T05:04:48.000Z"
-    },
-    {
-      "id": "38",
-      "title": "Sagar Defence Engineering IPO: Why are brokerages mixed on ₹3,409-cr offer?",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sagar-defence-engineering-ipo-review-why-are-brokerages-mixed-on-the-3-409-crore-offer-126122200164_1.html",
-      "publishedAt": "2026-12-22T04:10:09.000Z"
-    },
-    {
-      "id": "39",
-      "title": "Supreet Chemicals IPO opens today: Should investors subscribe?",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/supreet-chemicals-ipo-opens-today-should-investors-subscribe-126122200155_1.html",
-      "publishedAt": "2026-12-22T04:02:33.000Z"
     }
   ]
 }
