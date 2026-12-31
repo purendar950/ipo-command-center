@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:17:06.494Z",
+  "updatedAt": "2026-12-31T20:31:30.489Z",
   "count": 413,
   "accuracy": {
     "count": 42,
@@ -430,6 +430,118 @@
     ]
   },
   "ipos": [
+    {
+      "key": "nexadefencei",
+      "slug": "nexa-defence",
+      "name": "Nexa Defence (I)",
+      "symbol": null,
+      "board": "Mainboard",
+      "exchange": "NSE SME",
+      "sector": null,
+      "industry": null,
+      "openDate": "2027-01-07",
+      "closeDate": "2027-01-11",
+      "allotmentDate": "2027-01-12",
+      "refundDate": "2027-01-13",
+      "listingDate": "2027-01-14",
+      "priceMin": 119,
+      "priceMax": 125,
+      "issuePrice": 125,
+      "lotSize": null,
+      "issueSizeCr": 39.53,
+      "issueType": "Bookbuilding",
+      "minInvestment": null,
+      "gmp": null,
+      "gmpPct": null,
+      "gmpCrossCheck": null,
+      "gmpCrossSource": null,
+      "gmpUpdatedAt": null,
+      "gmpLow": null,
+      "gmpHigh": null,
+      "subscription": {},
+      "isListed": false,
+      "listingPrice": null,
+      "listingOpen": null,
+      "listingGainPct": null,
+      "cmp": null,
+      "currentGainPct": null,
+      "registrar": null,
+      "allotmentUrl": null,
+      "website": null,
+      "logoUrl": null,
+      "rhpUrl": null,
+      "igUrl": null,
+      "iwUrl": null,
+      "cgUrl": "https://www.chittorgarh.com/ipo/nexa-defence-ipo/3285/",
+      "guruUrl": null,
+      "growwUrl": null,
+      "leadManagers": "Diggi Corporate Advisors",
+      "rating": null,
+      "brokerReviews": null,
+      "statusHint": null,
+      "sources": [
+        "ipowatch",
+        "chittorgarh"
+      ],
+      "bucket": "upcoming",
+      "estListing": null,
+      "profitPerLotGmp": null,
+      "minProfitGmp": null,
+      "profitAtListing": null,
+      "profitNow": null,
+      "minLots": 1,
+      "minShares": null,
+      "allotment": {
+        "rows": [],
+        "rough": false,
+        "retail": null,
+        "hni": null
+      },
+      "listingScore": {
+        "score": null,
+        "verdict": {
+          "label": "Wait",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No GMP quoted yet. Check closer to opening."
+          }
+        ]
+      },
+      "longTermScore": {
+        "score": null,
+        "verdict": {
+          "label": "No data",
+          "tone": "muted"
+        },
+        "reasons": [
+          {
+            "impact": 0,
+            "text": "No audited financial statements parsed yet."
+          }
+        ]
+      },
+      "valuationSignal": null,
+      "closingToday": false,
+      "hasDetail": false,
+      "hasAiResearch": false,
+      "decision": {
+        "label": "WAIT",
+        "shortLabel": "Wait",
+        "tone": "muted",
+        "score": 100,
+        "grade": 5,
+        "confidence": 5,
+        "expectedPerBid": null,
+        "invested": null,
+        "basePct": null,
+        "bearPct": -8,
+        "reasons": [],
+        "scenarios": null
+      }
+    },
     {
       "key": "batterysmart",
       "slug": "battery-smart",
@@ -3546,117 +3658,6 @@
       "key": "aragenlifesciences",
       "slug": "aragen-life-sciences",
       "name": "Aragen Life Sciences",
-      "symbol": null,
-      "board": "Mainboard",
-      "exchange": null,
-      "sector": null,
-      "industry": null,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
-      "refundDate": null,
-      "listingDate": null,
-      "priceMin": null,
-      "priceMax": null,
-      "issuePrice": null,
-      "lotSize": null,
-      "issueSizeCr": null,
-      "issueType": null,
-      "minInvestment": null,
-      "gmp": null,
-      "gmpPct": null,
-      "gmpCrossCheck": null,
-      "gmpCrossSource": null,
-      "gmpUpdatedAt": null,
-      "gmpLow": null,
-      "gmpHigh": null,
-      "subscription": {},
-      "isListed": false,
-      "listingPrice": null,
-      "listingOpen": null,
-      "listingGainPct": null,
-      "cmp": null,
-      "currentGainPct": null,
-      "registrar": null,
-      "allotmentUrl": null,
-      "website": null,
-      "logoUrl": null,
-      "rhpUrl": null,
-      "igUrl": null,
-      "iwUrl": null,
-      "cgUrl": null,
-      "guruUrl": null,
-      "growwUrl": null,
-      "leadManagers": null,
-      "rating": null,
-      "brokerReviews": null,
-      "statusHint": null,
-      "sources": [
-        "ipowatch"
-      ],
-      "bucket": "upcoming",
-      "estListing": null,
-      "profitPerLotGmp": null,
-      "minProfitGmp": null,
-      "profitAtListing": null,
-      "profitNow": null,
-      "minLots": 1,
-      "minShares": null,
-      "allotment": {
-        "rows": [],
-        "rough": false,
-        "retail": null,
-        "hni": null
-      },
-      "listingScore": {
-        "score": null,
-        "verdict": {
-          "label": "Wait",
-          "tone": "muted"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "No GMP quoted yet. Check closer to opening."
-          }
-        ]
-      },
-      "longTermScore": {
-        "score": null,
-        "verdict": {
-          "label": "No data",
-          "tone": "muted"
-        },
-        "reasons": [
-          {
-            "impact": 0,
-            "text": "No audited financial statements parsed yet."
-          }
-        ]
-      },
-      "valuationSignal": null,
-      "closingToday": false,
-      "hasDetail": false,
-      "hasAiResearch": false,
-      "decision": {
-        "label": "WAIT",
-        "shortLabel": "Wait",
-        "tone": "muted",
-        "score": null,
-        "grade": null,
-        "confidence": 0,
-        "expectedPerBid": null,
-        "invested": null,
-        "basePct": null,
-        "bearPct": -8,
-        "reasons": [],
-        "scenarios": null
-      }
-    },
-    {
-      "key": "nexadefencei",
-      "slug": "nexa-defence",
-      "name": "Nexa Defence (I)",
       "symbol": null,
       "board": "Mainboard",
       "exchange": null,

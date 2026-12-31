@@ -31610,5 +31610,21 @@
     "aiResearch": null,
     "brokerViews": null,
     "listingOhlc": null
+  },
+  "nexadefencei": {
+    "about": null,
+    "financials": [],
+    "kpis": {},
+    "peers": [],
+    "anchors": null,
+    "shareholding": null,
+    "reservations": [],
+    "objects": [],
+    "lockIn": null,
+    "freshCr": 39.53,
+    "ofsCr": null,
+    "aiResearch": null,
+    "brokerViews": null,
+    "listingOhlc": null
   }
 }
