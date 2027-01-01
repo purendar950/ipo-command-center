@@ -1,30 +1,51 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-31T20:31:31.813Z",
+  "updatedAt": "2027-01-01T12:45:39.631Z",
   "items": [
     {
       "id": "1",
+      "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html",
+      "publishedAt": "2027-01-01T11:53:56.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html",
+      "publishedAt": "2027-01-01T09:18:21.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
+      "publishedAt": "2027-01-01T04:00:32.000Z"
+    },
+    {
+      "id": "4",
       "title": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
       "publishedAt": "2026-12-31T12:01:07.000Z"
     },
     {
-      "id": "2",
+      "id": "5",
       "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
       "publishedAt": "2026-12-31T11:59:48.000Z"
     },
     {
-      "id": "3",
+      "id": "6",
       "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
       "publishedAt": "2026-12-31T11:46:27.000Z"
     },
     {
-      "id": "4",
+      "id": "7",
       "title": "Stock Market in 2026: Crashes, IPOs and Shockers",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
@@ -400,27 +421,6 @@
       "source": "Mint",
       "url": "https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html",
       "publishedAt": "2026-12-22T16:27:40.000Z"
-    },
-    {
-      "id": "30",
-      "title": "Oswal Cables to launch ₹435-crore IPO on Dec 28, price band at ₹100-106",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/oswal-cables-to-launch-435-crore-ipo-on-december-28-sets-price-band-126122200177_1.html",
-      "publishedAt": "2026-12-22T15:03:41.000Z"
-    },
-    {
-      "id": "31",
-      "title": "Sebi eases FPI disclosure norms, shifts onus to company promoters",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-scraps-additional-fpi-disclosures-shifts-compliance-onus-to-promoters-126122201260_1.html",
-      "publishedAt": "2026-12-22T14:32:39.000Z"
-    },
-    {
-      "id": "32",
-      "title": "SEBI resets SME IPO rules: ₹1 lakh minimum application, single-share trading, eligibility - What changes for investors?",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/sebi-resets-sme-ipo-rules-1-lakh-minimum-application-single-share-trading-eligibility-what-changes-for-investors-11797946707000.html",
-      "publishedAt": "2026-12-22T14:12:55.000Z"
     }
   ]
 }

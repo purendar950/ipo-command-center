@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:31:30.489Z",
+  "updatedAt": "2027-01-01T12:45:37.999Z",
   "count": 413,
   "accuracy": {
     "count": 42,
@@ -478,7 +478,7 @@
       "leadManagers": "Diggi Corporate Advisors",
       "rating": null,
       "brokerReviews": null,
-      "statusHint": null,
+      "statusHint": "no",
       "sources": [
         "ipowatch",
         "chittorgarh"
@@ -3702,7 +3702,7 @@
       "leadManagers": null,
       "rating": null,
       "brokerReviews": null,
-      "statusHint": null,
+      "statusHint": "no",
       "sources": [
         "ipowatch"
       ],
