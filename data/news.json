@@ -1,51 +1,86 @@
 {
   "ok": true,
-  "updatedAt": "2027-01-01T12:45:39.631Z",
+  "updatedAt": "2027-01-01T20:51:48.502Z",
   "items": [
     {
       "id": "1",
+      "title": "Chartered Speed files draft papers for ₹600 crore initial offering",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/ipo/chartered-speed-files-draft-papers-for-600-crore-initial-offering-127010100728_1.html",
+      "publishedAt": "2027-01-01T17:58:53.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Royal Chain, Shreejikrupa Project secures Sebi's approval for IPO",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/royal-chain-shreejikrupa-project-secures-sebi-s-approval-for-ipo-127010100795_1.html",
+      "publishedAt": "2027-01-01T17:54:19.000Z"
+    },
+    {
+      "id": "3",
+      "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
+      "publishedAt": "2027-01-01T15:14:25.000Z"
+    },
+    {
+      "id": "4",
+      "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
+      "publishedAt": "2027-01-01T14:53:07.000Z"
+    },
+    {
+      "id": "5",
+      "title": "Qcom firm Zepto raises ₹444 crore in first tranche of pre-IPO placement",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/ipo/qcom-firm-zepto-raises-444-crore-in-first-tranche-of-pre-ipo-placement-127010100938_1.html",
+      "publishedAt": "2027-01-01T14:31:30.000Z"
+    },
+    {
+      "id": "6",
       "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html",
       "publishedAt": "2027-01-01T11:53:56.000Z"
     },
     {
-      "id": "2",
+      "id": "7",
       "title": "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html",
       "publishedAt": "2027-01-01T09:18:21.000Z"
     },
     {
-      "id": "3",
+      "id": "8",
       "title": "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
       "publishedAt": "2027-01-01T04:00:32.000Z"
     },
     {
-      "id": "4",
+      "id": "9",
       "title": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
       "publishedAt": "2026-12-31T12:01:07.000Z"
     },
     {
-      "id": "5",
+      "id": "10",
       "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
       "publishedAt": "2026-12-31T11:59:48.000Z"
     },
     {
-      "id": "6",
+      "id": "11",
       "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
       "publishedAt": "2026-12-31T11:46:27.000Z"
     },
     {
-      "id": "7",
+      "id": "12",
       "title": "Stock Market in 2026: Crashes, IPOs and Shockers",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
@@ -386,41 +421,6 @@
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
       "publishedAt": "2026-12-23T12:28:09.000Z"
-    },
-    {
-      "id": "25",
-      "title": "Sebi's revised SME IPO norms to reshape listing choices, improve access",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-s-revised-sme-ipo-norms-to-reshape-listing-choices-improve-access-126122300960_1.html",
-      "publishedAt": "2026-12-23T12:18:38.000Z"
-    },
-    {
-      "id": "26",
-      "title": "IPO Listings Today: Svatantra Microfin vs Sillverton Industries - Premium or discount? Check listing share price, gains",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/ipo-listings-today-svatantra-microfin-vs-sillverton-industries-premium-or-discount-check-listing-share-price-gains-11798002192072.html",
-      "publishedAt": "2026-12-23T05:40:14.000Z"
-    },
-    {
-      "id": "27",
-      "title": "Tepid debut! Sillverton Industries shares list at 1% discount to IPO price",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/tepid-debut-sillverton-industries-shares-list-at-1-discount-to-ipo-price-126122300159_1.html",
-      "publishedAt": "2026-12-23T04:32:34.000Z"
-    },
-    {
-      "id": "28",
-      "title": "Sebi examining mutual fund managers' investments in Sagar Defence IPO",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-examining-mutual-fund-managers-investments-in-sagar-defence-ipo-126122201254_1.html",
-      "publishedAt": "2026-12-22T17:36:35.000Z"
-    },
-    {
-      "id": "29",
-      "title": "Sebi to examine fund managers' compliance with mutual fund rules in Sagar Defence IPO",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/ipo/sebi-to-examine-fund-managers-compliance-with-mutual-fund-rules-in-sagar-defence-ipo-11797949089342.html",
-      "publishedAt": "2026-12-22T16:27:40.000Z"
     }
   ]
 }
