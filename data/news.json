@@ -1,86 +1,121 @@
 {
   "ok": true,
-  "updatedAt": "2027-01-01T20:51:48.502Z",
+  "updatedAt": "2027-01-02T11:26:05.182Z",
   "items": [
     {
       "id": "1",
+      "title": "Zepto's pre-IPO fundraising begins: Quick commerce startup raises ₹444 cr from 10 investors - Who are they? Full list",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/ipo/zeptos-pre-ipo-fundraising-begins-quick-commerce-startup-raises-rs-444-cr-from-10-investors-who-are-they-full-list-11798878688909.html",
+      "publishedAt": "2027-01-02T09:13:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Beyond the Nifty: 10 numbers that tell India's stock market story",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-the-nifty-10-numbers-that-tell-indias-stock-market-story/slideshow/137242451.cms",
+      "publishedAt": "2027-01-02T07:17:52.000Z"
+    },
+    {
+      "id": "3",
+      "title": "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/nse-q3-results-2027-date-board-meeting-schedule-announced-will-shareholders-get-first-dividend-after-ipo-11798872344692.html",
+      "publishedAt": "2027-01-02T07:06:20.000Z"
+    },
+    {
+      "id": "4",
+      "title": "IPO Outlook 2027: 141 IPOs raised ₹1.98 lakh cr in 2026, will India's record run continue? PhonePe, Razorpay in focus",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html",
+      "publishedAt": "2027-01-02T06:11:08.000Z"
+    },
+    {
+      "id": "5",
+      "title": "US markets: Anthropic’s 74% rally comes with 3 warning signs for OpenAI’s 2027 IPO | What investors should watch",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html",
+      "publishedAt": "2027-01-02T05:49:38.000Z"
+    },
+    {
+      "id": "6",
       "title": "Chartered Speed files draft papers for ₹600 crore initial offering",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/ipo/chartered-speed-files-draft-papers-for-600-crore-initial-offering-127010100728_1.html",
       "publishedAt": "2027-01-01T17:58:53.000Z"
     },
     {
-      "id": "2",
+      "id": "7",
       "title": "Royal Chain, Shreejikrupa Project secures Sebi's approval for IPO",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/royal-chain-shreejikrupa-project-secures-sebi-s-approval-for-ipo-127010100795_1.html",
       "publishedAt": "2027-01-01T17:54:19.000Z"
     },
     {
-      "id": "3",
+      "id": "8",
       "title": "Sebi clears Rs 1,500-cr IPOs of Royal Chain, Shreejikrupa Project",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-clears-rs-1500-cr-ipos-of-royal-chain-shreejikrupa-project/articleshow/137228060.cms",
       "publishedAt": "2027-01-01T15:14:25.000Z"
     },
     {
-      "id": "4",
+      "id": "9",
       "title": "Upcoming IPOs in 2027: Royal Chain, Shreejikrupa Project get SEBI nod to raise ₹1,500 cr; key details of both issues",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/upcoming-ipos-in-2027-royal-chain-shreejikrupa-project-get-sebi-nod-to-raise-rs-1-500-cr-key-details-of-both-issues-11798813955925.html",
       "publishedAt": "2027-01-01T14:53:07.000Z"
     },
     {
-      "id": "5",
+      "id": "10",
       "title": "Qcom firm Zepto raises ₹444 crore in first tranche of pre-IPO placement",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/ipo/qcom-firm-zepto-raises-444-crore-in-first-tranche-of-pre-ipo-placement-127010100938_1.html",
       "publishedAt": "2027-01-01T14:31:30.000Z"
     },
     {
-      "id": "6",
+      "id": "11",
       "title": "Adroit Industries shares surge over 12%, snap 2-day losing streak; how far is the stock from its IPO price?",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/adroit-industries-shares-surge-over-12-snap-2-day-losing-streak-how-far-is-the-stock-from-its-ipo-price-11798803787146.html",
       "publishedAt": "2027-01-01T11:53:56.000Z"
     },
     {
-      "id": "7",
+      "id": "12",
       "title": "Why is Swiggy share price falling today? Stock falls 8% as rival Zepto makes key IPO move - Key details to know",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html",
       "publishedAt": "2027-01-01T09:18:21.000Z"
     },
     {
-      "id": "8",
+      "id": "13",
       "title": "Up to 480% returns: 10 SME IPOs that delivered bumper wealth to investors in 2026",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms",
       "publishedAt": "2027-01-01T04:00:32.000Z"
     },
     {
-      "id": "9",
+      "id": "14",
       "title": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-overhauls-sme-ipo-framework-minimum-application-size-cut-to-rs-1-lakh/articleshow/137199366.cms",
       "publishedAt": "2026-12-31T12:01:07.000Z"
     },
     {
-      "id": "10",
+      "id": "15",
       "title": "Axis Bank extends Axis Max Life listing deadline by a year to April 2028",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/axis-bank-extends-axis-max-life-listing-deadline-by-a-year-to-april-2028/articleshow/137199197.cms",
       "publishedAt": "2026-12-31T11:59:48.000Z"
     },
     {
-      "id": "11",
+      "id": "16",
       "title": "From Jio Platforms to NSE: How the biggest IPOs of 2026 are faring now",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-jio-platforms-to-nse-how-the-biggest-ipos-of-2026-are-faring-now/slideshow/137199113.cms",
       "publishedAt": "2026-12-31T11:46:27.000Z"
     },
     {
-      "id": "12",
+      "id": "17",
       "title": "Stock Market in 2026: Crashes, IPOs and Shockers",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/stock-market-in-2026-crashes-ipos-and-shockers/videoshow/137196946.cms",
@@ -386,41 +421,6 @@
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/appl-containers-shares-list-at-decent-6-premium-after-8-5x-bids-for-ipo-126122400197_1.html",
       "publishedAt": "2026-12-24T04:45:22.000Z"
-    },
-    {
-      "id": "20",
-      "title": "Carlsberg India set for debut as liquor makers prepare to tap IPO market",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/carlsberg-india-set-for-debut-as-liquor-makers-prepare-to-tap-ipo-market-126122400112_1.html",
-      "publishedAt": "2026-12-24T03:20:20.000Z"
-    },
-    {
-      "id": "21",
-      "title": "Upcoming IPO: Shriram Food Industry’s public issue launch date, price band, shares listing and key details",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/ipo/upcoming-ipo-shriram-food-industry-s-public-issue-launch-date-price-band-shares-listing-and-key-details-11798047549635.html",
-      "publishedAt": "2026-12-23T18:23:39.000Z"
-    },
-    {
-      "id": "22",
-      "title": "Sebi approves removal of additional disclosure framework for FPIs. Here the key changes investors should know",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms",
-      "publishedAt": "2026-12-23T15:22:34.000Z"
-    },
-    {
-      "id": "23",
-      "title": "Svatantra Microfin makes muted market debut, lists at 1.8% premium on NSE",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-makes-muted-market-debut-lists-at-1-8-premium-on-nse-126122301299_1.html",
-      "publishedAt": "2026-12-23T15:16:03.000Z"
-    },
-    {
-      "id": "24",
-      "title": "'The first bank to bet on me was Kotak': Swatantra's founder Ananya Birla recalls first loan at 18 as company lists on D-Street",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/the-first-bank-to-bet-on-me-was-kotak-swatantras-founder-ananya-birla-recalls-first-loan-at-18-as-company-lists-on-d-street/articleshow/136983969.cms",
-      "publishedAt": "2026-12-23T12:28:09.000Z"
     }
   ]
 }
